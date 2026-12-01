@@ -69,9 +69,16 @@
   const show = (i) => {
     I = (i + MEDIOS.length) % MEDIOS.length;
     const m = MEDIOS[I];
-    lb.querySelector(".lb-f").innerHTML = (m.tipo === "video" ? `<video src="${esc(m.archivo)}" controls autoplay playsinline></video>` : `<img src="${esc(m.archivo)}" alt="${esc(m.texto)}">`) +
+    lb.querySelector(".lb-f").innerHTML = (m.tipo === "video" ? `<video src="${esc(m.archivo)}" controls autoplay playsinline></video>` : `<img src="${esc(minDe(m))}" alt="${esc(m.texto)}">`) +
       `<figcaption>${esc(m.texto)}<small>${I + 1} de ${MEDIOS.length}</small></figcaption>`;
     lb.hidden = false; document.body.style.overflow = "hidden";
+    // miniatura al instante; la grande la reemplaza cuando termina de bajar (y se adelantan la anterior y la siguiente)
+    if (m.tipo === "foto") {
+      const big = new Image(), i0 = I;
+      big.onload = () => { const img = lb.querySelector(".lb-f img"); if (I === i0 && img) img.src = big.src; };
+      big.src = m.archivo;
+      [I - 1, I + 1].forEach((k) => { const n = MEDIOS[(k + MEDIOS.length) % MEDIOS.length]; if (n && n.tipo === "foto") new Image().src = n.archivo; });
+    }
   };
   const close = () => { lb.hidden = true; lb.querySelector(".lb-f").innerHTML = ""; document.body.style.overflow = ""; };
   app.addEventListener("click", (e) => { const b = e.target.closest("[data-medio]"); if (b) show(+b.dataset.medio); });

@@ -787,9 +787,19 @@
     if (!MEDIOS.length) return;
     LBI = (i + MEDIOS.length) % MEDIOS.length;
     const m = MEDIOS[LBI];
-    lb.querySelector(".lb-f").innerHTML = (m.tipo === "video" ? `<video src="${esc(m.archivo)}" controls autoplay playsinline></video>` : `<img src="${esc(m.archivo)}" alt="${esc(m.texto)}">`) +
+    lb.querySelector(".lb-f").innerHTML = (m.tipo === "video" ? `<video src="${esc(m.archivo)}" controls autoplay playsinline></video>` : `<img src="${esc(minDe(m))}" alt="${esc(m.texto)}">`) +
       `<figcaption>${esc(m.texto)}<small>${LBI + 1} de ${MEDIOS.length}</small></figcaption>`;
     lb.hidden = false; document.body.style.overflow = "hidden";
+    lbGrande(m, LBI);
+  }
+  // La miniatura (ya cargada) se ve al instante y se cambia por la foto grande cuando termina de bajar (1 dic: en conexiones
+  // lentas el visor quedaba en negro y parecía que la foto no abría). También se adelantan la anterior y la siguiente.
+  function lbGrande(m, i) {
+    if (m.tipo !== "foto") return;
+    const big = new Image();
+    big.onload = () => { const img = lb.querySelector(".lb-f img"); if (LBI === i && img) img.src = big.src; };
+    big.src = m.archivo;
+    [i - 1, i + 1].forEach((k) => { const n = MEDIOS[(k + MEDIOS.length) % MEDIOS.length]; if (n && n.tipo === "foto") new Image().src = n.archivo; });
   }
   function lbClose() { lb.hidden = true; lb.querySelector(".lb-f").innerHTML = ""; document.body.style.overflow = ""; }
   lb.addEventListener("click", (e) => {

@@ -748,6 +748,8 @@ details.reg-mini li { margin: 2px 0; }
 .lb[hidden] { display: none; }
 .lb-f { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .lb-f img, .lb-f video { max-width: 100%; max-height: calc(100vh - 140px); border-radius: 6px; background: #000; }
+/* la miniatura ocupa el mismo tamaño que la foto grande mientras esta baja (1 dic) */
+.lb-f img { height: calc(100vh - 140px); width: auto; object-fit: contain; }
 .lb-f figcaption { color: #fff; font-size: 14px; text-align: center; }
 .lb-f figcaption small { display: block; color: rgba(255,255,255,.6); font-size: 12px; margin-top: 2px; }
 .lb button { position: absolute; border: 0; background: rgba(255,255,255,.12); color: #fff; width: 44px; height: 44px; border-radius: 50%; font-size: 28px; line-height: 1; cursor: pointer; }
