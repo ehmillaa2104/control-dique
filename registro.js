@@ -10,6 +10,64 @@
 window.DIQUE_REGISTRO = {
   "semanas": [
     {
+      "semana": 11,
+      "desde": "2026-11-29",
+      "hasta": "2026-12-05",
+      "fuente": "Reporte de trabajos del superintendente (1 dic)",
+      "avance": [
+        { "zona": "Temas importantes", "items": [
+          { "txt": "Eje de cola, timón y bow thruster: se trabaja en los tres sistemas a la vez en el taller. Pruebas de tintas penetrantes en las palas y rectificación de los liners de la caja de sello del eje de cola", "extra": "1 dic" },
+          { "txt": "Tanque 1 estribor, el más atrasado: terminó la instalación de láminas y arrancó la soldadura. En el mamparo contra el deep tank se colocan láminas para empezar a soldar al día siguiente", "extra": "1 dic" },
+          { "txt": "Mamparos de los tanques de carga terminados en 2 babor, 3 babor, 3 estribor, 4 babor, 5 babor y 5 estribor: se desmonta el andamio y se limpian las recogeras", "extra": "1 dic" },
+          { "txt": "Insertos del casco en el cuarto de máquinas: los dos terminados", "extra": "1 dic" }
+        ] },
+        { "zona": "Propulsión y gobierno", "items": [
+          { "txt": "Eje de cola, timón y bow thruster en el taller, los tres a la vez. Pruebas de tintas penetrantes en las palas de la hélice, palas del bow thruster terminadas con sus bridas y liners de la caja de sello del eje de cola rectificados", "extra": "1 dic" }
+        ] },
+        { "zona": "Tanques de carga", "items": [
+          { "txt": "Tanque 1 estribor: instalación de láminas terminada y soldadura en curso. En el mamparo contra el deep tank se están colocando láminas para iniciar la soldadura al día siguiente", "extra": "1 dic" },
+          { "txt": "Tanque 2 estribor: instalación de láminas casi terminada; enseguida arranca la soldadura", "extra": "1 dic" },
+          { "txt": "Tanque 3 babor: terminado y entregado; queda pendiente la prueba física con agua", "extra": "1 dic" },
+          { "txt": "Tanques 2 babor, 3 babor, 3 estribor, 4 babor, 5 babor y 5 estribor: mamparos terminados. Se desmonta el andamio y se limpian las recogeras", "extra": "1 dic" }
+        ] },
+        { "zona": "Casco y estructura", "items": [
+          { "txt": "Insertos en el casco del cuarto de máquinas: ambos terminados", "extra": "1 dic" }
+        ] }
+      ],
+      "medios": [
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_01.jpg", "texto": "Armado de rodamientos y bujes de bronce sobre banco en el taller", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_02.jpg", "texto": "Liners de la caja de sello del eje de cola rectificados, con sus sellos", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_03.jpg", "texto": "Palas de la hélice con prueba de tintas penetrantes", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_04.jpg", "texto": "Palas del bow thruster con sus bridas, terminadas en el taller", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_05.jpg", "texto": "Palas de la hélice en el piso del taller tras la prueba de tintas", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_06.jpg", "texto": "Una de las palas izada para revisión", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_01.jpg", "texto": "Identificación del tanque en cubierta", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_02.jpg", "texto": "Láminas instaladas y andamio montado en el interior", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_03.jpg", "texto": "Lámina nueva de gran tamaño ya colocada", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_04.jpg", "texto": "Trabajo de soldadura desde el andamio", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_05.jpg", "texto": "Láminas instaladas en el costado del tanque", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_06.jpg", "texto": "Soldadura en el fondo del tanque", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_07.jpg", "texto": "Interior del tanque iluminado para el trabajo de soldadura", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_08.jpg", "texto": "Mamparo del tanque con el andamio montado", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_09.jpg", "texto": "Mamparo contra el deep tank, colocando láminas", "grupo": "Tanque 1 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_01.jpg", "texto": "Láminas nuevas instaladas con el andamio montado", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_02.jpg", "texto": "Identificación del tanque en cubierta", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_03.jpg", "texto": "Lámina nueva en el mamparo del tanque", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_04.jpg", "texto": "Cordones de soldadura en el techo del tanque", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_05.jpg", "texto": "Láminas instaladas en el costado del tanque", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_06.jpg", "texto": "Vista interior del tanque con la abertura de acceso", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque2s_07.jpg", "texto": "Interior del tanque con el andamio y la abertura de acceso", "grupo": "Tanque 2 estribor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_01.jpg", "texto": "Inserto soldado en el mamparo, terminado", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_02.jpg", "texto": "Inserto soldado y marcado, terminado", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_03.jpg", "texto": "Inserto nuevo soldado en el mamparo", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_04.jpg", "texto": "Insertos terminados en el mamparo del tanque", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_05.jpg", "texto": "Varios insertos terminados en el tanque", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_06.jpg", "texto": "Identificación del tanque en cubierta", "grupo": "Tanque 3 babor · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_inserto_01.jpg", "texto": "Zona del casco bajo el cuarto de máquinas, ya cerrada", "grupo": "Insertos del casco · cuarto de máquinas · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_inserto_02.jpg", "texto": "Inserto soldado y pulido en el costado del casco", "grupo": "Insertos del casco · cuarto de máquinas · 1 dic" }
+      ]
+    },
+    {
       "semana": 10,
       "desde": "2026-11-23",
       "hasta": "2026-11-28",
