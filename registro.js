@@ -13,16 +13,21 @@ window.DIQUE_REGISTRO = {
       "semana": 11,
       "desde": "2026-11-29",
       "hasta": "2026-12-05",
-      "fuente": "Reporte de trabajos del superintendente (1 dic)",
+      "fuente": "Reporte de trabajos del superintendente (1 dic) e informe diario de Ingeniería (30 nov)",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Eje de cola, timón y bow thruster: se trabaja en los tres sistemas a la vez en el taller. Pruebas de tintas penetrantes en las palas y rectificación de los liners de la caja de sello del eje de cola", "extra": "1 dic" },
+          { "txt": "Eje de cola, timón y Bow Thruster: se trabaja en los tres sistemas a la vez en el taller. Pruebas de tintas penetrantes en las palas y rectificación de los liners de la caja de sello del eje de cola", "extra": "1 dic" },
           { "txt": "Tanque 1 estribor, el más atrasado: terminó la instalación de láminas y arrancó la soldadura. En el mamparo contra el deep tank se colocan láminas para empezar a soldar al día siguiente", "extra": "1 dic" },
           { "txt": "Mamparos de los tanques de carga terminados en 2 babor, 3 babor, 3 estribor, 4 babor, 5 babor y 5 estribor: se desmonta el andamio y se limpian las recogeras", "extra": "1 dic" },
           { "txt": "Insertos del casco en el cuarto de máquinas: los dos terminados", "extra": "1 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Eje de cola, timón y bow thruster en el taller, los tres a la vez. Pruebas de tintas penetrantes en las palas de la hélice, palas del bow thruster terminadas con sus bridas y liners de la caja de sello del eje de cola rectificados", "extra": "1 dic" }
+          { "txt": "Eje de cola, timón y Bow Thruster en el taller, los tres a la vez. Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov) y liners de la caja de sello rectificados (1 dic). Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov) y palas terminadas con sus bridas (1 dic)", "extra": "1 dic" }
+        ] },
+        { "zona": "Sala de máquinas", "items": [
+          { "txt": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal", "extra": "30 nov" },
+          { "txt": "Bomba de respaldo de agua dulce de la máquina principal: llegó del taller de mantenimiento y se instaló", "extra": "terminado · 30 nov" },
+          { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "30 nov" }
         ] },
         { "zona": "Tanques de carga", "items": [
           { "txt": "Tanque 1 estribor: instalación de láminas terminada y soldadura en curso. En el mamparo contra el deep tank se están colocando láminas para iniciar la soldadura al día siguiente", "extra": "1 dic" },
@@ -35,12 +40,12 @@ window.DIQUE_REGISTRO = {
         ] }
       ],
       "medios": [
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_01.jpg", "texto": "Armado de rodamientos y bujes de bronce sobre banco en el taller", "grupo": "Eje de cola, timón y thruster · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_02.jpg", "texto": "Liners de la caja de sello del eje de cola rectificados, con sus sellos", "grupo": "Eje de cola, timón y thruster · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_03.jpg", "texto": "Palas de la hélice con prueba de tintas penetrantes", "grupo": "Eje de cola, timón y thruster · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_04.jpg", "texto": "Palas del bow thruster con sus bridas, terminadas en el taller", "grupo": "Eje de cola, timón y thruster · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_05.jpg", "texto": "Palas de la hélice en el piso del taller tras la prueba de tintas", "grupo": "Eje de cola, timón y thruster · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_taller_06.jpg", "texto": "Una de las palas izada para revisión", "grupo": "Eje de cola, timón y thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_01.jpg", "texto": "Armado de rodamientos y bujes de bronce sobre banco en el taller", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_02.jpg", "texto": "Liners de la caja de sello del eje de cola rectificados, con sus sellos", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_03.jpg", "texto": "Palas de la hélice con prueba de tintas penetrantes", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_04.jpg", "texto": "Palas del Bow Thruster con sus bridas, terminadas en el taller", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_05.jpg", "texto": "Palas de la hélice en el piso del taller tras la prueba de tintas", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d01_taller_06.jpg", "texto": "Una de las palas izada para revisión", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_01.jpg", "texto": "Identificación del tanque en cubierta", "grupo": "Tanque 1 estribor · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_02.jpg", "texto": "Láminas instaladas y andamio montado en el interior", "grupo": "Tanque 1 estribor · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_tanque1s_03.jpg", "texto": "Lámina nueva de gran tamaño ya colocada", "grupo": "Tanque 1 estribor · 1 dic" },
@@ -64,14 +69,33 @@ window.DIQUE_REGISTRO = {
         { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_05.jpg", "texto": "Varios insertos terminados en el tanque", "grupo": "Tanque 3 babor · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_tanque3p_06.jpg", "texto": "Identificación del tanque en cubierta", "grupo": "Tanque 3 babor · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_inserto_01.jpg", "texto": "Zona del casco bajo el cuarto de máquinas, ya cerrada", "grupo": "Insertos del casco · cuarto de máquinas · 1 dic" },
-        { "tipo": "foto", "archivo": "registro/s11/d01_inserto_02.jpg", "texto": "Inserto soldado y pulido en el costado del casco", "grupo": "Insertos del casco · cuarto de máquinas · 1 dic" }
+        { "tipo": "foto", "archivo": "registro/s11/d01_inserto_02.jpg", "texto": "Inserto soldado y pulido en el costado del casco", "grupo": "Insertos del casco · cuarto de máquinas · 1 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_01_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_02_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_03_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_04_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "video", "archivo": "registro/s11/i30_maq_video-nucleo-bow-thruster.mp4", "texto": "Núcleo del Bow Thruster", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "video", "archivo": "registro/s11/i30_maq_video-tintas-aspas-bow-thruster.mp4", "texto": "Prueba de tintas en las aspas del Bow Thruster", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_05_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_06_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_07_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_08_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "video", "archivo": "registro/s11/i30_maq_video-tintas-palas-helice.mp4", "texto": "Prueba de tintas en las palas de la hélice", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_09_tomas-mar.jpg", "texto": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_10_tomas-mar.jpg", "texto": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_11_tomas-mar.jpg", "texto": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_12_tomas-mar.jpg", "texto": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_13_bomba-respaldo-agua-dulce.jpg", "texto": "Bomba de respaldo de agua dulce de la máquina principal: llegó del taller y se instaló", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_14_bomba-respaldo-agua-dulce.jpg", "texto": "Bomba de respaldo de agua dulce de la máquina principal: llegó del taller y se instaló", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_15_tuberias.jpg", "texto": "Tuberías de la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" },
+        { "tipo": "foto", "archivo": "registro/s11/i30_maq_16_tuberias.jpg", "texto": "Tuberías de la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 30 nov" }
       ]
     },
     {
       "semana": 10,
       "desde": "2026-11-23",
       "hasta": "2026-11-28",
-      "fuente": "Reportes del superintendente (24 y 27 nov), seguimiento de obra en taller e informes diarios de Ingeniería (23 al 26 nov)",
+      "fuente": "Reportes del superintendente (24 y 27 nov), seguimiento de obra en taller e informes diarios de Ingeniería (23 al 28 nov)",
       "avance": [
         { "zona": "Temas importantes", "items": [
           { "txt": "Eje de cola: al sacar la camisa apareció un daño en el eje (rayado axial profundo y una fisura). El 27 nov salió completo hacia un taller especializado. La salida estimada del astillero pasa al 7 dic y el On Hire al 17 dic (antes 1 y 6 dic); ambas dependen de la entrega del eje", "extra": "27 nov" },
@@ -79,20 +103,24 @@ window.DIQUE_REGISTRO = {
           { "txt": "Tanques 1 babor y 1 estribor: son los más atrasados; no cierran hacia proa hasta terminar las láminas del casco de esa zona", "extra": "27 nov" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Eje de cola: camisa adherida al eje; con calor y aparejo de cadena se desplazó unas 2 pulgadas (23 nov), 1,5 más (24 nov) y 6 (25 nov); camisa y acople desplazados (26 nov) y extracción terminada (27 nov): el eje salió con su alojamiento y el buje de bronce hacia un taller especializado. En el asiento de la camisa se ven rayado axial profundo, picadura en el escalón de diámetro y una fisura abierta. Falta el diagnóstico, la mecanización y la fecha de entrega", "extra": "27 nov" },
+          { "txt": "Eje de cola: camisa adherida al eje; con calor y aparejo de cadena se desplazó unas 2 pulgadas (23 nov), 1,5 más (24 nov) y 6 (25 nov); camisa y acople desplazados (26 nov) y extracción terminada (27 nov): el eje salió con su alojamiento y el buje de bronce hacia un taller especializado. En el asiento de la camisa se ven rayado axial profundo, picadura en el escalón de diámetro y una fisura abierta. Las cajas de sellos de proa y popa también se desmontaron (27 nov); limpieza de la caja del sello de popa y medición del buje de popa (28 nov). Falta el diagnóstico, la mecanización y la fecha de entrega", "extra": "28 nov" },
           { "txt": "Timón: brida del sello de la mecha desmontada (23 nov) y caja de sello retirada; se esperan los sellos nuevos", "extra": "25 nov" },
-          { "txt": "Bow Thruster: las piezas salieron reconstruidas del taller, con recargue y torneado a medida, aro nuevo maquinado y buje montado (24 nov); armado e instalación desde el 25 nov", "extra": "25 nov" }
+          { "txt": "Sello interno del acople del eje de paso variable: retenedora del acople de la reductora extraída para reemplazarla", "extra": "27 nov" },
+          { "txt": "Bow Thruster: las piezas salieron reconstruidas del taller, con recargue y torneado a medida, aro nuevo maquinado y buje montado (24 nov); armado desde el 25 nov, con los rodamientos del núcleo instalados en el taller (27 nov) y el juego axial del acople medido (28 nov)", "extra": "28 nov" }
         ] },
         { "zona": "Sala de máquinas", "items": [
-          { "txt": "Tomas de mar: válvulas en mantenimiento en el taller, varias con deterioro significativo; de las tuberías salió cerca de medio tanque de conchas (25 nov) y sigue la limpieza de la línea madre (26 nov)", "extra": "26 nov" },
-          { "txt": "Fondo de la sentina bajo la reductora: limpieza de la sentina y corte de plancha iniciado (23 nov), corte terminado (24 nov); se instala y suelda la plancha nueva", "extra": "26 nov" },
-          { "txt": "Bomba de carga #5 babor: reparación de la tubería de succión desde el 24 nov", "extra": "26 nov" },
-          { "txt": "Winche de proa estribor: brida ciega en la base del motor hidráulico para evitar fugas de aceite", "extra": "26 nov" },
+          { "txt": "Alternador de cola: inspección y limpieza con electrocleaner", "extra": "terminado · 28 nov" },
+          { "txt": "Nueva bomba de enfriamiento de la máquina principal: cableado instalado y conectado; trabajos terminados", "extra": "terminado · 27 nov" },
+          { "txt": "Bomba de sentina de la sala de máquinas: instalación de la tubería del sistema de bombeo", "extra": "27 nov" },
+          { "txt": "Tomas de mar: válvulas en mantenimiento en el taller, varias con deterioro significativo; de las tuberías salió cerca de medio tanque de conchas (25 nov) sigue la limpieza de la línea madre (26 nov); línea principal limpia y pintada y prueba hidrostática de las válvulas en el taller (27 nov), terminada sin problemas; válvulas llevadas a la sala de máquinas para instalarlas (28 nov)", "extra": "28 nov" },
+          { "txt": "Fondo de la sentina bajo la reductora: limpieza de la sentina y corte de plancha iniciado (23 nov), corte terminado (24 nov), soldadura de la plancha nueva terminada (27 nov) y prueba de líquidos penetrantes a las soldaduras (28 nov)", "extra": "28 nov" },
+          { "txt": "Bomba de carga #5 babor: reparación de la tubería de succión desde el 24 nov, terminada el 27 nov; falta instalar la bomba", "extra": "27 nov" },
+          { "txt": "Winche de proa estribor: brida ciega en la base del motor hidráulico para evitar fugas de aceite (26 nov); los platos necesitan maquinado, que se hará en Panamá porque el taller de Cartagena tarda más de 15 días (27 nov)", "extra": "27 nov" },
           { "txt": "Bomba de cebado de la bomba contra incendios de emergencia: llegó reparada y se instaló", "extra": "terminado · 26 nov" },
           { "txt": "Grúa de medianía: falta desmontar el limit switch", "extra": "25 nov" },
           { "txt": "Válvula de seguridad de la botella de aire #2: probada y certificada", "extra": "terminado · 25 nov" },
           { "txt": "Alarmas de alto nivel de los tanques de carga: verificación terminada", "extra": "terminado · 24 nov" },
-          { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "26 nov" }
+          { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "28 nov" }
         ] },
         { "zona": "Cubierta y salvamento", "items": [
           { "txt": "Bote de caída libre: llevaba la marca OUT OF SERVICE; el 27 nov la grúa del astillero lo descolgó del pescante y lo asentó en el piso del dique. Ahí se le hará limpieza, pintura y mantenimiento al casco del bote, a su estructura soporte y al pescante, para devolverlo a condición operativa", "extra": "27 nov" }
@@ -111,6 +139,21 @@ window.DIQUE_REGISTRO = {
         ] }
       ],
       "medios": [
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_01_bow-thruster.jpg", "texto": "Bow Thruster: medición del juego axial del acople e inicio del armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_02_bow-thruster.jpg", "texto": "Bow Thruster: medición del juego axial del acople e inicio del armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_03_bow-thruster.jpg", "texto": "Bow Thruster: medición del juego axial del acople e inicio del armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_04_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja del sello de popa y medición del buje de popa", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_05_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja del sello de popa y medición del buje de popa", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_06_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja del sello de popa y medición del buje de popa", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_07_eje-cola.jpg", "texto": "Eje de cola: limpieza de la caja del sello de popa y medición del buje de popa", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_08_tomas-mar.jpg", "texto": "Tomas de mar: pruebas hidrostáticas terminadas; válvulas llevadas a la sala de máquinas para instalarlas", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_09_tomas-mar.jpg", "texto": "Tomas de mar: pruebas hidrostáticas terminadas; válvulas llevadas a la sala de máquinas para instalarlas", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_10_tomas-mar.jpg", "texto": "Tomas de mar: pruebas hidrostáticas terminadas; válvulas llevadas a la sala de máquinas para instalarlas", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_11_tomas-mar.jpg", "texto": "Tomas de mar: pruebas hidrostáticas terminadas; válvulas llevadas a la sala de máquinas para instalarlas", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_12_fondo-sentina.jpg", "texto": "Fondo de la sentina: prueba de líquidos penetrantes a las soldaduras de la plancha nueva", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_13_fondo-sentina.jpg", "texto": "Fondo de la sentina: prueba de líquidos penetrantes a las soldaduras de la plancha nueva", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_14_alternador-cola.jpg", "texto": "Alternador de cola: inspección y limpieza con electrocleaner", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i28_maq_15_alternador-cola.jpg", "texto": "Alternador de cola: inspección y limpieza con electrocleaner", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_bote_01_izaje.jpg", "texto": "Bote de caída libre suspendido de la grúa del astillero, ya librado del pescante", "grupo": "Bote de caída libre · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_bote_02_descenso.jpg", "texto": "Descenso del bote hacia el piso del dique, con el buque al fondo en la cuna", "grupo": "Bote de caída libre · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_bote_03_en-muelle.jpg", "texto": "Bote asentado en el piso del dique y asegurado por el personal, listo para limpieza, pintura y mantenimiento", "grupo": "Bote de caída libre · 27 nov" },
@@ -160,6 +203,30 @@ window.DIQUE_REGISTRO = {
         { "tipo": "foto", "archivo": "registro/s10/n27_lastre_01.jpg", "texto": "Tanques de lastre 1 babor y estribor, casco hacia proa: en instalación de láminas, soldando de noche", "grupo": "Casco hacia proa e insertos · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_lastre_02.jpg", "texto": "Tanques de lastre 1 babor y estribor, casco hacia proa: en instalación de láminas, soldando de noche", "grupo": "Casco hacia proa e insertos · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_inserto_01_popa-maquinas.jpg", "texto": "Inserto en el casco de popa, cuarto de máquinas babor: termina de soldarse", "grupo": "Casco hacia proa e insertos · 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_01_bomba-enfriamiento.jpg", "texto": "Nueva bomba de enfriamiento de la máquina principal: cableado instalado y conectado; trabajos terminados", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_02_bomba-enfriamiento.jpg", "texto": "Nueva bomba de enfriamiento de la máquina principal: cableado instalado y conectado; trabajos terminados", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_03_bomba-carga-5.jpg", "texto": "Bomba de carga #5 babor: reparación de la tubería de succión terminada; falta instalar la bomba", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_04_bomba-carga-5.jpg", "texto": "Bomba de carga #5 babor: reparación de la tubería de succión terminada; falta instalar la bomba", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_05_bomba-sentina.jpg", "texto": "Bomba de sentina de la sala de máquinas: instalación de la tubería del sistema de bombeo", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_06_bomba-sentina.jpg", "texto": "Bomba de sentina de la sala de máquinas: instalación de la tubería del sistema de bombeo", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_07_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo en el taller, con la instalación de los rodamientos", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_08_bow-thruster.jpg", "texto": "Bow Thruster: armado del núcleo en el taller, con la instalación de los rodamientos", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_09_eje-cola.jpg", "texto": "Eje de cola: extracción del eje y de las cajas de sellos de proa y popa para llevarlos al taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_10_eje-cola.jpg", "texto": "Eje de cola: extracción del eje y de las cajas de sellos de proa y popa para llevarlos al taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_11_eje-cola.jpg", "texto": "Eje de cola: extracción del eje y de las cajas de sellos de proa y popa para llevarlos al taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_12_eje-cola.jpg", "texto": "Eje de cola: extracción del eje y de las cajas de sellos de proa y popa para llevarlos al taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_13_sello-acople.jpg", "texto": "Sello interno del acople: retenedora del acople de la reductora extraída para reemplazarla", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_14_sello-acople.jpg", "texto": "Sello interno del acople: retenedora del acople de la reductora extraída para reemplazarla", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_15_tomas-mar.jpg", "texto": "Tomas de mar: limpieza y pintura de la línea principal y prueba hidrostática de las válvulas en el taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_16_tomas-mar.jpg", "texto": "Tomas de mar: limpieza y pintura de la línea principal y prueba hidrostática de las válvulas en el taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_17_tomas-mar.jpg", "texto": "Tomas de mar: limpieza y pintura de la línea principal y prueba hidrostática de las válvulas en el taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_18_tomas-mar.jpg", "texto": "Tomas de mar: limpieza y pintura de la línea principal y prueba hidrostática de las válvulas en el taller", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "video", "archivo": "registro/s10/i27_maq_video-prueba-hidrostatica-valvulas.mp4", "texto": "Prueba hidrostática de una válvula de las tomas de mar", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_19_fondo-sentina.jpg", "texto": "Fondo de la sentina bajo la reductora: soldadura de la plancha nueva terminada", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_20_fondo-sentina.jpg", "texto": "Fondo de la sentina bajo la reductora: soldadura de la plancha nueva terminada", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_21_tuberias.jpg", "texto": "Tuberías de la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_22_tuberias.jpg", "texto": "Tuberías de la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/i27_maq_23_winche-proa.jpg", "texto": "Winche de proa estribor: condición interna de los platos; necesitan maquinado, que se hará en Panamá", "grupo": "Sala de máquinas · Ingeniería, 27 nov" },
         { "tipo": "video", "archivo": "registro/s10/n26_eje_02_video-estado.mp4", "texto": "Recorrido del estado del eje en la sección que dejó al descubierto la camisa (37 s)", "grupo": "Eje de cola · 26 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n26_eje_01_dano-in-situ.jpg", "texto": "Daño visto en sitio en la sección donde salió la camisa: rayado y fisura pronunciada", "grupo": "Eje de cola · 26 nov" },
         { "tipo": "foto", "archivo": "registro/s10/i26_maq_01_bomba-carga-5.jpg", "texto": "Bomba de carga #5 babor: sigue la reparación de la tubería de succión", "grupo": "Sala de máquinas · Ingeniería, 26 nov" },
