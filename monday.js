@@ -5202,7 +5202,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 90.3,
+     "pct": 91.4,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5239,10 +5239,10 @@ window.DIQUE_MONDAY = {
        "id": "13396487487",
        "nombre": "§02 · Servicios",
        "peso": 10.71,
-       "avance": "70%",
-       "pct": 70,
+       "avance": "80%",
+       "pct": 80,
        "cancelado": false,
-       "ponderado": 7.497,
+       "ponderado": 8.568,
        "medicion": null,
        "monto": 83872,
        "nota": null
@@ -8430,13 +8430,13 @@ window.DIQUE_MONDAY = {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 37.605000000000004
+   "avanceDias": 37.989999999999995
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 91.39500000000001
+   "avanceDias": 91.78
   }
  },
  "historial": [
@@ -17048,7 +17048,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-01",
-   "avance": 79.47,
+   "avance": 79.81,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -17247,111 +17247,20 @@ window.DIQUE_MONDAY = {
     "13098338352": 0,
     "13098337112": 100,
     "13098334682": 100,
-    "13098338054": 90.3,
+    "13098338054": 91.4,
     "13278839703": 50,
     "13346969104": 75
    }
   }
  ],
- "_huella": "11696b688442",
+ "_huella": "dc66fe9a0bcd",
  "cambiosLectura": [
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Salida del astillero",
-   "campo": "Fecha Real",
-   "antes": "2026-12-07 a 2026-12-07",
-   "ahora": "2026-12-08 a 2026-12-08"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Salida del astillero",
-   "campo": "Diferencia",
-   "antes": "14",
-   "ahora": "15"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Traslado a Panama",
-   "campo": "Fecha Real",
-   "antes": "2026-12-08 a 2026-12-11",
-   "ahora": "2026-12-09 a 2026-12-12"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Traslado a Panama",
-   "campo": "Diferencia",
-   "antes": "16",
-   "ahora": "17"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-11 a 2026-12-16",
-   "ahora": "2026-12-12 a 2026-12-17"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "16",
-   "ahora": "17"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Foam – Agente Espumógeno",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "75%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote de Rescate – Casco",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote de Rescate – Casco",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-01"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida.",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida.",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-01"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote Salvavidas – Alquiler andamio para Mantenimiento",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bote Salvavidas – Alquiler andamio para Mantenimiento",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-01"
-  },
   {
    "tablero": "P3. Técnico",
    "trabajo": "Astillero",
    "campo": "Avance (subelementos)",
-   "antes": "86.4 %",
-   "ahora": "90.3 %"
+   "antes": "90.3 %",
+   "ahora": "91.4 %"
   }
  ],
  "observaciones": [
@@ -17413,7 +17322,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 90.3 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 91.4 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
