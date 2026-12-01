@@ -55,9 +55,10 @@ window.DIQUE_NOTAS = {
   // 9 nov (más tarde): Cubierta también pasa a Completa en la Semana 8; solo Contabilidad queda en Pendiente (indicación del usuario).
   // 13 nov: Contabilidad pasa a Completa en la Semana 8; todos los departamentos en Completa (indicación del usuario).
   // 27 nov: Contabilidad pasa a Parcial en la Semana 8 (indicación del usuario).
+  // 1 dic: Contabilidad pasa a Pendiente, no ha actualizado (indicación del usuario).
   "entrega": {
     "S5": "Completa",
     "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Pendiente" },
-    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Parcial" }
+    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Pendiente" }
   }
 };
