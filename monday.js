@@ -5,7 +5,7 @@
 window.DIQUE_MONDAY = {
  "proyecto": "Kelly Trader",
  "fuente": "Monday · GESTIÓN DE DIQUES / KELLY TRADER",
- "extraido": "2026-11-30",
+ "extraido": "2026-12-01",
  "cronograma": [
   {
    "id": "13095528116",
@@ -171,11 +171,11 @@ window.DIQUE_MONDAY = {
     "2026-11-23"
    ],
    "real": [
-    "2026-12-07",
-    "2026-12-07"
+    "2026-12-08",
+    "2026-12-08"
    ],
-   "diferencia": 14,
-   "actualizado": "2026-11-27"
+   "diferencia": 15,
+   "actualizado": "2026-12-01"
   },
   {
    "id": "13233510296",
@@ -188,11 +188,11 @@ window.DIQUE_MONDAY = {
     "2026-11-25"
    ],
    "real": [
-    "2026-12-08",
-    "2026-12-11"
+    "2026-12-09",
+    "2026-12-12"
    ],
-   "diferencia": 16,
-   "actualizado": "2026-11-27"
+   "diferencia": 17,
+   "actualizado": "2026-12-01"
   },
   {
    "id": "13095528126",
@@ -205,11 +205,11 @@ window.DIQUE_MONDAY = {
     "2026-11-30"
    ],
    "real": [
-    "2026-12-11",
-    "2026-12-16"
+    "2026-12-12",
+    "2026-12-17"
    ],
-   "diferencia": 16,
-   "actualizado": "2026-11-27"
+   "diferencia": 17,
+   "actualizado": "2026-12-01"
   },
   {
    "id": "13095528127",
@@ -4869,8 +4869,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Foam – Agente Espumógeno",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "75%",
+     "pct": 75,
      "cancelado": false,
      "duracion": 2,
      "tipo": "Mandatorio",
@@ -4886,7 +4886,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-01",
      "costo": "aprobado"
     },
     {
@@ -4894,8 +4894,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bote de Rescate – Casco",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 2,
      "tipo": "Mandatorio",
@@ -4907,11 +4907,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 450,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-01",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-26",
+     "actualizado": "2026-12-01",
      "costo": "aprobado"
     },
     {
@@ -4969,8 +4969,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida.",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Mandatorio",
@@ -4982,11 +4982,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 2400,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-01",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-26",
+     "actualizado": "2026-12-01",
      "costo": "descartado"
     },
     {
@@ -4994,8 +4994,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bote Salvavidas – Alquiler andamio para Mantenimiento",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Mandatorio",
@@ -5007,11 +5007,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 2415,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-01",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-27",
+     "actualizado": "2026-12-01",
      "costo": "descartado"
     },
     {
@@ -5202,7 +5202,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 86.4,
+     "pct": 90.3,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5251,10 +5251,10 @@ window.DIQUE_MONDAY = {
        "id": "13396487489",
        "nombre": "§03 · HSE / gas free",
        "peso": 0.84,
-       "avance": "70%",
-       "pct": 70,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 0.588,
+       "ponderado": 0.84,
        "medicion": null,
        "monto": 6558,
        "nota": null
@@ -5299,10 +5299,10 @@ window.DIQUE_MONDAY = {
        "id": "13396516945",
        "nombre": "§07 · Rejillas y cajas de mar",
        "peso": 0.49,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 0.392,
+       "ponderado": 0.49,
        "medicion": null,
        "monto": 3854,
        "nota": null
@@ -5311,10 +5311,10 @@ window.DIQUE_MONDAY = {
        "id": "13396516947",
        "nombre": "§08 · Thruster",
        "peso": 0.21,
-       "avance": "75%",
-       "pct": 75,
+       "avance": "85%",
+       "pct": 85,
        "cancelado": false,
-       "ponderado": 0.1575,
+       "ponderado": 0.1785,
        "medicion": null,
        "monto": 1626,
        "nota": null
@@ -5362,10 +5362,10 @@ window.DIQUE_MONDAY = {
        "id": "13396533611",
        "nombre": "§13 · Acero — Tanque 1 Babor (IFO 1P) · corte",
        "peso": 1.13,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 1.017,
+       "ponderado": 1.13,
        "medicion": "2026-11-10",
        "monto": 8834,
        "nota": {
@@ -5377,10 +5377,10 @@ window.DIQUE_MONDAY = {
        "id": "13396533612",
        "nombre": "§13 · Acero — Tanque 1 Estribor (IFO 1S) · corte",
        "peso": 1.13,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 0.904,
+       "ponderado": 1.13,
        "medicion": "2026-11-10",
        "monto": 8834,
        "nota": {
@@ -5407,10 +5407,10 @@ window.DIQUE_MONDAY = {
        "id": "13396533614",
        "nombre": "§13 · Acero — Estructura interna y sobre cubierta",
        "peso": 11.02,
-       "avance": "70%",
-       "pct": 70,
+       "avance": "85%",
+       "pct": 85,
        "cancelado": false,
-       "ponderado": 7.714,
+       "ponderado": 9.367,
        "medicion": null,
        "monto": 86203,
        "nota": null
@@ -5455,10 +5455,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519503",
        "nombre": "§17 · Mantenimiento de válvulas y filtros",
        "peso": 1.64,
-       "avance": "70%",
-       "pct": 70,
+       "avance": "80%",
+       "pct": 80,
        "cancelado": false,
-       "ponderado": 1.148,
+       "ponderado": 1.312,
        "medicion": null,
        "monto": 12844,
        "nota": null
@@ -5467,10 +5467,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519505",
        "nombre": "§18 · Trabajos varios",
        "peso": 2.68,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "85%",
+       "pct": 85,
        "cancelado": false,
-       "ponderado": 2.144,
+       "ponderado": 2.278,
        "medicion": null,
        "monto": 20999,
        "nota": null
@@ -5479,10 +5479,10 @@ window.DIQUE_MONDAY = {
        "id": "13397339895",
        "nombre": "§13 · Acero — Tanque 2 Estribor (MGO 2S) · corte",
        "peso": 1.13,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 1.017,
+       "ponderado": 1.13,
        "medicion": "2026-11-10",
        "monto": 8834,
        "nota": {
@@ -5581,10 +5581,10 @@ window.DIQUE_MONDAY = {
        "id": "13457167596",
        "nombre": "§13 · Acero — Lámina plana cubierta y costado",
        "peso": 6.66,
-       "avance": "85%",
-       "pct": 85,
+       "avance": "90%",
+       "pct": 90,
        "cancelado": false,
-       "ponderado": 5.661,
+       "ponderado": 5.994,
        "medicion": "2026-11-10",
        "monto": 52074,
        "nota": {
@@ -5608,10 +5608,10 @@ window.DIQUE_MONDAY = {
        "id": "13488448723",
        "nombre": "§13 · Acero — Tanque 3 Babor (IFO 3P) · instalación",
        "peso": 2.64,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.376,
+       "ponderado": 2.64,
        "medicion": "2026-11-13",
        "monto": 20614,
        "nota": null
@@ -5668,10 +5668,10 @@ window.DIQUE_MONDAY = {
        "id": "13488448724",
        "nombre": "§13 · Acero — Tanque 5 Babor (IFO 5P) · instalación",
        "peso": 2.64,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.376,
+       "ponderado": 2.64,
        "medicion": "2026-11-13",
        "monto": 20614,
        "nota": null
@@ -5680,10 +5680,10 @@ window.DIQUE_MONDAY = {
        "id": "13488437762",
        "nombre": "§13 · Acero — Tanque 5 Estribor (IFO 5S) · instalación",
        "peso": 2.64,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.376,
+       "ponderado": 2.64,
        "medicion": "2026-11-13",
        "monto": 20614,
        "nota": null
@@ -8424,19 +8424,19 @@ window.DIQUE_MONDAY = {
    "lineas": 19,
    "conDuracion": 15,
    "duracion": 39,
-   "avanceDias": 23.5
+   "avanceDias": 27.5
   },
   "tecnico": {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 36.239999999999995
+   "avanceDias": 37.605000000000004
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 86.03
+   "avanceDias": 91.39500000000001
   }
  },
  "historial": [
@@ -17045,10 +17045,315 @@ window.DIQUE_MONDAY = {
     "13278839703": 50,
     "13346969104": 75
    }
+  },
+  {
+   "fecha": "2026-12-01",
+   "avance": 79.47,
+   "pct": {
+    "13256760608": 100,
+    "13256760158": 100,
+    "13043921163": 0,
+    "13043943307": 0,
+    "13095643040": 0,
+    "13095617046": 0,
+    "13095599940": 0,
+    "13095599941": 0,
+    "13095594034": 0,
+    "13095599992": 0,
+    "13095616880": 0,
+    "13095570221": 0,
+    "13095594157": 0,
+    "13095604569": 0,
+    "13095643042": 0,
+    "13095593116": 0,
+    "13095643083": 0,
+    "13095604666": 0,
+    "13095604667": 0,
+    "13095605104": 0,
+    "13095599993": 0,
+    "13043922222": 100,
+    "13043922221": 0,
+    "13043922220": 0,
+    "13043936425": 0,
+    "13043922218": 0,
+    "13043922219": 0,
+    "13043936426": 0,
+    "13043924490": 0,
+    "13043950469": 0,
+    "13043924377": 0,
+    "13043924378": 0,
+    "13043924379": 0,
+    "13043924375": 0,
+    "13043945523": 0,
+    "13043950430": 0,
+    "13043945522": 0,
+    "13043950431": 0,
+    "13095604901": 0,
+    "13095604668": 0,
+    "13095617389": 0,
+    "13095570185": 0,
+    "13428126280": 100,
+    "13428159726": 100,
+    "13256760157": 100,
+    "13256755192": 75,
+    "13256755203": 96,
+    "13256744926": 75,
+    "13256760609": 93,
+    "13256744868": 93,
+    "13043950472": 0,
+    "13043945735": 0,
+    "13043950470": 0,
+    "13043945736": 0,
+    "13043932303": 0,
+    "13043932345": 0,
+    "13043924491": 0,
+    "13043950471": 0,
+    "13043950468": 0,
+    "13043924492": 0,
+    "13043924547": 0,
+    "13043924548": 0,
+    "13043932301": 0,
+    "13043943301": 0,
+    "13043943303": 0,
+    "13043943305": 0,
+    "13043932352": 0,
+    "13095643646": 0,
+    "13095605151": 0,
+    "13095616903": 0,
+    "13095643870": 0,
+    "13095616905": 0,
+    "13095599004": 0,
+    "13095600128": 0,
+    "13095643647": 0,
+    "13095642636": 0,
+    "13095599565": 0,
+    "13095643648": 0,
+    "13095569998": 100,
+    "13043941391": 0,
+    "13095616904": 0,
+    "13373451881": 100,
+    "13373417444": 93,
+    "13043924545": 0,
+    "13043924546": 0,
+    "13095643872": 0,
+    "13095605154": 0,
+    "13095643873": 0,
+    "13095570205": 0,
+    "13043941390": 0,
+    "13043924488": 0,
+    "13095643937": 100,
+    "13095604536": 0,
+    "13095613807": 0,
+    "13277138828": 100,
+    "13277158049": 25,
+    "13277104868": 25,
+    "13277169481": 75,
+    "13277138491": 0,
+    "13277157364": 96,
+    "13043950429": 0,
+    "13043932348": 0,
+    "13043921752": 0,
+    "13043936427": 0,
+    "13043950425": 0,
+    "13043950426": 0,
+    "13043941394": 0,
+    "13043945527": 0,
+    "13043950423": 0,
+    "13043950424": 0,
+    "13043950428": 0,
+    "13043950427": 0,
+    "13043932349": 0,
+    "13043922215": 0,
+    "13043922216": 0,
+    "13043922217": 0,
+    "13095628677": 0,
+    "13095603677": 0,
+    "13256760245": 83,
+    "13095637379": 0,
+    "13095603385": 0,
+    "13256760246": 50,
+    "13043924495": 0,
+    "13043924496": 0,
+    "13043932347": 0,
+    "13043924493": 0,
+    "13043945526": 0,
+    "13043945524": 0,
+    "13095638228": 0,
+    "13095637451": 0,
+    "13043921183": 0,
+    "13095613978": 0,
+    "13095637378": 0,
+    "13095603722": 0,
+    "13095603720": 75,
+    "13043932296": 0,
+    "13043932299": 0,
+    "13095613430": 0,
+    "13095628540": 75,
+    "13256755102": 75,
+    "13095637314": 0,
+    "13095603679": 100,
+    "13256760623": 100,
+    "13256755233": 100,
+    "13256755205": 100,
+    "13256755234": 100,
+    "13043936421": 0,
+    "13043936422": 0,
+    "13043936423": 0,
+    "13043941389": 0,
+    "13043936424": 0,
+    "13043943240": 0,
+    "13043943242": 0,
+    "13043943244": 0,
+    "13043941395": 0,
+    "13043941393": 0,
+    "13095614175": 0,
+    "13095603678": 0,
+    "13095603531": 0,
+    "13095614176": 0,
+    "13095603889": 0,
+    "13043932350": 0,
+    "13043936420": 0,
+    "13256755103": 25,
+    "13256755204": 75,
+    "13256755193": 50,
+    "13277158044": 75,
+    "13043921754": 0,
+    "13095638257": 0,
+    "13095602832": 0,
+    "13095613982": 0,
+    "13428203940": 100,
+    "13098327837": 100,
+    "13098295887": 100,
+    "13127441793": 100,
+    "13098328358": 0,
+    "13098327364": 0,
+    "13127948545": 100,
+    "13238699549": 100,
+    "13098338467": 25,
+    "13098367009": 25,
+    "13098306630": 0,
+    "13098338326": 0,
+    "13098327946": 75,
+    "13212064635": 75,
+    "13212017532": 100,
+    "13212064416": 0,
+    "13315637430": 0,
+    "13315624518": 100,
+    "13315624594": 100,
+    "13315655864": 0,
+    "13098327907": 50,
+    "13098326970": 100,
+    "13098333423": 0,
+    "13098338352": 0,
+    "13098337112": 100,
+    "13098334682": 100,
+    "13098338054": 90.3,
+    "13278839703": 50,
+    "13346969104": 75
+   }
   }
  ],
- "_huella": "acf49400371a",
- "cambiosLectura": [],
+ "_huella": "11696b688442",
+ "cambiosLectura": [
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Fecha Real",
+   "antes": "2026-12-07 a 2026-12-07",
+   "ahora": "2026-12-08 a 2026-12-08"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Diferencia",
+   "antes": "14",
+   "ahora": "15"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Fecha Real",
+   "antes": "2026-12-08 a 2026-12-11",
+   "ahora": "2026-12-09 a 2026-12-12"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Diferencia",
+   "antes": "16",
+   "ahora": "17"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-11 a 2026-12-16",
+   "ahora": "2026-12-12 a 2026-12-17"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "16",
+   "ahora": "17"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Foam – Agente Espumógeno",
+   "campo": "Estado",
+   "antes": "25%",
+   "ahora": "75%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote de Rescate – Casco",
+   "campo": "Estado",
+   "antes": "25%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote de Rescate – Casco",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-01"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida.",
+   "campo": "Estado",
+   "antes": "25%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida.",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-01"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote Salvavidas – Alquiler andamio para Mantenimiento",
+   "campo": "Estado",
+   "antes": "25%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Bote Salvavidas – Alquiler andamio para Mantenimiento",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-01"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "Avance (subelementos)",
+   "antes": "86.4 %",
+   "ahora": "90.3 %"
+  }
+ ],
  "observaciones": [
   {
    "nivel": "info",
@@ -17084,7 +17389,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 15 trabajo(s) planificado(s) · 7 en ejecución · 5 finalizado(s) · 3 por iniciar."
+   "texto": "P2. Cubierta: 15 trabajo(s) planificado(s) · 4 en ejecución · 8 finalizado(s) · 3 por iniciar."
   },
   {
    "nivel": "aviso",
@@ -17096,11 +17401,19 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "P3. Técnico · \"Astillero\" · §13 · Acero — Lámina plana cubierta y costado: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 5.66. El dashboard usa 5.66; en Monday falta la etiqueta \"85%\" en la fórmula."
+   "texto": "P3. Técnico · \"Astillero\" · §08 · Thruster: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 0.18. El dashboard usa 0.18; en Monday falta la etiqueta \"85%\" en la fórmula."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "P3. Técnico · \"Astillero\" · §13 · Acero — Estructura interna y sobre cubierta: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 9.37. El dashboard usa 9.37; en Monday falta la etiqueta \"85%\" en la fórmula."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "P3. Técnico · \"Astillero\" · §18 · Trabajos varios: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 2.28. El dashboard usa 2.28; en Monday falta la etiqueta \"85%\" en la fórmula."
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 86.4 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 90.3 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
@@ -17120,23 +17433,23 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-11; revisar la fase."
+   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-11; revisar la fase."
+   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-11; revisar la fase."
+   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-11; revisar la fase."
+   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-11; revisar la fase."
+   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
   },
   {
    "nivel": "aviso",
