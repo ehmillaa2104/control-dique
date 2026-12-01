@@ -544,10 +544,10 @@
       if (!/^(complet|parcial)/.test(t) && nota) t = String(nota).toLowerCase();
       return ENTREGA[t.startsWith("complet") ? 2 : t.startsWith("parcial") ? 1 : 0]; };
     const nom = (s) => `Semana ${s.semana.slice(1)}${s.fecha ? " · " + esc(s.fecha) : ""}`;
+    // Sin tooltip con el historial de semanas: las semanas anteriores no reflejan lo que pasó (pedido del usuario, 1 dic)
     const items = P.equipos.map((e) => {
       const [txt, cls] = est(e, ult);
-      const tip = `<b>${esc(e.nombre)}</b>${pasadas.map((s) => rowT(nom(s), esc(est(e, s)[0]))).join("")}`;
-      return `<span class="ent-i" ${tipAttr(tip)}><b>${esc(e.nombre)}</b><span class="chip ${cls}">${txt}</span></span>`;
+      return `<span class="ent-i"><b>${esc(e.nombre)}</b><span class="chip ${cls}">${txt}</span></span>`;
     }).join("");
     return card("Cumplimiento · entrega de información semanal", `<div class="sem-ent"><div class="ent-l">${items}</div></div>`, { cls: "wide", right: `${nom(ult)} · sin cargar = pendiente` });
   }
