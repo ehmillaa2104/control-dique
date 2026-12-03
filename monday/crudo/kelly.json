@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-02",
+ "extraido": "2026-12-03",
  "boards": [
   {
    "id": "18435454602",
@@ -22004,7 +22004,7 @@
       "id": "13277158049",
       "name": "Control local de propulsión + Cargador de batería #2",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-11-20T19:30:22Z",
+      "updated_at": "2026-12-02T21:50:06Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -22056,7 +22056,7 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:30:22 UTC"
+        "text": "2026-12-02 21:50:06 UTC"
        },
        {
         "id": "color_mm7yb2cs",
@@ -22066,7 +22066,7 @@
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-02"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -22097,7 +22097,7 @@
       "id": "13277104868",
       "name": "Bow thruster (punto neutro) + Panel bombas verticales 350 kW",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-11-20T19:30:35Z",
+      "updated_at": "2026-12-02T21:50:11Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -22149,17 +22149,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:30:35 UTC"
+        "text": "2026-12-02 21:50:11 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "25%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-02"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -22188,9 +22188,9 @@
      },
      {
       "id": "13277169481",
-      "name": "Auto pilot + Sewage (motor y compresor)",
+      "name": "Auto pilot (motor y compresor)",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-11-20T19:22:20Z",
+      "updated_at": "2026-12-02T21:52:21Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -22242,12 +22242,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:20 UTC"
+        "text": "2026-12-02 21:52:21 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "83%"
        },
        {
         "id": "date_mm7yv15j",
@@ -22376,7 +22376,7 @@
       "id": "13277157364",
       "name": "Indicador De Angulo de Timón",
       "created_at": "2026-10-13T14:45:35Z",
-      "updated_at": "2026-11-27T20:07:32Z",
+      "updated_at": "2026-12-02T21:52:58Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -22428,7 +22428,7 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-27 20:07:32 UTC"
+        "text": "2026-12-02 21:52:58 UTC"
        },
        {
         "id": "color_mm7yb2cs",
@@ -22438,7 +22438,7 @@
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": "2026-11-27"
+        "text": "2026-12-02"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -24143,7 +24143,7 @@
       "id": "13256760245",
       "name": "Grúa de medianía — limit switch, controles y mangueras",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-27T20:09:22Z",
+      "updated_at": "2026-12-02T21:53:17Z",
       "group": {
        "id": "group_mm7d4a01",
        "title": "1.13 Grúas"
@@ -24195,12 +24195,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-27 20:09:22 UTC"
+        "text": "2026-12-02 21:53:17 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "83%"
+        "text": "93%"
        },
        {
         "id": "date_mm7yv15j",
@@ -24422,7 +24422,7 @@
       "id": "13256760246",
       "name": "Winche de proa estribor — motor hidráulico sin fuerza",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-27T20:10:35Z",
+      "updated_at": "2026-12-02T21:54:29Z",
       "group": {
        "id": "group_mm7dc52c",
        "title": "1.14 Winches"
@@ -24474,17 +24474,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-27 20:10:35 UTC"
+        "text": "2026-12-02 21:54:29 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "50%"
+        "text": "75%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-02"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -25631,7 +25631,7 @@
       "id": "13095603720",
       "name": "Pala y mecha del timón — inspección, sellos y rodamientos",
       "created_at": "2026-09-21T16:19:01Z",
-      "updated_at": "2026-11-20T19:22:31Z",
+      "updated_at": "2026-12-02T21:54:40Z",
       "group": {
        "id": "group_mm7df5ez",
        "title": "1.16 Sistema de Timón"
@@ -25683,12 +25683,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:31 UTC"
+        "text": "2026-12-02 21:54:40 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "83%"
        },
        {
         "id": "date_mm7yv15j",
@@ -26003,7 +26003,7 @@
       "id": "13095628540",
       "name": "Eje de cola — sellos e inspección",
       "created_at": "2026-09-21T16:19:02Z",
-      "updated_at": "2026-11-20T19:22:34Z",
+      "updated_at": "2026-12-02T21:54:48Z",
       "group": {
        "id": "group_mm7d5br9",
        "title": "1.17 Sistema de Propulsión"
@@ -26055,12 +26055,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:34 UTC"
+        "text": "2026-12-02 21:54:48 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "83%"
        },
        {
         "id": "date_mm7yv15j",
@@ -26096,7 +26096,7 @@
       "id": "13256755102",
       "name": "Sello interno del acople del eje de paso variable",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-20T19:22:36Z",
+      "updated_at": "2026-12-02T21:54:50Z",
       "group": {
        "id": "group_mm7d5br9",
        "title": "1.17 Sistema de Propulsión"
@@ -26148,12 +26148,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:36 UTC"
+        "text": "2026-12-02 21:54:50 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "83%"
        },
        {
         "id": "date_mm7yv15j",
@@ -28328,7 +28328,7 @@
       "id": "13256755103",
       "name": "Línea de overflow hacia el sludge tank",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-27T20:13:43Z",
+      "updated_at": "2026-12-02T21:55:34Z",
       "group": {
        "id": "group_mm832tvw",
        "title": "1.22 Sistema de Sentinas, Lodos y Aguas Residuales"
@@ -28337,7 +28337,7 @@
        {
         "id": "color_mm6wsp0z",
         "type": "status",
-        "text": "Dique"
+        "text": "Post-dique"
        },
        {
         "id": "dropdown_mm70s99n",
@@ -28380,12 +28380,12 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-27 20:13:43 UTC"
+        "text": "2026-12-02 21:55:34 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "25%"
+        "text": "0%"
        },
        {
         "id": "date_mm7yv15j",
@@ -28421,7 +28421,7 @@
       "id": "13256755204",
       "name": "Reparación del fondo de la sentina de máquinas (bajo la reductora)",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-20T19:22:53Z",
+      "updated_at": "2026-12-02T21:55:46Z",
       "group": {
        "id": "group_mm832tvw",
        "title": "1.22 Sistema de Sentinas, Lodos y Aguas Residuales"
@@ -28473,17 +28473,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:53 UTC"
+        "text": "2026-12-02 21:55:46 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-02"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -28514,7 +28514,7 @@
       "id": "13256755193",
       "name": "Reparación de fuga en el tanque de sewage",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-20T19:37:52Z",
+      "updated_at": "2026-12-02T21:56:43Z",
       "group": {
        "id": "group_mm832tvw",
        "title": "1.22 Sistema de Sentinas, Lodos y Aguas Residuales"
@@ -28523,7 +28523,7 @@
        {
         "id": "color_mm6wsp0z",
         "type": "status",
-        "text": "Pre-dique"
+        "text": "Dique"
        },
        {
         "id": "dropdown_mm70s99n",
@@ -28566,7 +28566,7 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:37:52 UTC"
+        "text": "2026-12-02 21:56:43 UTC"
        },
        {
         "id": "color_mm7yb2cs",
