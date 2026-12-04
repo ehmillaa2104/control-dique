@@ -7688,9 +7688,9 @@ window.DIQUE_MONDAY = {
   },
   {
    "id": "13663263893",
-   "nombre": "Bote de caída libre: bajarlo, pintarlo y mantenimiento de estructura y pescante",
+   "nombre": "Bote salvavidas: bajarlo, pintarlo y mantenimiento de estructura y pescante",
    "creado": "2026-11-27",
-   "tipo": "Alcance",
+   "tipo": "Alcance, Tiempo",
    "costo": 4000,
    "dias": null,
    "estado": "Solicitado",
@@ -7699,7 +7699,7 @@ window.DIQUE_MONDAY = {
    "actividades": [
     "13315624594"
    ],
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-04"
   },
   {
    "id": "13663203576",
@@ -17871,7 +17871,7 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "b003715a4112",
+ "_huella": "1e1d3609442c",
  "cambiosLectura": [],
  "observaciones": [
   {
