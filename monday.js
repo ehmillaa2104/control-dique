@@ -7690,10 +7690,10 @@ window.DIQUE_MONDAY = {
    "id": "13663263893",
    "nombre": "Bote salvavidas: bajarlo, pintarlo y mantenimiento de estructura y pescante",
    "creado": "2026-11-27",
-   "tipo": "Alcance, Tiempo",
+   "tipo": "Alcance, Costo, Calidad",
    "costo": 4000,
    "dias": null,
-   "estado": "Solicitado",
+   "estado": "Rechazado",
    "aprobado": null,
    "cc": "2.2.1 Cuenta de Astillero",
    "actividades": [
@@ -17871,7 +17871,7 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "1e1d3609442c",
+ "_huella": "49b08be6b78c",
  "cambiosLectura": [],
  "observaciones": [
   {
