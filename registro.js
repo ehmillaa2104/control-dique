@@ -13,15 +13,21 @@ window.DIQUE_REGISTRO = {
       "semana": 11,
       "desde": "2026-11-29",
       "hasta": "2026-12-05",
-      "fuente": "Reporte de trabajos del superintendente (1 dic) e informe diario de Ingeniería (30 nov)",
+      "fuente": "Reportes del superintendente (1 y 4 dic) e informe diario de Ingeniería (30 nov)",
       "avance": [
         { "zona": "Temas importantes", "items": [
+          { "txt": "Eje de cola: la instalación arranca hoy y toma alrededor de tres días. Es el trabajo que marca la salida del dique", "extra": "4 dic" },
+          { "txt": "Aceros: se prevé que queden terminados mañana", "extra": "4 dic" },
+          { "txt": "Bow Thruster: ya se está armando para instalarlo", "extra": "4 dic" },
+          { "txt": "Pendiente el ingreso de una transferencia por US$ 275.000", "extra": "4 dic" },
           { "txt": "Eje de cola, timón y Bow Thruster: se trabaja en los tres sistemas a la vez en el taller. Pruebas de tintas penetrantes en las palas y rectificación de los liners de la caja de sello del eje de cola", "extra": "1 dic" },
           { "txt": "Tanque 1 estribor, el más atrasado: terminó la instalación de láminas y arrancó la soldadura. En el mamparo contra el deep tank se colocan láminas para empezar a soldar al día siguiente", "extra": "1 dic" },
           { "txt": "Mamparos de los tanques de carga terminados en 2 babor, 3 babor, 3 estribor, 4 babor, 5 babor y 5 estribor: se desmonta el andamio y se limpian las recogeras", "extra": "1 dic" },
           { "txt": "Insertos del casco en el cuarto de máquinas: los dos terminados", "extra": "1 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
+          { "txt": "Eje de cola: comienza la instalación, con una duración estimada de tres días. Después siguen el armado final, la desvarada y las pruebas", "extra": "4 dic" },
+          { "txt": "Bow Thruster: armado en curso para proceder con la instalación", "extra": "4 dic" },
           { "txt": "Eje de cola, timón y Bow Thruster en el taller, los tres a la vez. Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov) y liners de la caja de sello rectificados (1 dic). Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov) y palas terminadas con sus bridas (1 dic)", "extra": "1 dic" }
         ] },
         { "zona": "Sala de máquinas", "items": [
@@ -30,6 +36,7 @@ window.DIQUE_REGISTRO = {
           { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "30 nov" }
         ] },
         { "zona": "Tanques de carga", "items": [
+          { "txt": "Se prevé que los trabajos de acero queden terminados mañana", "extra": "4 dic" },
           { "txt": "Tanque 1 estribor: instalación de láminas terminada y soldadura en curso. En el mamparo contra el deep tank se están colocando láminas para iniciar la soldadura al día siguiente", "extra": "1 dic" },
           { "txt": "Tanque 2 estribor: instalación de láminas casi terminada; enseguida arranca la soldadura", "extra": "1 dic" },
           { "txt": "Tanque 3 babor: terminado y entregado; queda pendiente la prueba física con agua", "extra": "1 dic" },
@@ -40,6 +47,11 @@ window.DIQUE_REGISTRO = {
         ] }
       ],
       "medios": [
+        { "tipo": "foto", "archivo": "registro/s11/d04_eje_01_eje-mecanizado.jpg", "texto": "Eje de cola en el torno: la zona reparada ya mecanizada y pulida", "grupo": "Eje de cola · taller · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_eje_02_alojamiento-torno.jpg", "texto": "Alojamiento del eje montado en el torno para su mecanizado", "grupo": "Eje de cola · taller · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_eje_03_alojamiento-mecanizado.jpg", "texto": "Alojamiento mecanizado, con el asiento listo para recibir el eje", "grupo": "Eje de cola · taller · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_eje_04_alojamiento-interior.jpg", "texto": "Interior del alojamiento, con el buje y el asiento del sello a la vista", "grupo": "Eje de cola · taller · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_casco_01_proa.jpg", "texto": "Proa del buque en el dique, con el casco pintado y rotulado", "grupo": "Casco · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_01.jpg", "texto": "Armado de rodamientos y bujes de bronce sobre banco en el taller", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_02.jpg", "texto": "Liners de la caja de sello del eje de cola rectificados, con sus sellos", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_03.jpg", "texto": "Palas de la hélice con prueba de tintas penetrantes", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
