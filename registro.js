@@ -16,6 +16,7 @@ window.DIQUE_REGISTRO = {
       "fuente": "Reportes del superintendente (1 y 4 dic) e informe diario de Ingeniería (30 nov)",
       "avance": [
         { "zona": "Temas importantes", "items": [
+          { "txt": "Bote salvavidas: se descarta la reparación por el estado del laminado y de las fundaciones. Sale del alcance de este dique", "extra": "4 dic" },
           { "txt": "Eje de cola: la instalación arranca hoy y toma alrededor de tres días. Es el trabajo que marca la salida del dique", "extra": "4 dic" },
           { "txt": "Aceros: se prevé que queden terminados mañana", "extra": "4 dic" },
           { "txt": "Bow Thruster: ya se está armando para instalarlo", "extra": "4 dic" },
@@ -35,6 +36,10 @@ window.DIQUE_REGISTRO = {
           { "txt": "Bomba de respaldo de agua dulce de la máquina principal: llegó del taller de mantenimiento y se instaló", "extra": "terminado · 30 nov" },
           { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "30 nov" }
         ] },
+        { "zona": "Cubierta y salvamento", "items": [
+          { "txt": "Bote salvavidas: inspección con el bote en tierra sobre durmientes. Es un bote totalmente cerrado, arriado por pescante de gravedad. Presenta fractura y delaminación del laminado de fibra de vidrio alrededor de la fundación del gancho de proa, corrosión avanzada de los herrajes de acero embebidos en esa zona, una grieta pasante en la unión entre la caseta y el casco y pérdida generalizada de gelcoat. El bote ya venía rotulado OUT OF SERVICE", "extra": "4 dic" },
+          { "txt": "Se decidió descartar la reparación: el daño está en las fundaciones del gancho de izaje y del sistema de arriado, es decir en los puntos que toman la carga del bote con gente a bordo. Una reparación estructural ahí debe ejecutarse con el procedimiento del fabricante y con aprobación de clase, lo que queda fuera del alcance y del plazo de este dique", "extra": "4 dic" }
+        ] },
         { "zona": "Tanques de carga", "items": [
           { "txt": "Se prevé que los trabajos de acero queden terminados mañana", "extra": "4 dic" },
           { "txt": "Tanque 1 estribor: instalación de láminas terminada y soldadura en curso. En el mamparo contra el deep tank se están colocando láminas para iniciar la soldadura al día siguiente", "extra": "1 dic" },
@@ -52,6 +57,13 @@ window.DIQUE_REGISTRO = {
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_03_alojamiento-mecanizado.jpg", "texto": "Alojamiento mecanizado, con el asiento listo para recibir el eje", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_04_alojamiento-interior.jpg", "texto": "Interior del alojamiento, con el buje y el asiento del sello a la vista", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_casco_01_proa.jpg", "texto": "Proa del buque en el dique, con el casco pintado y rotulado", "grupo": "Casco · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_01_general-estribor.jpg", "texto": "Bote salvavidas en tierra sobre durmientes, visto por la amura de estribor", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_02_proa-fractura.jpg", "texto": "Proa: laminado fracturado y delaminado alrededor de la fundación del gancho", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_03_grieta-union.jpg", "texto": "Grieta pasante en la unión entre la caseta y el casco", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_04_fundacion-gancho.jpg", "texto": "Fundación del gancho con los herrajes de acero corroídos y el laminado abierto", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_05_fundacion-gancho-popa.jpg", "texto": "Otra vista de la fundación, con corrosión y pérdida de material", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_06_general-babor.jpg", "texto": "Vista de babor del bote junto al costado del buque", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d04_bote_07_fuera-de-servicio.jpg", "texto": "Rotulación OUT OF SERVICE que el bote ya traía", "grupo": "Bote salvavidas · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_01.jpg", "texto": "Armado de rodamientos y bujes de bronce sobre banco en el taller", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_02.jpg", "texto": "Liners de la caja de sello del eje de cola rectificados, con sus sellos", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d01_taller_03.jpg", "texto": "Palas de la hélice con prueba de tintas penetrantes", "grupo": "Eje de cola, timón y Bow Thruster · 1 dic" },
@@ -111,7 +123,7 @@ window.DIQUE_REGISTRO = {
       "avance": [
         { "zona": "Temas importantes", "items": [
           { "txt": "Eje de cola: al sacar la camisa apareció un daño en el eje (rayado axial profundo y una fisura). El 27 nov salió completo hacia un taller especializado. La salida estimada del astillero pasa al 7 dic y el On Hire al 17 dic (antes 1 y 6 dic); ambas dependen de la entrega del eje", "extra": "27 nov" },
-          { "txt": "Bote de caída libre: trabajo nuevo a pedido del capitán, aprovechando la espera del eje. Se bajó al piso del dique el 27 nov para pintura y mantenimiento; el tiempo de grúa lo cobra el astillero aparte", "extra": "27 nov" },
+          { "txt": "Bote salvavidas: trabajo nuevo a pedido del capitán, aprovechando la espera del eje. Se bajó al piso del dique el 27 nov para pintura y mantenimiento; el tiempo de grúa lo cobra el astillero aparte", "extra": "27 nov" },
           { "txt": "Tanques 1 babor y 1 estribor: son los más atrasados; no cierran hacia proa hasta terminar las láminas del casco de esa zona", "extra": "27 nov" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
@@ -135,7 +147,7 @@ window.DIQUE_REGISTRO = {
           { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "28 nov" }
         ] },
         { "zona": "Cubierta y salvamento", "items": [
-          { "txt": "Bote de caída libre: llevaba la marca OUT OF SERVICE; el 27 nov la grúa del astillero lo descolgó del pescante y lo asentó en el piso del dique. Ahí se le hará limpieza, pintura y mantenimiento al casco del bote, a su estructura soporte y al pescante, para devolverlo a condición operativa", "extra": "27 nov" }
+          { "txt": "Bote salvavidas: llevaba la marca OUT OF SERVICE; el 27 nov la grúa del astillero lo descolgó del pescante y lo asentó en el piso del dique. Ahí se le hará limpieza, pintura y mantenimiento al casco del bote, a su estructura soporte y al pescante, para devolverlo a condición operativa", "extra": "27 nov" }
         ] },
         { "zona": "Obra viva", "items": [
           { "txt": "Casco: obra viva, obra muerta y franja de flotación pintadas (24 nov) y rotulación de proa con nombre, número IMO y puerto de registro (27 nov)", "extra": "terminado · 27 nov" }
@@ -166,10 +178,10 @@ window.DIQUE_REGISTRO = {
         { "tipo": "foto", "archivo": "registro/s10/i28_maq_13_fondo-sentina.jpg", "texto": "Fondo de la sentina: prueba de líquidos penetrantes a las soldaduras de la plancha nueva", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
         { "tipo": "foto", "archivo": "registro/s10/i28_maq_14_alternador-cola.jpg", "texto": "Alternador de cola: inspección y limpieza con electrocleaner", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
         { "tipo": "foto", "archivo": "registro/s10/i28_maq_15_alternador-cola.jpg", "texto": "Alternador de cola: inspección y limpieza con electrocleaner", "grupo": "Sala de máquinas · Ingeniería, 28 nov" },
-        { "tipo": "foto", "archivo": "registro/s10/n27_bote_01_izaje.jpg", "texto": "Bote de caída libre suspendido de la grúa del astillero, ya librado del pescante", "grupo": "Bote de caída libre · 27 nov" },
-        { "tipo": "foto", "archivo": "registro/s10/n27_bote_02_descenso.jpg", "texto": "Descenso del bote hacia el piso del dique, con el buque al fondo en la cuna", "grupo": "Bote de caída libre · 27 nov" },
-        { "tipo": "foto", "archivo": "registro/s10/n27_bote_03_en-muelle.jpg", "texto": "Bote asentado en el piso del dique y asegurado por el personal, listo para limpieza, pintura y mantenimiento", "grupo": "Bote de caída libre · 27 nov" },
-        { "tipo": "video", "archivo": "registro/s10/n27_bote_04_video-maniobra.mp4", "texto": "Maniobra de descenso del bote con la grúa del astillero", "grupo": "Bote de caída libre · 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/n27_bote_01_izaje.jpg", "texto": "Bote salvavidas suspendido de la grúa del astillero, ya librado del pescante", "grupo": "Bote salvavidas · 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/n27_bote_02_descenso.jpg", "texto": "Descenso del bote hacia el piso del dique, con el buque al fondo en la cuna", "grupo": "Bote salvavidas · 27 nov" },
+        { "tipo": "foto", "archivo": "registro/s10/n27_bote_03_en-muelle.jpg", "texto": "Bote asentado en el piso del dique y asegurado por el personal, listo para limpieza, pintura y mantenimiento", "grupo": "Bote salvavidas · 27 nov" },
+        { "tipo": "video", "archivo": "registro/s10/n27_bote_04_video-maniobra.mp4", "texto": "Maniobra de descenso del bote con la grúa del astillero", "grupo": "Bote salvavidas · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_eje_01_salida-taller.jpg", "texto": "Eje de cola extraído completo y cargado para llevarlo al taller especializado", "grupo": "Eje de cola · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_eje_02_alojamiento-buje.jpg", "texto": "Alojamiento con brida y buje de bronce desmontados: los cojinetes quedan accesibles para medición", "grupo": "Eje de cola · 27 nov" },
         { "tipo": "foto", "archivo": "registro/s10/n27_eje_03_dano-marcado.jpg", "texto": "Asiento de la camisa: rayado axial profundo y fisura abierta en el escalón de diámetro; la zona quedó marcada con cinta", "grupo": "Eje de cola · 27 nov" },
