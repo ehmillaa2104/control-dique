@@ -16,10 +16,10 @@ window.DIQUE_REGISTRO = {
       "fuente": "Reportes del superintendente (1 y 4 dic) e informes diarios de Ingeniería (30 nov al 3 dic)",
       "avance": [
         { "zona": "Temas importantes", "items": [
+          { "txt": "Transferencia por US$ 275.000 pendiente de ingreso", "extra": "4 dic" },
           { "txt": "Eje de cola: inicio del montaje, con una duración estimada de tres días; a continuación, armado final, desvarada y pruebas. Actividad en ruta crítica para la salida del astillero", "extra": "4 dic" },
           { "txt": "Tanques de carga: cierre de los trabajos de renovación de acero previsto para el 5 dic", "extra": "4 dic" },
-          { "txt": "Bote salvavidas: reparación descartada por daño estructural en las fundaciones del gancho y del sistema de arriado; se excluye del alcance del dique", "extra": "4 dic" },
-          { "txt": "Transferencia por US$ 275.000 pendiente de ingreso", "extra": "4 dic" }
+          { "txt": "Bote salvavidas: reparación descartada por daño estructural en las fundaciones del gancho y del sistema de arriado; se excluye del alcance del dique", "extra": "4 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
           { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic). Comienza la instalación (4 dic)", "extra": "4 dic" },
