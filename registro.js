@@ -16,18 +16,13 @@ window.DIQUE_REGISTRO = {
       "fuente": "Reportes del superintendente (1 y 4 dic) e informes diarios de Ingeniería (30 nov al 3 dic)",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Bote salvavidas: se descarta la reparación por el estado del laminado y de las fundaciones. Sale del alcance de este dique", "extra": "4 dic" },
-          { "txt": "Eje de cola: la instalación arranca hoy y toma alrededor de tres días. Es el trabajo que marca la salida del dique", "extra": "4 dic" },
-          { "txt": "Aceros: se prevé que queden terminados mañana", "extra": "4 dic" },
-          { "txt": "Bow Thruster: ya se está armando para instalarlo", "extra": "4 dic" },
-          { "txt": "Pendiente el ingreso de una transferencia por US$ 275.000", "extra": "4 dic" },
-          { "txt": "Eje de cola, timón y Bow Thruster: se trabaja en los tres sistemas a la vez en el taller. Pruebas de tintas penetrantes en las palas y rectificación de los liners de la caja de sello del eje de cola", "extra": "1 dic" },
-          { "txt": "Tanque 1 estribor, el más atrasado: terminó la instalación de láminas y arrancó la soldadura. En el mamparo contra el deep tank se colocan láminas para empezar a soldar al día siguiente", "extra": "1 dic" },
-          { "txt": "Mamparos de los tanques de carga terminados en 2 babor, 3 babor, 3 estribor, 4 babor, 5 babor y 5 estribor: se desmonta el andamio y se limpian las recogeras", "extra": "1 dic" },
-          { "txt": "Insertos del casco en el cuarto de máquinas: los dos terminados", "extra": "1 dic" }
+          { "txt": "Eje de cola: comienza la instalación, unos tres días; después siguen el armado final, la desvarada y las pruebas. Es el trabajo que define la salida del dique", "extra": "4 dic" },
+          { "txt": "Aceros de los tanques de carga: se prevé terminarlos el 5 dic", "extra": "4 dic" },
+          { "txt": "Bote salvavidas: se descarta la reparación; queda fuera del alcance de este dique", "extra": "4 dic" },
+          { "txt": "Pendiente el ingreso de una transferencia por US$ 275.000", "extra": "4 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic). Comienza la instalación, con una duración estimada de tres días; después siguen el armado final, la desvarada y las pruebas (4 dic)", "extra": "4 dic" },
+          { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic). Comienza la instalación (4 dic)", "extra": "4 dic" },
           { "txt": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov); palas terminadas con sus bridas (1 dic); toma de medidas al núcleo (3 dic); armado en curso para instalarlo (4 dic). La araña del acople (spider coupling) está lista y se instala después del Bow Thruster", "extra": "4 dic" },
           { "txt": "Timón: tapa del servomotor instalada; se preparan el montaje de los empaques y la brida de la mecha", "extra": "3 dic" }
         ] },
@@ -48,7 +43,6 @@ window.DIQUE_REGISTRO = {
           { "txt": "Se decidió descartar la reparación: el daño está en las fundaciones del gancho de izaje y del sistema de arriado, es decir en los puntos que toman la carga del bote con gente a bordo. Una reparación estructural ahí debe ejecutarse con el procedimiento del fabricante y con aprobación de clase, lo que queda fuera del alcance y del plazo de este dique", "extra": "4 dic" }
         ] },
         { "zona": "Tanques de carga", "items": [
-          { "txt": "Se prevé que los trabajos de acero queden terminados mañana", "extra": "4 dic" },
           { "txt": "Tanque 1 estribor: instalación de láminas terminada y soldadura en curso. En el mamparo contra el deep tank se están colocando láminas para iniciar la soldadura al día siguiente", "extra": "1 dic" },
           { "txt": "Tanque 2 estribor: instalación de láminas casi terminada; enseguida arranca la soldadura", "extra": "1 dic" },
           { "txt": "Tanque 3 babor: terminado y entregado; queda pendiente la prueba física con agua", "extra": "1 dic" },
