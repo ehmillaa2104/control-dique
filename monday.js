@@ -5202,7 +5202,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 91.4,
+     "pct": 93.1,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5407,10 +5407,10 @@ window.DIQUE_MONDAY = {
        "id": "13396533614",
        "nombre": "§13 · Acero — Estructura interna y sobre cubierta",
        "peso": 11.02,
-       "avance": "85%",
-       "pct": 85,
+       "avance": "90%",
+       "pct": 90,
        "cancelado": false,
-       "ponderado": 9.367,
+       "ponderado": 9.918,
        "medicion": null,
        "monto": 86203,
        "nota": null
@@ -5455,10 +5455,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519503",
        "nombre": "§17 · Mantenimiento de válvulas y filtros",
        "peso": 1.64,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 1.312,
+       "ponderado": 1.64,
        "medicion": null,
        "monto": 12844,
        "nota": null
@@ -5467,10 +5467,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519505",
        "nombre": "§18 · Trabajos varios",
        "peso": 2.68,
-       "avance": "85%",
-       "pct": 85,
+       "avance": "90%",
+       "pct": 90,
        "cancelado": false,
-       "ponderado": 2.278,
+       "ponderado": 2.412,
        "medicion": null,
        "monto": 20999,
        "nota": null
@@ -5581,10 +5581,10 @@ window.DIQUE_MONDAY = {
        "id": "13457167596",
        "nombre": "§13 · Acero — Lámina plana cubierta y costado",
        "peso": 6.66,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 5.994,
+       "ponderado": 6.66,
        "medicion": "2026-11-10",
        "monto": 52074,
        "nota": {
@@ -8430,13 +8430,13 @@ window.DIQUE_MONDAY = {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 37.989999999999995
+   "avanceDias": 38.585
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 93.19999999999999
+   "avanceDias": 93.795
   }
  },
  "historial": [
@@ -17666,7 +17666,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-04",
-   "avance": 81.04,
+   "avance": 81.56,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -17865,14 +17865,22 @@ window.DIQUE_MONDAY = {
     "13098338352": 0,
     "13098337112": 100,
     "13098334682": 100,
-    "13098338054": 91.4,
+    "13098338054": 93.1,
     "13278839703": 50,
     "13346969104": 75
    }
   }
  ],
- "_huella": "49b08be6b78c",
- "cambiosLectura": [],
+ "_huella": "d1cc42b9da35",
+ "cambiosLectura": [
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "Avance (subelementos)",
+   "antes": "91.4 %",
+   "ahora": "93.1 %"
+  }
+ ],
  "observaciones": [
   {
    "nivel": "info",
@@ -17923,16 +17931,8 @@ window.DIQUE_MONDAY = {
    "texto": "P3. Técnico · \"Astillero\" · §08 · Thruster: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 0.18. El dashboard usa 0.18; en Monday falta la etiqueta \"85%\" en la fórmula."
   },
   {
-   "nivel": "aviso",
-   "texto": "P3. Técnico · \"Astillero\" · §13 · Acero — Estructura interna y sobre cubierta: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 9.37. El dashboard usa 9.37; en Monday falta la etiqueta \"85%\" en la fórmula."
-  },
-  {
-   "nivel": "aviso",
-   "texto": "P3. Técnico · \"Astillero\" · §18 · Trabajos varios: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 2.28. El dashboard usa 2.28; en Monday falta la etiqueta \"85%\" en la fórmula."
-  },
-  {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 91.4 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 93.1 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
