@@ -16,8 +16,6 @@ window.DIQUE_REGISTRO = {
       "fuente": "Informe diario de Ingeniería (6 dic) y reporte de obra del 7 dic",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Hélice: se instaló una aspa y los trabajos quedaron suspendidos por lluvia", "extra": "7 dic" },
-          { "txt": "Acople de la reductora: la camisa quedó en posición, a la espera de que enfríe para montar la retenedora y el acople", "extra": "7 dic" },
           { "txt": "Martes 8 de diciembre: día festivo en Colombia", "extra": "7 dic" },
           { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre. Con ella se corren el traslado a Panamá (11 al 14 dic), el post-dique (14 al 19 dic) y el On Hire estimado (20 dic)", "extra": "7 dic" }
         ] },
