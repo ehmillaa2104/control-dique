@@ -10,18 +10,48 @@
 window.DIQUE_REGISTRO = {
   "semanas": [
     {
+      "semana": 12,
+      "desde": "2026-12-06",
+      "hasta": "2026-12-12",
+      "fuente": "Reporte de obra del 7 dic",
+      "avance": [
+        { "zona": "Temas importantes", "items": [
+          { "txt": "Hélice: se instaló una aspa y los trabajos quedaron suspendidos por lluvia", "extra": "7 dic" },
+          { "txt": "Acople de la reductora: la camisa quedó en posición, a la espera de que enfríe para montar la retenedora y el acople", "extra": "7 dic" },
+          { "txt": "El cronograma vigente fija hoy como último día de ejecución en dique y la salida del astillero para el 8 dic", "extra": "7 dic" }
+        ] },
+        { "zona": "Propulsión y gobierno", "items": [
+          { "txt": "Hélice: el cubo se izó con cadenas bajo la popa y se montó una aspa. La lluvia obligó a suspender los trabajos", "extra": "7 dic" },
+          { "txt": "Acople de la reductora: la camisa está en su posición correcta. Queda esperar a que enfríe para introducir la retenedora y el acople", "extra": "7 dic" }
+        ] }
+      ],
+      "medios": [
+          { "tipo": "foto", "archivo": "registro/s12/d07_helice_01_cubo-izado.jpg", "texto": "Cubo de la hélice izado con cadenas bajo la popa, con el andamio montado", "grupo": "Hélice · 7 dic" },
+          { "tipo": "foto", "archivo": "registro/s12/d07_helice_02_aspa-montaje.jpg", "texto": "Montaje de una aspa de la hélice, suspendida junto al cubo", "grupo": "Hélice · 7 dic" },
+          { "tipo": "foto", "archivo": "registro/s12/d07_helice_03_aspa-posicion.jpg", "texto": "Aspa llevada a posición contra el cubo", "grupo": "Hélice · 7 dic" },
+          { "tipo": "foto", "archivo": "registro/s12/d07_acople_01_camisa-posicion.jpg", "texto": "Camisa en su posición sobre el eje, a la espera de que enfríe", "grupo": "Acople y camisa · 7 dic" },
+          { "tipo": "foto", "archivo": "registro/s12/d07_acople_02_brida.jpg", "texto": "Brida del acople en la sala de máquinas", "grupo": "Acople y camisa · 7 dic" },
+          { "tipo": "foto", "archivo": "registro/s12/d07_acople_03_maniobra.jpg", "texto": "Maniobra del acople entre dos operarios", "grupo": "Acople y camisa · 7 dic" },
+          { "tipo": "video", "archivo": "registro/s12/d07_acople_04_video-maniobra.mp4", "texto": "Maniobra del acople y la camisa en posición", "grupo": "Acople y camisa · 7 dic" },
+          { "tipo": "video", "archivo": "registro/s12/d07_acople_05_video-montaje.mp4", "texto": "Montaje junto a la reductora, con tecle de cadena", "grupo": "Acople y camisa · 7 dic" }
+      ]
+    },
+    {
       "semana": 11,
       "desde": "2026-11-29",
       "hasta": "2026-12-05",
-      "fuente": "Reportes del superintendente (1 y 4 dic) e informes diarios de Ingeniería (30 nov al 3 dic)",
+      "fuente": "Reportes del superintendente (1 y 4 dic), reporte de obra del 5 dic e informes diarios de Ingeniería (30 nov al 3 dic)",
       "avance": [
         { "zona": "Temas importantes", "items": [
+          { "txt": "Eje de cola: montado en posición e introducido por popa. Instalada y probada la retenedora del acople de la reductora, sin fugas al activar la bomba de aceite", "extra": "5 dic" },
           { "txt": "Transferencia por US$ 275.000 pendiente de ingreso", "extra": "4 dic" },
           { "txt": "Eje de cola: inicio del montaje, con una duración estimada de tres días; a continuación, armado final, desvarada y pruebas. Actividad en ruta crítica para la salida del astillero", "extra": "4 dic" },
           { "txt": "Tanques de carga: cierre de los trabajos de renovación de acero previsto para el 5 dic", "extra": "4 dic" },
           { "txt": "Bote salvavidas: reparación descartada por daño estructural en las fundaciones del gancho y del sistema de arriado; se excluye del alcance del dique", "extra": "4 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
+          { "txt": "Eje de cola: llegó del taller sobre plataforma, se descargó sobre durmientes, se alineó en el piso del dique y se izó con grúa para introducirlo por popa. En el extremo de proa se extrajo la retenedora", "extra": "5 dic" },
+          { "txt": "Acople de la reductora: retenedora verificada dimensionalmente y montada en su alojamiento. Prueba operativa activando la bomba de aceite, sin evidencia de fugas. Acople y camisa bajados a la sala de máquinas", "extra": "5 dic" },
           { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic). Comienza la instalación (4 dic)", "extra": "4 dic" },
           { "txt": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov); palas terminadas con sus bridas (1 dic); toma de medidas al núcleo (3 dic); armado en curso para instalarlo (4 dic). La araña del acople (spider coupling) está lista y se instala después del Bow Thruster", "extra": "4 dic" },
           { "txt": "Timón: tapa del servomotor instalada; se preparan el montaje de los empaques y la brida de la mecha", "extra": "3 dic" }
@@ -53,6 +83,20 @@ window.DIQUE_REGISTRO = {
         ] }
       ],
       "medios": [
+        { "tipo": "foto", "archivo": "registro/s11/d05_eje_01_llegada-camion.jpg", "texto": "Eje de cola de regreso del taller, sobre la plataforma que lo trajo al dique", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_eje_02_izado-durmientes.jpg", "texto": "Descarga del eje con cadenas y apoyo sobre durmientes en el piso del dique", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_eje_03_alineado-piso.jpg", "texto": "Eje alineado en el piso, con el extremo preparado para la introducción", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_eje_04_izado-popa.jpg", "texto": "Eje izado con grúa junto al costado de popa para introducirlo", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/d05_eje_05_video-extremo-proa.mp4", "texto": "Extremo de proa del eje: brida y muñón, antes de extraer la retenedora", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/d05_eje_06_video-extraccion-retenedora.mp4", "texto": "Extracción de la retenedora en el extremo del eje", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_eje_07_extremo-en-piso.jpg", "texto": "Trabajo sobre el extremo del eje en el piso del dique", "grupo": "Eje de cola · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_retenedora_01_medicion.jpg", "texto": "Retenedora verificada con pie de rey antes del montaje", "grupo": "Retenedora del acople de la reductora · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_retenedora_02_alojamiento.jpg", "texto": "Alojamiento del acople de la reductora, antes de montar la retenedora", "grupo": "Retenedora del acople de la reductora · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_retenedora_03_instalada.jpg", "texto": "Retenedora ya instalada en su asiento", "grupo": "Retenedora del acople de la reductora · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_retenedora_04_montada.jpg", "texto": "Vista frontal del alojamiento con la retenedora montada", "grupo": "Retenedora del acople de la reductora · 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/d05_retenedora_05_video-prueba-aceite.mp4", "texto": "Recorrido del montaje y prueba activando la bomba de aceite, sin fugas", "grupo": "Retenedora del acople de la reductora · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_acople_01_reductora.jpg", "texto": "Trabajo sobre la reductora en la sala de máquinas", "grupo": "Acople y camisa · sala de máquinas · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/d05_acople_02_izado-tecle.jpg", "texto": "Acople y camisa izados con tecle de cadena dentro de la sala de máquinas", "grupo": "Acople y camisa · sala de máquinas · 5 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_01_eje-mecanizado.jpg", "texto": "Eje de cola en el torno: la zona reparada ya mecanizada y pulida", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_02_alojamiento-torno.jpg", "texto": "Alojamiento del eje montado en el torno para su mecanizado", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_03_alojamiento-mecanizado.jpg", "texto": "Alojamiento mecanizado, con el asiento listo para recibir el eje", "grupo": "Eje de cola · taller · 4 dic" },
