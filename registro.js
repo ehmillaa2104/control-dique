@@ -13,7 +13,7 @@ window.DIQUE_REGISTRO = {
       "semana": 12,
       "desde": "2026-12-06",
       "hasta": "2026-12-12",
-      "fuente": "Reporte de obra del 7 dic",
+      "fuente": "Informe diario de Ingeniería (6 dic) y reporte de obra del 7 dic",
       "avance": [
         { "zona": "Temas importantes", "items": [
           { "txt": "Hélice: se instaló una aspa y los trabajos quedaron suspendidos por lluvia", "extra": "7 dic" },
@@ -22,8 +22,13 @@ window.DIQUE_REGISTRO = {
           { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre. Con ella se corren el traslado a Panamá (11 al 14 dic), el post-dique (14 al 19 dic) y el On Hire estimado (20 dic)", "extra": "7 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Hélice: el cubo se izó con cadenas bajo la popa y se montó una aspa. La lluvia obligó a suspender los trabajos", "extra": "7 dic" },
-          { "txt": "Acople de la reductora: la camisa está en su posición correcta. Queda esperar a que enfríe para introducir la retenedora y el acople", "extra": "7 dic" }
+          { "txt": "Hélice: inicio del montaje de las aspas (6 dic); el cubo se izó con cadenas bajo la popa y se montó una aspa. La lluvia obligó a suspender los trabajos (7 dic)", "extra": "7 dic" },
+          { "txt": "Acople de la reductora: instalación de la camisa del eje terminada (6 dic); la camisa está en su posición correcta. Queda esperar a que enfríe para introducir la retenedora y el acople (7 dic)", "extra": "7 dic" }
+        ] },
+        { "zona": "Sala de máquinas", "items": [
+          { "txt": "Línea de succión de la bomba de servicios generales: tubería y válvula instaladas", "extra": "terminado · 6 dic" },
+          { "txt": "Línea de succión de agua salada de los generadores: válvula y tubería instaladas", "extra": "terminado · 6 dic" },
+          { "txt": "Tomas de mar: continúa la instalación de válvulas y tuberías del sistema de enfriamiento", "extra": "6 dic" }
         ] }
       ],
       "medios": [
@@ -34,40 +39,45 @@ window.DIQUE_REGISTRO = {
           { "tipo": "foto", "archivo": "registro/s12/d07_acople_02_brida.jpg", "texto": "Brida del acople en la sala de máquinas", "grupo": "Acople y camisa · 7 dic" },
           { "tipo": "foto", "archivo": "registro/s12/d07_acople_03_maniobra.jpg", "texto": "Maniobra del acople entre dos operarios", "grupo": "Acople y camisa · 7 dic" },
           { "tipo": "video", "archivo": "registro/s12/d07_acople_04_video-maniobra.mp4", "texto": "Maniobra del acople y la camisa en posición", "grupo": "Acople y camisa · 7 dic" },
-          { "tipo": "video", "archivo": "registro/s12/d07_acople_05_video-montaje.mp4", "texto": "Montaje junto a la reductora, con tecle de cadena", "grupo": "Acople y camisa · 7 dic" }
+          { "tipo": "video", "archivo": "registro/s12/d07_acople_05_video-montaje.mp4", "texto": "Montaje junto a la reductora, con tecle de cadena", "grupo": "Acople y camisa · 7 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_01_servicios-generales.jpg", "texto": "Línea de succión de la bomba de servicios generales: tubería y válvula instaladas", "grupo": "Sala de máquinas · Ingeniería, 6 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_02_eje-cola.jpg", "texto": "Eje de cola: instalación de la camisa terminada", "grupo": "Sala de máquinas · Ingeniería, 6 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_03_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 6 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_04_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 6 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_05_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 6 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/i06d_maq_06_succion-generadores.jpg", "texto": "Línea de succión de agua salada de los generadores: válvula y tubería instaladas", "grupo": "Sala de máquinas · Ingeniería, 6 dic" }
       ]
     },
     {
       "semana": 11,
       "desde": "2026-11-29",
       "hasta": "2026-12-05",
-      "fuente": "Reportes del superintendente (1 y 4 dic), reporte de obra del 5 dic e informes diarios de Ingeniería (30 nov al 3 dic)",
+      "fuente": "Reportes del superintendente (1 y 4 dic), reporte de obra del 5 dic e informes diarios de Ingeniería (30 nov al 5 dic)",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Eje de cola: montado en posición e introducido por popa. Instalada y probada la retenedora del acople de la reductora, sin fugas al activar la bomba de aceite", "extra": "5 dic" },
           { "txt": "Transferencia por US$ 275.000 pendiente de ingreso", "extra": "4 dic" },
-          { "txt": "Eje de cola: inicio del montaje, con una duración estimada de tres días; a continuación, armado final, desvarada y pruebas. Actividad en ruta crítica para la salida del astillero", "extra": "4 dic" },
+          { "txt": "Eje de cola: cajas de sellos interior y exterior instaladas, eje introducido por popa con su acople e inserción de la camisa en curso. Actividad en ruta crítica para la salida del astillero", "extra": "5 dic" },
           { "txt": "Tanques de carga: cierre de los trabajos de renovación de acero previsto para el 5 dic", "extra": "4 dic" },
           { "txt": "Bote salvavidas: reparación descartada por daño estructural en las fundaciones del gancho y del sistema de arriado; se excluye del alcance del dique", "extra": "4 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Eje de cola: llegó del taller sobre plataforma, se descargó sobre durmientes, se alineó en el piso del dique y se izó con grúa para introducirlo por popa. En el extremo de proa se extrajo la retenedora", "extra": "5 dic" },
+          { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic); eje, acople y camisa recibidos del taller tras el mecanizado; acople y camisa trasladados a la sala de máquinas (4 dic); eje descargado sobre durmientes, alineado en el piso del dique e izado con grúa; extracción de la retenedora del extremo de proa; instalación de las cajas de sellos interior y exterior, introducción del eje por popa con su acople e inserción de la camisa en curso (5 dic)", "extra": "5 dic" },
           { "txt": "Acople de la reductora: retenedora verificada dimensionalmente y montada en su alojamiento. Prueba operativa activando la bomba de aceite, sin evidencia de fugas. Acople y camisa bajados a la sala de máquinas", "extra": "5 dic" },
-          { "txt": "Eje de cola: limpieza de la caja de sellos y prueba de tintas en las palas de la hélice (30 nov); liners de la caja de sello rectificados (1 dic); prueba de estanqueidad de 24 horas a las cajas de sellos interna y externa, sin novedades (2 dic); limpieza exterior del buje (3 dic). Comienza la instalación (4 dic)", "extra": "4 dic" },
-          { "txt": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov); palas terminadas con sus bridas (1 dic); toma de medidas al núcleo (3 dic); armado en curso para instalarlo (4 dic). La araña del acople (spider coupling) está lista y se instala después del Bow Thruster", "extra": "4 dic" },
-          { "txt": "Timón: tapa del servomotor instalada; se preparan el montaje de los empaques y la brida de la mecha", "extra": "3 dic" }
+          { "txt": "Bow Thruster: armado del núcleo y prueba de tintas en las aspas (30 nov); palas terminadas con sus bridas (1 dic); toma de medidas al núcleo (3 dic); continúa el armado del núcleo para su instalación (4 y 5 dic). La araña del acople (spider coupling) está lista y se instala después del Bow Thruster", "extra": "5 dic" },
+          { "txt": "Timón: tapa del servomotor instalada; preparativos para el montaje de los empaques y la brida de la mecha (3 dic); sellos instalados en la brida para su montaje en la mecha (5 dic)", "extra": "5 dic" }
         ] },
         { "zona": "Sala de máquinas", "items": [
-          { "txt": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal (30 nov), sigue (1 y 2 dic) y se montan las rejillas externas (3 dic)", "extra": "3 dic" },
-          { "txt": "Grúa de medianía: mangueras instaladas (1 dic); nuevo bloque de control instalado y pruebas funcionales satisfactorias (3 dic); falta el limit switch", "extra": "3 dic" },
-          { "txt": "Winche de proa estribor: el motor hidráulico ya está en cubierta para llevarlo a reparar en Panamá", "extra": "3 dic" },
-          { "txt": "Tanques de diésel: tanque de babor abierto (2 dic) y tanque diario de los generadores y la máquina principal destapado (3 dic) para ventilarlos antes de la limpieza interna", "extra": "3 dic" },
+          { "txt": "Tomas de mar: inicia la instalación de las válvulas y el montaje de la tubería principal (30 nov), continúa (1 y 2 dic), montaje de las rejillas externas (3 dic) y continúa la instalación de válvulas y tuberías del sistema de enfriamiento (4 y 5 dic)", "extra": "5 dic" },
+          { "txt": "Tanques de diésel: tanque de babor abierto (2 dic) y tanque diario de los generadores y la máquina principal destapado para su ventilación (3 dic); limpieza interna del tanque diario (4 dic) y del tanque de reserva de babor (5 dic)", "extra": "terminado · 5 dic" },
+          { "txt": "Grúa de estribor: winche hidráulico y tambor del cable instalados (1 dic); instalación del winche terminada (2 dic); tramo de manguera pendiente instalado y prueba funcional, grúa operativa (4 dic)", "extra": "terminado · 4 dic" },
+          { "txt": "Bomba del sistema de sewage: recibida del taller, ya reparada, para su instalación", "extra": "4 dic" },
+          { "txt": "Grúa de medianía: mangueras instaladas (1 dic); nuevo bloque de control instalado y pruebas funcionales satisfactorias (3 dic); pendiente el limit switch", "extra": "3 dic" },
+          { "txt": "Winche de proa estribor: motor hidráulico en cubierta; su mantenimiento se realizará en Panamá", "extra": "3 dic" },
           { "txt": "Compresores de aire: tuberías flexibles de descarga reemplazadas en los dos", "extra": "terminado · 3 dic" },
-          { "txt": "Grúa de estribor: winche hidráulico y tambor del cable instalados (1 dic); instalación del winche terminada (2 dic); falta un tramo de manguera para las pruebas", "extra": "2 dic" },
           { "txt": "Bomba de sentina de la sala de máquinas: línea de descarga instalada y conectada a la tubería principal", "extra": "2 dic" },
           { "txt": "Válvula de succión de la bomba de agua dulce auxiliar de la máquina principal: reemplazada por una nueva", "extra": "terminado · 2 dic" },
-          { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, casi terminados", "extra": "2 dic" },
-          { "txt": "Bomba de respaldo de agua dulce de la máquina principal: llegó del taller de mantenimiento y se instaló", "extra": "terminado · 30 nov" }
+          { "txt": "Tuberías de la sala de máquinas: desmontaje, fabricación e instalación, en etapa final", "extra": "4 dic" },
+          { "txt": "Bomba de respaldo de agua dulce de la máquina principal: recibida del taller de mantenimiento e instalada", "extra": "terminado · 30 nov" }
         ] },
         { "zona": "Cubierta y salvamento", "items": [
           { "txt": "Bote salvavidas: inspección con el bote en tierra sobre durmientes. Es un bote totalmente cerrado, arriado por pescante de gravedad. Presenta fractura y delaminación del laminado de fibra de vidrio alrededor de la fundación del gancho de proa, corrosión avanzada de los herrajes de acero embebidos en esa zona, una grieta pasante en la unión entre la caseta y el casco y pérdida generalizada de gelcoat. El bote ya venía rotulado OUT OF SERVICE", "extra": "4 dic" },
@@ -98,6 +108,22 @@ window.DIQUE_REGISTRO = {
         { "tipo": "video", "archivo": "registro/s11/d05_retenedora_05_video-prueba-aceite.mp4", "texto": "Recorrido del montaje y prueba activando la bomba de aceite, sin fugas", "grupo": "Retenedora del acople de la reductora · 5 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d05_acople_01_reductora.jpg", "texto": "Trabajo sobre la reductora en la sala de máquinas", "grupo": "Acople y camisa · sala de máquinas · 5 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d05_acople_02_izado-tecle.jpg", "texto": "Acople y camisa izados con tecle de cadena dentro de la sala de máquinas", "grupo": "Acople y camisa · sala de máquinas · 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_01_bow-thruster.jpg", "texto": "Bow Thruster: sigue el armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_02_bow-thruster.jpg", "texto": "Bow Thruster: sigue el armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_03_timon.jpg", "texto": "Timón: sellos instalados en la brida para su montaje en la mecha", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_04_eje-cola.jpg", "texto": "Eje de cola en el piso del dique, con las cajas de sellos, listo para el izado", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_05_eje-cola.jpg", "texto": "Eje de cola izado hacia la popa para su introducción", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_06_eje-cola.jpg", "texto": "Introducción del eje de cola por la bocina, bajo la popa", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_07_eje-cola.jpg", "texto": "Caja de sellos interior instalada en la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_08_eje-cola.jpg", "texto": "Montaje del acople del eje de cola en la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_09_eje-cola.jpg", "texto": "Inserción de la camisa del eje en la sala de máquinas", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_10_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_11_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_12_tanque-babor.jpg", "texto": "Tanque de diésel de reserva de babor: limpieza interna", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i05d_maq_13_tanque-babor.jpg", "texto": "Tanque de diésel de reserva de babor: limpieza interna", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/i05_maq_video-izado-popa.mp4", "texto": "Maniobra con cadenas bajo la popa para la introducción del eje de cola", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/i05_maq_video-introduccion-eje.mp4", "texto": "Introducción del eje de cola con su acople por la popa", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
+        { "tipo": "video", "archivo": "registro/s11/i05_maq_video-camisa-eje.mp4", "texto": "Instalación de la camisa en el eje de cola", "grupo": "Sala de máquinas · Ingeniería, 5 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_01_eje-mecanizado.jpg", "texto": "Eje de cola en el torno: la zona reparada ya mecanizada y pulida", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_02_alojamiento-torno.jpg", "texto": "Alojamiento del eje montado en el torno para su mecanizado", "grupo": "Eje de cola · taller · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_eje_03_alojamiento-mecanizado.jpg", "texto": "Alojamiento mecanizado, con el asiento listo para recibir el eje", "grupo": "Eje de cola · taller · 4 dic" },
@@ -110,6 +136,19 @@ window.DIQUE_REGISTRO = {
         { "tipo": "foto", "archivo": "registro/s11/d04_bote_05_fundacion-gancho-popa.jpg", "texto": "Otra vista de la fundación, con corrosión y pérdida de material", "grupo": "Bote salvavidas · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_bote_06_general-babor.jpg", "texto": "Vista de babor del bote junto al costado del buque", "grupo": "Bote salvavidas · 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/d04_bote_07_fuera-de-servicio.jpg", "texto": "Rotulación OUT OF SERVICE que el bote ya traía", "grupo": "Bote salvavidas · 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_01_bow-thruster.jpg", "texto": "Bow Thruster: sigue el armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_02_bow-thruster.jpg", "texto": "Bow Thruster: sigue el armado del núcleo", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_03_bomba-sewage.jpg", "texto": "Bomba del sistema de sewage, de regreso del taller ya reparada, lista para instalar", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_04_grua-estribor.jpg", "texto": "Grúa de estribor: manguera pendiente instalada; la grúa queda operativa", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_05_eje-cola.jpg", "texto": "Eje de cola izado con grúa a su llegada del taller", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_06_retenedora.jpg", "texto": "Retenedora del acople de la reductora, antes de su instalación", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_07_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_08_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_09_tomas-mar.jpg", "texto": "Tomas de mar: instalación de válvulas y tuberías del sistema de enfriamiento", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_10_tuberias.jpg", "texto": "Tuberías de la sala de máquinas: sigue la instalación", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_11_tanque-diario.jpg", "texto": "Tanque diario de diésel de los generadores y la máquina principal, limpio por dentro", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "foto", "archivo": "registro/s11/i04d_maq_12_tanque-diario.jpg", "texto": "Tanque diario de diésel de los generadores y la máquina principal, limpio por dentro", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
+        { "tipo": "video", "archivo": "registro/s11/i04_maq_video-prueba-grua-estribor.mp4", "texto": "Prueba funcional de la grúa de estribor", "grupo": "Sala de máquinas · Ingeniería, 4 dic" },
         { "tipo": "foto", "archivo": "registro/s11/i03d_maq_01_bow-thruster.jpg", "texto": "Bow Thruster: armado y toma de medidas al núcleo", "grupo": "Sala de máquinas · Ingeniería, 3 dic" },
         { "tipo": "foto", "archivo": "registro/s11/i03d_maq_02_grua-mediania.jpg", "texto": "Grúa de medianía: nuevo bloque de control instalado y pruebas funcionales satisfactorias; falta el limit switch", "grupo": "Sala de máquinas · Ingeniería, 3 dic" },
         { "tipo": "foto", "archivo": "registro/s11/i03d_maq_03_grua-mediania.jpg", "texto": "Grúa de medianía: nuevo bloque de control instalado y pruebas funcionales satisfactorias; falta el limit switch", "grupo": "Sala de máquinas · Ingeniería, 3 dic" },
