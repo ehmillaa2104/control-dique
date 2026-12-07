@@ -148,17 +148,17 @@ window.DIQUE_MONDAY = {
    "grupo": "Dique",
    "nombre": "DIQUE (Ejecución)",
    "estado": "En curso",
-   "duracion": 48,
+   "duracion": 52,
    "base": [
     "2026-10-19",
     "2026-11-16"
    ],
    "real": [
     "2026-10-21",
-    "2026-12-07"
+    "2026-12-11"
    ],
-   "diferencia": 21,
-   "actualizado": "2026-11-27"
+   "diferencia": 25,
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13095528125",
@@ -1437,8 +1437,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Línea de succión de bomba de servicios generales",
      "grupo": "1.3 Bombas",
      "fase": "Dique",
-     "estado": "75%",
-     "pct": 75,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -1450,11 +1450,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 1500,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-07",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -4604,14 +4604,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 10000,
      "enRevision": null,
      "aprobado": 10000,
-     "proyectado": 12000,
+     "proyectado": 33912,
      "po": null,
      "incurrido": 33912,
      "fin": "2026-10-16",
      "cc": [
       "13081208222"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -4704,7 +4704,7 @@ window.DIQUE_MONDAY = {
      "preliminar": 10500,
      "enRevision": null,
      "aprobado": 10500,
-     "proyectado": 10500,
+     "proyectado": 14105.06,
      "po": null,
      "incurrido": 14105.06,
      "fin": "2026-10-21",
@@ -4729,14 +4729,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 9000,
      "enRevision": null,
      "aprobado": 9000,
-     "proyectado": 9000,
+     "proyectado": 10500,
      "po": null,
      "incurrido": 10500,
      "fin": "2026-10-16",
      "cc": [
       "13081177348"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -5029,14 +5029,14 @@ window.DIQUE_MONDAY = {
      "preliminar": null,
      "enRevision": null,
      "aprobado": null,
-     "proyectado": null,
+     "proyectado": 79.18,
      "po": null,
      "incurrido": 79.18,
      "fin": null,
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-07",
      "costo": ""
     }
    ]
@@ -5730,14 +5730,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 15000,
      "enRevision": null,
      "aprobado": null,
-     "proyectado": null,
+     "proyectado": 7454.35,
      "po": null,
      "incurrido": 7454.35,
      "fin": null,
      "cc": [
       "13081177348"
      ],
-     "actualizado": "2026-11-24",
+     "actualizado": "2026-12-07",
      "costo": "preliminar"
     }
    ]
@@ -5829,7 +5829,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 10000,
    "po": 0,
    "incurrido": 33912,
-   "proyectado": 12000,
+   "proyectado": 33912,
    "lineas": [
     "13098295887"
    ],
@@ -5880,7 +5880,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 10500,
    "po": 0,
    "incurrido": 13777.56,
-   "proyectado": 10500,
+   "proyectado": 14105.06,
    "lineas": [
     "13127948545"
    ],
@@ -5902,7 +5902,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 26000,
    "po": 0,
    "incurrido": 683.5,
-   "proyectado": 28765,
+   "proyectado": 28844.18,
    "lineas": [
     "13098338467",
     "13212064635",
@@ -5975,7 +5975,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 9000,
    "po": 0,
    "incurrido": 25674.01,
-   "proyectado": 9000,
+   "proyectado": 17954.35,
    "lineas": [
     "13238699549",
     "13346969104"
@@ -8416,7 +8416,7 @@ window.DIQUE_MONDAY = {
    "lineas": 172,
    "conDuracion": 33,
    "duracion": 33,
-   "avanceDias": 27.71
+   "avanceDias": 27.96
   },
   "cubierta": {
    "lineas": 19,
@@ -8434,7 +8434,7 @@ window.DIQUE_MONDAY = {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 94.53
+   "avanceDias": 94.78
   }
  },
  "historial": [
@@ -18282,7 +18282,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-07",
-   "avance": 82.2,
+   "avance": 82.42,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -18331,7 +18331,7 @@ window.DIQUE_MONDAY = {
     "13256760157": 100,
     "13256755192": 75,
     "13256755203": 96,
-    "13256744926": 75,
+    "13256744926": 100,
     "13256760609": 93,
     "13256744868": 93,
     "13043950472": 0,
@@ -18487,91 +18487,77 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "1f39650cccaf",
+ "_huella": "c273dfefb655",
  "cambiosLectura": [
   {
    "tablero": "Cronograma",
-   "trabajo": "Salida del astillero",
+   "trabajo": "DIQUE (Ejecución)",
    "campo": "Fecha Real",
-   "antes": "2026-12-08 a 2026-12-08",
-   "ahora": "2026-12-11 a 2026-12-11"
+   "antes": "2026-10-21 a 2026-12-07",
+   "ahora": "2026-10-21 a 2026-12-11"
   },
   {
    "tablero": "Cronograma",
-   "trabajo": "Salida del astillero",
+   "trabajo": "DIQUE (Ejecución)",
    "campo": "Diferencia",
-   "antes": "15",
-   "ahora": "18"
+   "antes": "21",
+   "ahora": "25"
   },
   {
    "tablero": "Cronograma",
-   "trabajo": "Traslado a Panama",
-   "campo": "Fecha Real",
-   "antes": "2026-12-09 a 2026-12-12",
-   "ahora": "2026-12-11 a 2026-12-14"
+   "trabajo": "DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "48",
+   "ahora": "52"
   },
   {
-   "tablero": "Cronograma",
-   "trabajo": "Traslado a Panama",
-   "campo": "Diferencia",
-   "antes": "17",
-   "ahora": "19"
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Línea de succión de bomba de servicios generales",
+   "campo": "Estado",
+   "antes": "75%",
+   "ahora": "100%"
   },
   {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-12 a 2026-12-17",
-   "ahora": "2026-12-14 a 2026-12-19"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "17",
-   "ahora": "19"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-17 a 2026-12-17",
-   "ahora": "2026-12-20 a 2026-12-20"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Diferencia",
-   "antes": "16",
-   "ahora": "19"
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Línea de succión de bomba de servicios generales",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-07"
   },
   {
    "tablero": "P2. Cubierta",
-   "trabajo": "Limpieza de tanques de carga",
+   "trabajo": "Bajada de slop y basura",
    "campo": "$ Proyectado",
-   "antes": "28573.13",
-   "ahora": "28573"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Limpieza de Tanques de Lastre",
-   "campo": "$ Incurrido",
-   "antes": "43255.23",
-   "ahora": "—"
+   "antes": "12000",
+   "ahora": "33912"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "Entrada y Salida de muelle/Carga de Materiales",
-   "campo": "$ Incurrido",
-   "antes": "13777.56",
+   "campo": "$ Proyectado",
+   "antes": "10500",
    "ahora": "14105.06"
   },
   {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Caja menuda para capitán",
+   "campo": "$ Proyectado",
+   "antes": "9000",
+   "ahora": "10500"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Materiales seguridad",
+   "campo": "$ Proyectado",
+   "antes": "—",
+   "ahora": "79.18"
+  },
+  {
    "tablero": "P3. Técnico",
-   "trabajo": "Astillero",
-   "campo": "Avance (subelementos)",
-   "antes": "94.7 %",
-   "ahora": "95.2 %"
+   "trabajo": "Estadia, Viaje y transporte",
+   "campo": "$ Proyectado",
+   "antes": "—",
+   "ahora": "7454.35"
   }
  ],
  "observaciones": [
@@ -18584,10 +18570,6 @@ window.DIQUE_MONDAY = {
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
   },
   {
-   "nivel": "aviso",
-   "texto": "Cronograma: entre 2026-12-08 y 2026-12-10 no hay ninguna actividad cargada (hueco de 3 días)."
-  },
-  {
    "nivel": "info",
    "texto": "P1. Ingeniería: 1 trabajo(s) descartado(s), en el preliminar por US$ 10,000 (se pidieron, no se aprobaron): Eje de cola — sellos e inspección."
   },
@@ -18597,7 +18579,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 16 en ejecución · 15 finalizado(s) · 2 por iniciar."
+   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 15 en ejecución · 16 finalizado(s) · 2 por iniciar."
   },
   {
    "nivel": "aviso",

@@ -2864,7 +2864,7 @@
       "id": "13346969104",
       "name": "Estadia, Viaje y transporte",
       "created_at": "2026-10-21T14:44:49Z",
-      "updated_at": "2026-11-24T22:17:33Z",
+      "updated_at": "2026-12-07T21:12:07Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2916,7 +2916,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-11-24 22:17:33 UTC"
+        "text": "2026-12-07 21:12:07 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -2931,7 +2931,7 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": ""
+        "text": "7454.35"
        },
        {
         "id": "date_mm7yw7ca",
@@ -3211,7 +3211,7 @@
       "id": "13098295887",
       "name": "Bajada de slop y basura",
       "created_at": "2026-09-21T19:58:43Z",
-      "updated_at": "2026-10-23T21:02:51Z",
+      "updated_at": "2026-12-07T21:11:15Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3263,7 +3263,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:51 UTC"
+        "text": "2026-12-07 21:11:15 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3278,7 +3278,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "12000"
+        "text": "33912"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -3583,7 +3583,7 @@
       "id": "13127948545",
       "name": "Entrada y Salida de muelle/Carga de Materiales",
       "created_at": "2026-09-24T17:01:58Z",
-      "updated_at": "2026-12-07T20:45:40Z",
+      "updated_at": "2026-12-07T21:11:23Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3635,7 +3635,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-07 20:45:40 UTC"
+        "text": "2026-12-07 21:11:23 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3650,7 +3650,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "10500"
+        "text": "14105.06"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -3676,7 +3676,7 @@
       "id": "13238699549",
       "name": "Caja menuda para capitán",
       "created_at": "2026-10-08T14:46:04Z",
-      "updated_at": "2026-10-23T21:02:53Z",
+      "updated_at": "2026-12-07T21:11:25Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3728,7 +3728,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:53 UTC"
+        "text": "2026-12-07 21:11:25 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3743,7 +3743,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "9000"
+        "text": "10500"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -4792,7 +4792,7 @@
       "id": "13315655864",
       "name": "Materiales seguridad",
       "created_at": "2026-10-16T21:23:15Z",
-      "updated_at": "2026-10-23T21:02:57Z",
+      "updated_at": "2026-12-07T21:11:33Z",
       "group": {
        "id": "group_mm7d9fb0",
        "title": "Seguridad"
@@ -4844,7 +4844,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:57 UTC"
+        "text": "2026-12-07 21:11:33 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4859,7 +4859,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": ""
+        "text": "79.18"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -5304,7 +5304,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "12000"
+        "display_value": "33912"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5459,7 +5459,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "10500"
+        "display_value": "14105.06"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5533,7 +5533,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "28765"
+        "display_value": "28844.18"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5814,7 +5814,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "9000"
+        "display_value": "17954.35"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -17538,7 +17538,7 @@
       "id": "13256744926",
       "name": "Línea de succión de bomba de servicios generales",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-20T19:23:20Z",
+      "updated_at": "2026-12-07T21:10:52Z",
       "group": {
        "id": "group_mm7d4ygd",
        "title": "1.3 Bombas"
@@ -17590,17 +17590,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:23:20 UTC"
+        "text": "2026-12-07 21:10:52 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-07"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -29571,7 +29571,7 @@
       "id": "13095528124",
       "name": "DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:10Z",
-      "updated_at": "2026-11-27T21:48:57Z",
+      "updated_at": "2026-12-07T21:14:02Z",
       "group": {
        "id": "group_mm7dgarz",
        "title": "Dique"
@@ -29585,12 +29585,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "48"
+        "text": "52"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-10-21 - 2026-12-07"
+        "text": "2026-10-21 - 2026-12-11"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -29601,12 +29601,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "21"
+        "display_value": "25"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-11-27 21:48:57 UTC"
+        "text": "2026-12-07 21:14:02 UTC"
        }
       ],
       "subitems": []
