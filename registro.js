@@ -18,7 +18,8 @@ window.DIQUE_REGISTRO = {
         { "zona": "Temas importantes", "items": [
           { "txt": "Hélice: se instaló una aspa y los trabajos quedaron suspendidos por lluvia", "extra": "7 dic" },
           { "txt": "Acople de la reductora: la camisa quedó en posición, a la espera de que enfríe para montar la retenedora y el acople", "extra": "7 dic" },
-          { "txt": "El cronograma vigente fija hoy como último día de ejecución en dique y la salida del astillero para el 8 dic", "extra": "7 dic" }
+          { "txt": "Martes 8 de diciembre: día festivo en Colombia", "extra": "7 dic" },
+          { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre. Con ella se corren el traslado a Panamá (11 al 14 dic), el post-dique (14 al 19 dic) y el On Hire estimado (20 dic)", "extra": "7 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
           { "txt": "Hélice: el cubo se izó con cadenas bajo la popa y se montó una aspa. La lluvia obligó a suspender los trabajos", "extra": "7 dic" },
