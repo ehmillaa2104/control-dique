@@ -2559,7 +2559,7 @@
         "id": "13488466695",
         "name": "§13 · Acero — Tanque 1 Estribor (IFO 1S) · instalación",
         "created_at": "2026-11-06T13:59:51Z",
-        "updated_at": "2026-12-01T19:31:32Z",
+        "updated_at": "2026-12-07T20:12:47Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2569,7 +2569,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "90%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -2585,7 +2585,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "2.3751"
+          "display_value": "2.639"
          }
         ],
         "updates": []
@@ -2629,7 +2629,7 @@
         "id": "13488448934",
         "name": "§13 · Acero — Tanque 2 Estribor (MGO 2S) · instalación",
         "created_at": "2026-11-06T13:59:52Z",
-        "updated_at": "2026-11-27T20:00:26Z",
+        "updated_at": "2026-12-07T20:12:47Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2639,7 +2639,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "90%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -2655,7 +2655,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "2.3751"
+          "display_value": "2.639"
          }
         ],
         "updates": []
@@ -3118,7 +3118,7 @@
       "id": "13098327837",
       "name": "Limpieza de tanques de carga",
       "created_at": "2026-09-21T19:58:43Z",
-      "updated_at": "2026-11-23T14:00:47Z",
+      "updated_at": "2026-12-07T20:39:49Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3170,7 +3170,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-11-23 14:00:47 UTC"
+        "text": "2026-12-07 20:39:49 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3185,7 +3185,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "28573.13"
+        "text": "28573"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -3196,7 +3196,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "0, 35914.18, 7341.05"
+        "display_value": "35914.18, 7341.05"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3304,7 +3304,7 @@
       "id": "13127441793",
       "name": "Limpieza de Tanques de Lastre",
       "created_at": "2026-09-24T16:20:09Z",
-      "updated_at": "2026-11-23T14:00:47Z",
+      "updated_at": "2026-12-07T20:35:54Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3356,7 +3356,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-11-23 14:00:47 UTC"
+        "text": "2026-12-07 20:35:54 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3382,7 +3382,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "35914.18, 7341.05"
+        "display_value": ""
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3583,7 +3583,7 @@
       "id": "13127948545",
       "name": "Entrada y Salida de muelle/Carga de Materiales",
       "created_at": "2026-09-24T17:01:58Z",
-      "updated_at": "2026-10-27T01:45:37Z",
+      "updated_at": "2026-12-07T20:45:40Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3635,7 +3635,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-27 01:45:37 UTC"
+        "text": "2026-12-07 20:45:40 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3661,7 +3661,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "1110, 1990, 9602.56, 650, 425"
+        "display_value": "1110, 1990, 9602.56, 650, 425, 327.5"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3769,7 +3769,7 @@
       "id": "13098338467",
       "name": "Materiales cubierta",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-10-23T21:02:53Z",
+      "updated_at": "2026-12-07T20:22:18Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -3821,7 +3821,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:53 UTC"
+        "text": "2026-12-07 20:22:18 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -5021,7 +5021,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "43255.23"
+        "display_value": "43255.1"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -6683,7 +6683,7 @@
       "id": "13302229682",
       "name": "57953 · Ferretería Industrial — Codos escala 80 sin diámetro",
       "created_at": "2026-10-15T16:57:03Z",
-      "updated_at": "2026-11-20T16:52:02Z",
+      "updated_at": "2026-12-07T20:39:50Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -6748,7 +6748,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-20 16:52:02 UTC"
+        "text": "2026-12-07 20:39:50 UTC"
        }
       ],
       "subitems": []
@@ -7075,7 +7075,9 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13127948545"
+        ]
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -7707,7 +7709,7 @@
       "id": "13546729529",
       "name": "0110 · Green Harbor — Limpieza de tanques de carga y slop",
       "created_at": "2026-11-13T18:47:05Z",
-      "updated_at": "2026-11-23T13:59:45Z",
+      "updated_at": "2026-12-07T20:35:55Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7736,8 +7738,7 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327837",
-         "13127441793"
+         "13098327837"
         ]
        },
        {
@@ -7773,7 +7774,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-23 13:59:45 UTC"
+        "text": "2026-12-07 20:35:55 UTC"
        }
       ],
       "subitems": []
@@ -7782,7 +7783,7 @@
       "id": "13546729597",
       "name": "0111 · Green Harbor — Limpieza de tanques, saldo",
       "created_at": "2026-11-13T18:47:06Z",
-      "updated_at": "2026-11-23T14:00:52Z",
+      "updated_at": "2026-12-07T20:35:55Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7811,8 +7812,7 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327837",
-         "13127441793"
+         "13098327837"
         ]
        },
        {
@@ -7848,7 +7848,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-23 14:00:52 UTC"
+        "text": "2026-12-07 20:35:55 UTC"
        }
       ],
       "subitems": []
@@ -11327,7 +11327,7 @@
       "id": "13456235538",
       "name": "ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-13T18:46:31Z",
+      "updated_at": "2026-12-07T20:32:51Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -11355,9 +11355,7 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": [
-         "13098327837"
-        ]
+        "linked_item_ids": []
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -11392,7 +11390,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-13 18:46:31 UTC"
+        "text": "2026-12-07 20:32:51 UTC"
        }
       ],
       "subitems": []
@@ -29617,7 +29615,7 @@
       "id": "13095528125",
       "name": "Salida del astillero",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-01T21:13:41Z",
+      "updated_at": "2026-12-07T20:57:50Z",
       "group": {
        "id": "group_mm7dgarz",
        "title": "Dique"
@@ -29636,7 +29634,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-08 - 2026-12-08"
+        "text": "2026-12-11 - 2026-12-11"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -29647,12 +29645,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "15"
+        "display_value": "18"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-01 21:13:41 UTC"
+        "text": "2026-12-07 20:57:50 UTC"
        }
       ],
       "subitems": []
@@ -29661,7 +29659,7 @@
       "id": "13233510296",
       "name": "Traslado a Panama",
       "created_at": "2026-10-07T21:27:00Z",
-      "updated_at": "2026-12-01T21:14:13Z",
+      "updated_at": "2026-12-07T20:58:03Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -29680,7 +29678,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-09 - 2026-12-12"
+        "text": "2026-12-11 - 2026-12-14"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -29691,12 +29689,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "17"
+        "display_value": "19"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-01 21:14:13 UTC"
+        "text": "2026-12-07 20:58:03 UTC"
        }
       ],
       "subitems": []
@@ -29705,7 +29703,7 @@
       "id": "13095528126",
       "name": "POST-DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-01T21:14:25Z",
+      "updated_at": "2026-12-07T20:58:19Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -29724,7 +29722,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-12 - 2026-12-17"
+        "text": "2026-12-14 - 2026-12-19"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -29735,12 +29733,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "17"
+        "display_value": "19"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-01 21:14:25 UTC"
+        "text": "2026-12-07 20:58:19 UTC"
        }
       ],
       "subitems": []
@@ -29749,7 +29747,7 @@
       "id": "13095528127",
       "name": "On Hire (Estimado)",
       "created_at": "2026-09-21T16:11:13Z",
-      "updated_at": "2026-11-27T20:10:09Z",
+      "updated_at": "2026-12-07T20:58:23Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -29768,7 +29766,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-17 - 2026-12-17"
+        "text": "2026-12-20 - 2026-12-20"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -29779,12 +29777,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "16"
+        "display_value": "19"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-11-27 20:10:09 UTC"
+        "text": "2026-12-07 20:58:23 UTC"
        }
       ],
       "subitems": []

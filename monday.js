@@ -171,11 +171,11 @@ window.DIQUE_MONDAY = {
     "2026-11-23"
    ],
    "real": [
-    "2026-12-08",
-    "2026-12-08"
+    "2026-12-11",
+    "2026-12-11"
    ],
-   "diferencia": 15,
-   "actualizado": "2026-12-01"
+   "diferencia": 18,
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13233510296",
@@ -188,11 +188,11 @@ window.DIQUE_MONDAY = {
     "2026-11-25"
    ],
    "real": [
-    "2026-12-09",
-    "2026-12-12"
+    "2026-12-11",
+    "2026-12-14"
    ],
-   "diferencia": 17,
-   "actualizado": "2026-12-01"
+   "diferencia": 19,
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13095528126",
@@ -205,11 +205,11 @@ window.DIQUE_MONDAY = {
     "2026-11-30"
    ],
    "real": [
-    "2026-12-12",
-    "2026-12-17"
+    "2026-12-14",
+    "2026-12-19"
    ],
-   "diferencia": 17,
-   "actualizado": "2026-12-01"
+   "diferencia": 19,
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13095528127",
@@ -222,11 +222,11 @@ window.DIQUE_MONDAY = {
     "2026-12-01"
    ],
    "real": [
-    "2026-12-17",
-    "2026-12-17"
+    "2026-12-20",
+    "2026-12-20"
    ],
-   "diferencia": 16,
-   "actualizado": "2026-11-27"
+   "diferencia": 19,
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13095528128",
@@ -4579,14 +4579,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 28573.13,
      "enRevision": null,
      "aprobado": 28573.13,
-     "proyectado": 28573.13,
+     "proyectado": 28573,
      "po": null,
      "incurrido": 43255.23,
      "fin": "2026-10-21",
      "cc": [
       "13081201302"
      ],
-     "actualizado": "2026-11-23",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -4631,12 +4631,12 @@ window.DIQUE_MONDAY = {
      "aprobado": 14682.1,
      "proyectado": 14682.1,
      "po": null,
-     "incurrido": 43255.23,
+     "incurrido": null,
      "fin": "2026-10-21",
      "cc": [
       "13081201302"
      ],
-     "actualizado": "2026-11-23",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -4706,12 +4706,12 @@ window.DIQUE_MONDAY = {
      "aprobado": 10500,
      "proyectado": 10500,
      "po": null,
-     "incurrido": 13777.56,
+     "incurrido": 14105.06,
      "fin": "2026-10-21",
      "cc": [
       "13081201194"
      ],
-     "actualizado": "2026-10-27",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -4761,7 +4761,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-07",
      "costo": "aprobado"
     },
     {
@@ -5202,7 +5202,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 94.7,
+     "pct": 95.2,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5620,10 +5620,10 @@ window.DIQUE_MONDAY = {
        "id": "13488466695",
        "nombre": "§13 · Acero — Tanque 1 Estribor (IFO 1S) · instalación",
        "peso": 2.64,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.376,
+       "ponderado": 2.64,
        "medicion": "2026-11-13",
        "monto": 20614,
        "nota": null
@@ -5644,10 +5644,10 @@ window.DIQUE_MONDAY = {
        "id": "13488448934",
        "nombre": "§13 · Acero — Tanque 2 Estribor (MGO 2S) · instalación",
        "peso": 2.64,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.376,
+       "ponderado": 2.64,
        "medicion": "2026-11-13",
        "monto": 20614,
        "nota": null
@@ -5754,7 +5754,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 43255.23,
    "po": 0,
    "incurrido": 43255.23,
-   "proyectado": 43255.23,
+   "proyectado": 43255.1,
    "lineas": [
     "13098327837",
     "13127441793"
@@ -6344,7 +6344,7 @@ window.DIQUE_MONDAY = {
    "trabajos": [
     "13256760608"
    ],
-   "actualizado": "2026-11-20"
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13302212705",
@@ -6430,7 +6430,9 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081177348"
    ],
-   "trabajos": [],
+   "trabajos": [
+    "13127948545"
+   ],
    "actualizado": "2026-11-23"
   },
   {
@@ -6596,10 +6598,9 @@ window.DIQUE_MONDAY = {
     "13081201302"
    ],
    "trabajos": [
-    "13098327837",
-    "13127441793"
+    "13098327837"
    ],
-   "actualizado": "2026-11-23"
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13546729597",
@@ -6616,10 +6617,9 @@ window.DIQUE_MONDAY = {
     "13081201302"
    ],
    "trabajos": [
-    "13098327837",
-    "13127441793"
+    "13098327837"
    ],
-   "actualizado": "2026-11-23"
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13546729598",
@@ -7520,10 +7520,8 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081201302"
    ],
-   "trabajos": [
-    "13098327837"
-   ],
-   "actualizado": "2026-11-13"
+   "trabajos": [],
+   "actualizado": "2026-12-07"
   },
   {
    "id": "13456286345",
@@ -8430,13 +8428,13 @@ window.DIQUE_MONDAY = {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 39.145
+   "avanceDias": 39.32
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 94.355
+   "avanceDias": 94.53
   }
  },
  "historial": [
@@ -18284,7 +18282,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-07",
-   "avance": 82.05,
+   "avance": 82.2,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -18483,20 +18481,97 @@ window.DIQUE_MONDAY = {
     "13098338352": 0,
     "13098337112": 100,
     "13098334682": 100,
-    "13098338054": 94.7,
+    "13098338054": 95.2,
     "13278839703": 50,
     "13346969104": 75
    }
   }
  ],
- "_huella": "371dc37ed247",
+ "_huella": "1f39650cccaf",
  "cambiosLectura": [
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Fecha Real",
+   "antes": "2026-12-08 a 2026-12-08",
+   "ahora": "2026-12-11 a 2026-12-11"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Diferencia",
+   "antes": "15",
+   "ahora": "18"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Fecha Real",
+   "antes": "2026-12-09 a 2026-12-12",
+   "ahora": "2026-12-11 a 2026-12-14"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Diferencia",
+   "antes": "17",
+   "ahora": "19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-12 a 2026-12-17",
+   "ahora": "2026-12-14 a 2026-12-19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "17",
+   "ahora": "19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-17 a 2026-12-17",
+   "ahora": "2026-12-20 a 2026-12-20"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Diferencia",
+   "antes": "16",
+   "ahora": "19"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Limpieza de tanques de carga",
+   "campo": "$ Proyectado",
+   "antes": "28573.13",
+   "ahora": "28573"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Limpieza de Tanques de Lastre",
+   "campo": "$ Incurrido",
+   "antes": "43255.23",
+   "ahora": "—"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Entrada y Salida de muelle/Carga de Materiales",
+   "campo": "$ Incurrido",
+   "antes": "13777.56",
+   "ahora": "14105.06"
+  },
   {
    "tablero": "P3. Técnico",
    "trabajo": "Astillero",
    "campo": "Avance (subelementos)",
-   "antes": "93.1 %",
-   "ahora": "94.7 %"
+   "antes": "94.7 %",
+   "ahora": "95.2 %"
   }
  ],
  "observaciones": [
@@ -18507,6 +18582,10 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "info",
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Cronograma: entre 2026-12-08 y 2026-12-10 no hay ninguna actividad cargada (hueco de 3 días)."
   },
   {
    "nivel": "info",
@@ -18550,7 +18629,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 94.7 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 95.2 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
@@ -18570,23 +18649,23 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
+   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
+   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
+   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
+   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-12; revisar la fase."
+   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
@@ -18610,7 +18689,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"11530 · Altamar Panamá — Sellado de pasaportes\": sin monto, trabajo enlazado; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"11530 · Altamar Panamá — Sellado de pasaportes\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
@@ -18842,7 +18921,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)\": sin monto; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)\": sin monto, trabajo enlazado; no suma en los totales."
   },
   {
    "nivel": "aviso",
