@@ -1362,7 +1362,7 @@
       "id": "13098338054",
       "name": "Astillero",
       "created_at": "2026-09-21T19:58:48Z",
-      "updated_at": "2026-11-06T13:59:56Z",
+      "updated_at": "2026-12-07T21:16:26Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -1414,7 +1414,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-11-06 13:59:56 UTC"
+        "text": "2026-12-07 21:16:26 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -1429,7 +1429,7 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": "766482"
+        "text": "650000"
        },
        {
         "id": "date_mm7yw7ca",
@@ -5963,7 +5963,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "766482"
+        "display_value": "650000"
        },
        {
         "id": "board_relation_mm7a4ck0",

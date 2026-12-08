@@ -5211,14 +5211,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 766482,
      "enRevision": null,
      "aprobado": 766482,
-     "proyectado": 766482,
+     "proyectado": 650000,
      "po": null,
      "incurrido": 320000,
      "fin": null,
      "cc": [
       "13081201165"
      ],
-     "actualizado": "2026-11-06",
+     "actualizado": "2026-12-07",
      "costo": "aprobado",
      "pctEstado": 0,
      "avanceDe": "subelementos",
@@ -6020,7 +6020,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 766482,
    "po": 0,
    "incurrido": 320000,
-   "proyectado": 766482,
+   "proyectado": 650000,
    "lineas": [
     "13098338054"
    ],
@@ -18487,77 +18487,14 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "c273dfefb655",
+ "_huella": "3571c7d2b0c4",
  "cambiosLectura": [
   {
-   "tablero": "Cronograma",
-   "trabajo": "DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-10-21 a 2026-12-07",
-   "ahora": "2026-10-21 a 2026-12-11"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "21",
-   "ahora": "25"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "DIQUE (Ejecución)",
-   "campo": "Duración",
-   "antes": "48",
-   "ahora": "52"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Línea de succión de bomba de servicios generales",
-   "campo": "Estado",
-   "antes": "75%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Línea de succión de bomba de servicios generales",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-07"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Bajada de slop y basura",
-   "campo": "$ Proyectado",
-   "antes": "12000",
-   "ahora": "33912"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Entrada y Salida de muelle/Carga de Materiales",
-   "campo": "$ Proyectado",
-   "antes": "10500",
-   "ahora": "14105.06"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Caja menuda para capitán",
-   "campo": "$ Proyectado",
-   "antes": "9000",
-   "ahora": "10500"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales seguridad",
-   "campo": "$ Proyectado",
-   "antes": "—",
-   "ahora": "79.18"
-  },
-  {
    "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
+   "trabajo": "Astillero",
    "campo": "$ Proyectado",
-   "antes": "—",
-   "ahora": "7454.35"
+   "antes": "766482",
+   "ahora": "650000"
   }
  ],
  "observaciones": [
