@@ -804,7 +804,7 @@
       "id": "13098327907",
       "name": "Gasto de Clase",
       "created_at": "2026-09-21T19:58:48Z",
-      "updated_at": "2026-11-20T19:26:23Z",
+      "updated_at": "2026-12-11T21:03:36Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -856,12 +856,12 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-11-20 19:26:23 UTC"
+        "text": "2026-12-11 21:03:36 UTC"
        },
        {
         "id": "color_mm7vv5nh",
         "type": "status",
-        "text": "50%"
+        "text": "85%"
        },
        {
         "id": "numeric_mm7v7xt9",
@@ -1353,7 +1353,7 @@
         "id": "lookup_mm7ym614",
         "type": "mirror",
         "text": null,
-        "display_value": "7437.50"
+        "display_value": "0"
        }
       ],
       "subitems": []
@@ -1489,7 +1489,7 @@
         "id": "13396487487",
         "name": "§02 · Servicios",
         "created_at": "2026-10-27T15:20:11Z",
-        "updated_at": "2026-12-01T21:34:30Z",
+        "updated_at": "2026-12-11T21:01:51Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -1499,7 +1499,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "80%"
+          "text": "90%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -1515,7 +1515,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "8.568"
+          "display_value": "9.639"
          }
         ],
         "updates": []
@@ -1699,7 +1699,7 @@
         "id": "13396516947",
         "name": "§08 · Thruster",
         "created_at": "2026-10-27T15:20:19Z",
-        "updated_at": "2026-12-01T21:29:43Z",
+        "updated_at": "2026-12-11T20:58:39Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -1709,7 +1709,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "85%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -1725,7 +1725,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "0"
+          "display_value": "0.21"
          }
         ],
         "updates": []
@@ -1964,7 +1964,7 @@
         "id": "13396533614",
         "name": "§13 · Acero — Estructura interna y sobre cubierta",
         "created_at": "2026-10-27T15:20:27Z",
-        "updated_at": "2026-12-04T20:21:50Z",
+        "updated_at": "2026-12-11T21:00:28Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -1974,7 +1974,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "90%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -1990,7 +1990,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "9.918"
+          "display_value": "11.02"
          }
         ],
         "updates": []
@@ -2034,7 +2034,7 @@
         "id": "13396519501",
         "name": "§15 · Sistema de propulsión",
         "created_at": "2026-10-27T15:20:30Z",
-        "updated_at": "2026-12-07T16:36:53Z",
+        "updated_at": "2026-12-11T20:57:58Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2044,7 +2044,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "80%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -2060,7 +2060,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "4.232"
+          "display_value": "5.29"
          }
         ],
         "updates": []
@@ -2069,7 +2069,7 @@
         "id": "13396519502",
         "name": "§16 · Sistema de gobierno",
         "created_at": "2026-10-27T15:20:31Z",
-        "updated_at": "2026-11-24T22:07:10Z",
+        "updated_at": "2026-12-11T20:58:00Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2079,7 +2079,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "80%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -2095,7 +2095,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "0.856"
+          "display_value": "1.07"
          }
         ],
         "updates": []
@@ -2139,7 +2139,7 @@
         "id": "13396519505",
         "name": "§18 · Trabajos varios",
         "created_at": "2026-10-27T15:20:34Z",
-        "updated_at": "2026-12-04T20:22:18Z",
+        "updated_at": "2026-12-11T21:00:54Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2864,7 +2864,7 @@
       "id": "13346969104",
       "name": "Estadia, Viaje y transporte",
       "created_at": "2026-10-21T14:44:49Z",
-      "updated_at": "2026-12-07T21:12:07Z",
+      "updated_at": "2026-12-11T21:04:41Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2916,12 +2916,12 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-07 21:12:07 UTC"
+        "text": "2026-12-11 21:04:41 UTC"
        },
        {
         "id": "color_mm7vv5nh",
         "type": "status",
-        "text": "75%"
+        "text": "90%"
        },
        {
         "id": "numeric_mm7v7xt9",
@@ -5088,7 +5088,7 @@
         "id": "formula_mm7yyr9q",
         "type": "formula",
         "text": "",
-        "display_value": "7437.5"
+        "display_value": "0"
        },
        {
         "id": "formula_mm7ydqr4",
@@ -6028,7 +6028,7 @@
         "id": "formula_mm7yyr9q",
         "type": "formula",
         "text": "",
-        "display_value": "27600.45"
+        "display_value": "23088.85"
        },
        {
         "id": "formula_mm7ydqr4",
@@ -7413,7 +7413,7 @@
       "id": "13456286490",
       "name": "ACH26/10168 · Lagomar Services — Anticipo gasket oil cooler cover (PO-KelTra-370)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-20T16:37:29Z",
+      "updated_at": "2026-12-11T20:58:36Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7453,7 +7453,7 @@
        {
         "id": "numeric_mm322fqy",
         "type": "numbers",
-        "text": "749.70"
+        "text": "0"
        },
        {
         "id": "numeric_mm39rhnj",
@@ -7473,12 +7473,12 @@
        {
         "id": "color_mm32ajy1",
         "type": "status",
-        "text": "Pagado"
+        "text": "Cancelado"
        },
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-20 16:37:29 UTC"
+        "text": "2026-12-11 20:58:36 UTC"
        }
       ],
       "subitems": []
@@ -8655,6 +8655,1126 @@
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
         "text": "2026-11-20 16:57:54 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938189",
+      "name": "KELLY DIQUE · Seaforth Maritime — Tercer abono dique seco (USD 270.000)",
+      "created_at": "2026-12-11T20:57:51Z",
+      "updated_at": "2026-12-11T20:57:51Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Seaforth Maritime"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "270000"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-11"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:51 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938190",
+      "name": "0190 · Promise NDT — Medición de espesores, factura final",
+      "created_at": "2026-12-11T20:57:52Z",
+      "updated_at": "2026-12-11T20:57:52Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Promise NDT, S.A."
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "14875"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-30"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:52 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938191",
+      "name": "NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique",
+      "created_at": "2026-12-11T20:57:52Z",
+      "updated_at": "2026-12-11T20:57:52Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Intermar Shipping"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "13145.26"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-30"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:52 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938192",
+      "name": "3078 · Rafael Ríos — Materiales y pintura de botes",
+      "created_at": "2026-12-11T20:57:52Z",
+      "updated_at": "2026-12-11T20:57:52Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Rafael Ríos"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "5900"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-02"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:52 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938193",
+      "name": "ACH26/1251 · Luis Carlos Saavedra — Gastos de hospedaje",
+      "created_at": "2026-12-11T20:57:53Z",
+      "updated_at": "2026-12-11T20:57:53Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "3530.09"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-02"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:53 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938195",
+      "name": "ACH26/11120 · Luis Carlos Saavedra — Gastos de hospedaje",
+      "created_at": "2026-12-11T20:57:53Z",
+      "updated_at": "2026-12-11T20:57:53Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "2147.29"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-23"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:53 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938196",
+      "name": "FVCR-3641 · Luis Carlos Saavedra — Retenedor hidráulico, rodamiento y sellos",
+      "created_at": "2026-12-11T20:57:53Z",
+      "updated_at": "2026-12-11T20:57:53Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "1867.67"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-23"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:53 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774938197",
+      "name": "13487 · Luis Carlos Saavedra — Cable, contactor, pulsador y terminales",
+      "created_at": "2026-12-11T20:57:53Z",
+      "updated_at": "2026-12-11T20:57:53Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "1593.91"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-23"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:57:53 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774929807",
+      "name": "C014287 · Luis Carlos Saavedra — Cable de instrumentación 9x16 + 20 AWG 600V Teldor",
+      "created_at": "2026-12-11T20:58:16Z",
+      "updated_at": "2026-12-11T20:58:16Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "1105.92"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-23"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:16 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774929808",
+      "name": "ACH26/1258 · Gerardo Bosquez — Boleto aéreo",
+      "created_at": "2026-12-11T20:58:17Z",
+      "updated_at": "2026-12-11T20:58:17Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Gerardo Bosquez"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "1079"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-07"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:17 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774944838",
+      "name": "ACH26/11142 · Sergio Allard — Viáticos de alimentación del 20 al 30 de noviembre",
+      "created_at": "2026-12-11T20:58:17Z",
+      "updated_at": "2026-12-11T20:58:17Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Sergio Allard"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "850"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-24"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:17 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774944839",
+      "name": "ACH26/11143 · Luis Carlos Saavedra — Viáticos de alimentación del 20 al 30 de noviembre",
+      "created_at": "2026-12-11T20:58:18Z",
+      "updated_at": "2026-12-11T20:58:18Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "850"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-24"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:18 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774944840",
+      "name": "ACH26/1249 · Luis Carlos Saavedra — Viáticos de alimentación del 1 al 10 de noviembre",
+      "created_at": "2026-12-11T20:58:18Z",
+      "updated_at": "2026-12-11T20:58:18Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "850"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-02"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:18 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774944841",
+      "name": "ACH26/1250 · Sergio Allard — Viáticos de alimentación del 1 al 10 de noviembre",
+      "created_at": "2026-12-11T20:58:18Z",
+      "updated_at": "2026-12-11T20:58:18Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Sergio Allard"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "850"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-02"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:18 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774948188",
+      "name": "2026/12/01 · Luis Carlos Saavedra — Reembolso: limpieza y mantenimiento de tanque fijo de foam",
+      "created_at": "2026-12-11T20:58:19Z",
+      "updated_at": "2026-12-11T20:58:19Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Luis Carlos Saavedra"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "650"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-07"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:19 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13774948189",
+      "name": "ACH26/1122 · Jorge Cáceres — Recarga de teléfono satelital",
+      "created_at": "2026-12-11T20:58:19Z",
+      "updated_at": "2026-12-11T20:58:19Z",
+      "group": {
+       "id": "group_mm32rmd2",
+       "title": "PO por enlazar"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Jorge Cáceres"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "240"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-11-11"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": ""
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-11 20:58:19 UTC"
        }
       ],
       "subitems": []
@@ -11253,7 +12373,7 @@
       "id": "13456210964",
       "name": "DN-10288 · Oceanco Safety & Supply — Recarga de cilindros de acetileno y oxígeno",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-03T18:18:30Z",
+      "updated_at": "2026-12-11T20:58:38Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -11293,7 +12413,7 @@
        {
         "id": "numeric_mm322fqy",
         "type": "numbers",
-        "text": "2450"
+        "text": "2500"
        },
        {
         "id": "numeric_mm39rhnj",
@@ -11318,7 +12438,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-03 18:18:30 UTC"
+        "text": "2026-12-11 20:58:38 UTC"
        }
       ],
       "subitems": []
@@ -11399,7 +12519,7 @@
       "id": "13456286345",
       "name": "ACH26/1066 · Radiadores Panamá — Anticipo radiador del motor Cummins 6BT 5.9 (PO-KelTra-9)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-13T20:41:54Z",
+      "updated_at": "2026-12-11T20:58:37Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -11439,7 +12559,7 @@
        {
         "id": "numeric_mm322fqy",
         "type": "numbers",
-        "text": "1062.00"
+        "text": "0"
        },
        {
         "id": "numeric_mm39rhnj",
@@ -11459,12 +12579,12 @@
        {
         "id": "color_mm32ajy1",
         "type": "status",
-        "text": "Pagado"
+        "text": "Cancelado"
        },
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-13 20:41:54 UTC"
+        "text": "2026-12-11 20:58:37 UTC"
        }
       ],
       "subitems": []
@@ -11473,7 +12593,7 @@
       "id": "13456235283",
       "name": "ACH26/1071 · Promise NDT — Anticipo 50 % medición de espesores (PO-KelTra-190)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-13T20:41:52Z",
+      "updated_at": "2026-12-11T20:58:36Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -11513,7 +12633,7 @@
        {
         "id": "numeric_mm322fqy",
         "type": "numbers",
-        "text": "7437.50"
+        "text": "0"
        },
        {
         "id": "numeric_mm39rhnj",
@@ -11533,12 +12653,12 @@
        {
         "id": "color_mm32ajy1",
         "type": "status",
-        "text": "Pagado"
+        "text": "Cancelado"
        },
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-13 20:41:52 UTC"
+        "text": "2026-12-11 20:58:36 UTC"
        }
       ],
       "subitems": []
@@ -11547,7 +12667,7 @@
       "id": "13456235539",
       "name": "ACH26/1046 · Inversiones JMCG — Anticipo construcción de niples (PO-KelTra-136-G)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-11-13T20:41:54Z",
+      "updated_at": "2026-12-11T20:58:37Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -11587,7 +12707,7 @@
        {
         "id": "numeric_mm322fqy",
         "type": "numbers",
-        "text": "2749.90"
+        "text": "0"
        },
        {
         "id": "numeric_mm39rhnj",
@@ -11607,12 +12727,12 @@
        {
         "id": "color_mm32ajy1",
         "type": "status",
-        "text": "Pagado"
+        "text": "Cancelado"
        },
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-13 20:41:54 UTC"
+        "text": "2026-12-11 20:58:37 UTC"
        }
       ],
       "subitems": []
@@ -15738,7 +16858,7 @@
         "id": "lookup_mm7yh3hm",
         "type": "mirror",
         "text": null,
-        "display_value": "749.70"
+        "display_value": "0"
        },
        {
         "id": "lookup_mm7yk7y7",
@@ -16947,7 +18067,7 @@
         "id": "lookup_mm7yh3hm",
         "type": "mirror",
         "text": null,
-        "display_value": "1062.00"
+        "display_value": "0"
        },
        {
         "id": "lookup_mm7yk7y7",
@@ -28944,7 +30064,7 @@
         "id": "lookup_mm7yh3hm",
         "type": "mirror",
         "text": null,
-        "display_value": "254.92, 194.74, 655, 690.15, 212.82, 2450, 2749.90"
+        "display_value": "254.92, 194.74, 655, 690.15, 212.82, 2500, 0"
        },
        {
         "id": "lookup_mm7yk7y7",

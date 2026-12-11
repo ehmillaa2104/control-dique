@@ -899,7 +899,7 @@ window.DIQUE_MONDAY = {
      "aprobado": null,
      "proyectado": null,
      "po": null,
-     "incurrido": 749.7,
+     "incurrido": 0,
      "fin": null,
      "cc": [
       "13081201432"
@@ -1224,7 +1224,7 @@ window.DIQUE_MONDAY = {
      "aprobado": null,
      "proyectado": null,
      "po": null,
-     "incurrido": 1062,
+     "incurrido": 0,
      "fin": null,
      "cc": [
       "13081201432"
@@ -4449,7 +4449,7 @@ window.DIQUE_MONDAY = {
      "aprobado": null,
      "proyectado": null,
      "po": null,
-     "incurrido": 7207.53,
+     "incurrido": 4507.63,
      "fin": null,
      "cc": [
       "13081201432"
@@ -5051,8 +5051,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Gasto de Clase",
      "grupo": "Técnico",
      "fase": "Post-dique",
-     "estado": "50%",
-     "pct": 50,
+     "estado": "85%",
+     "pct": 85,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Mandatorio",
@@ -5068,7 +5068,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081200177"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-11",
      "costo": "aprobado"
     },
     {
@@ -5188,7 +5188,7 @@ window.DIQUE_MONDAY = {
      "aprobado": 14875,
      "proyectado": 14875,
      "po": null,
-     "incurrido": 7437.5,
+     "incurrido": 0,
      "fin": "2026-11-20",
      "cc": [
       "13081195990"
@@ -5202,7 +5202,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 95.2,
+     "pct": 98.7,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5239,10 +5239,10 @@ window.DIQUE_MONDAY = {
        "id": "13396487487",
        "nombre": "§02 · Servicios",
        "peso": 10.71,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "90%",
+       "pct": 90,
        "cancelado": false,
-       "ponderado": 8.568,
+       "ponderado": 9.639,
        "medicion": null,
        "monto": 83872,
        "nota": null
@@ -5311,10 +5311,10 @@ window.DIQUE_MONDAY = {
        "id": "13396516947",
        "nombre": "§08 · Thruster",
        "peso": 0.21,
-       "avance": "85%",
-       "pct": 85,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 0.1785,
+       "ponderado": 0.21,
        "medicion": null,
        "monto": 1626,
        "nota": null
@@ -5407,10 +5407,10 @@ window.DIQUE_MONDAY = {
        "id": "13396533614",
        "nombre": "§13 · Acero — Estructura interna y sobre cubierta",
        "peso": 11.02,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 9.918,
+       "ponderado": 11.02,
        "medicion": null,
        "monto": 86203,
        "nota": null
@@ -5431,10 +5431,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519501",
        "nombre": "§15 · Sistema de propulsión",
        "peso": 5.29,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 4.232,
+       "ponderado": 5.29,
        "medicion": null,
        "monto": 41364,
        "nota": null
@@ -5443,10 +5443,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519502",
        "nombre": "§16 · Sistema de gobierno",
        "peso": 1.07,
-       "avance": "80%",
-       "pct": 80,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 0.856,
+       "ponderado": 1.07,
        "medicion": null,
        "monto": 8357,
        "nota": null
@@ -5720,8 +5720,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Estadia, Viaje y transporte",
      "grupo": "Técnico",
      "fase": "Dique",
-     "estado": "75%",
-     "pct": 75,
+     "estado": "90%",
+     "pct": 90,
      "cancelado": false,
      "duracion": null,
      "tipo": "",
@@ -5737,7 +5737,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081177348"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-11",
      "costo": "preliminar"
     }
    ]
@@ -5774,7 +5774,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 14875,
    "po": 0,
-   "incurrido": 7437.5,
+   "incurrido": 0,
    "proyectado": 14875,
    "lineas": [
     "13098334682"
@@ -6038,7 +6038,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 87950.01,
    "po": 0,
-   "incurrido": 27600.45,
+   "incurrido": 23088.85,
    "proyectado": 88488.48,
    "lineas": [
     "13043950431",
@@ -6513,18 +6513,18 @@ window.DIQUE_MONDAY = {
    "area": "Maquina",
    "proveedor": "Lagomar Services",
    "po": 0,
-   "incurrido": 749.7,
+   "incurrido": 0,
    "saldo": null,
    "fecha": "2026-10-31",
    "estatus": "",
-   "pago": "Pagado",
+   "pago": "Cancelado",
    "cc": [
     "13081201432"
    ],
    "trabajos": [
     "13043922218"
    ],
-   "actualizado": "2026-11-20"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13456235282",
@@ -6821,6 +6821,246 @@ window.DIQUE_MONDAY = {
     "13256760158"
    ],
    "actualizado": "2026-11-20"
+  },
+  {
+   "id": "13774938189",
+   "nombre": "KELLY DIQUE · Seaforth Maritime — Tercer abono dique seco (USD 270.000)",
+   "area": "",
+   "proveedor": "Seaforth Maritime",
+   "po": 0,
+   "incurrido": 270000,
+   "saldo": null,
+   "fecha": "2026-12-11",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938190",
+   "nombre": "0190 · Promise NDT — Medición de espesores, factura final",
+   "area": "",
+   "proveedor": "Promise NDT, S.A.",
+   "po": 0,
+   "incurrido": 14875,
+   "saldo": null,
+   "fecha": "2026-11-30",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938191",
+   "nombre": "NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique",
+   "area": "",
+   "proveedor": "Intermar Shipping",
+   "po": 0,
+   "incurrido": 13145.26,
+   "saldo": null,
+   "fecha": "2026-11-30",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938192",
+   "nombre": "3078 · Rafael Ríos — Materiales y pintura de botes",
+   "area": "",
+   "proveedor": "Rafael Ríos",
+   "po": 0,
+   "incurrido": 5900,
+   "saldo": null,
+   "fecha": "2026-12-02",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938193",
+   "nombre": "ACH26/1251 · Luis Carlos Saavedra — Gastos de hospedaje",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 3530.09,
+   "saldo": null,
+   "fecha": "2026-12-02",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938195",
+   "nombre": "ACH26/11120 · Luis Carlos Saavedra — Gastos de hospedaje",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 2147.29,
+   "saldo": null,
+   "fecha": "2026-11-23",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938196",
+   "nombre": "FVCR-3641 · Luis Carlos Saavedra — Retenedor hidráulico, rodamiento y sellos",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 1867.67,
+   "saldo": null,
+   "fecha": "2026-11-23",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774938197",
+   "nombre": "13487 · Luis Carlos Saavedra — Cable, contactor, pulsador y terminales",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 1593.91,
+   "saldo": null,
+   "fecha": "2026-11-23",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774929807",
+   "nombre": "C014287 · Luis Carlos Saavedra — Cable de instrumentación 9x16 + 20 AWG 600V Teldor",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 1105.92,
+   "saldo": null,
+   "fecha": "2026-11-23",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774929808",
+   "nombre": "ACH26/1258 · Gerardo Bosquez — Boleto aéreo",
+   "area": "",
+   "proveedor": "Gerardo Bosquez",
+   "po": 0,
+   "incurrido": 1079,
+   "saldo": null,
+   "fecha": "2026-12-07",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774944838",
+   "nombre": "ACH26/11142 · Sergio Allard — Viáticos de alimentación del 20 al 30 de noviembre",
+   "area": "",
+   "proveedor": "Sergio Allard",
+   "po": 0,
+   "incurrido": 850,
+   "saldo": null,
+   "fecha": "2026-11-24",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774944839",
+   "nombre": "ACH26/11143 · Luis Carlos Saavedra — Viáticos de alimentación del 20 al 30 de noviembre",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 850,
+   "saldo": null,
+   "fecha": "2026-11-24",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774944840",
+   "nombre": "ACH26/1249 · Luis Carlos Saavedra — Viáticos de alimentación del 1 al 10 de noviembre",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 850,
+   "saldo": null,
+   "fecha": "2026-12-02",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774944841",
+   "nombre": "ACH26/1250 · Sergio Allard — Viáticos de alimentación del 1 al 10 de noviembre",
+   "area": "",
+   "proveedor": "Sergio Allard",
+   "po": 0,
+   "incurrido": 850,
+   "saldo": null,
+   "fecha": "2026-12-02",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774948188",
+   "nombre": "2026/12/01 · Luis Carlos Saavedra — Reembolso: limpieza y mantenimiento de tanque fijo de foam",
+   "area": "",
+   "proveedor": "Luis Carlos Saavedra",
+   "po": 0,
+   "incurrido": 650,
+   "saldo": null,
+   "fecha": "2026-12-07",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
+  },
+  {
+   "id": "13774948189",
+   "nombre": "ACH26/1122 · Jorge Cáceres — Recarga de teléfono satelital",
+   "area": "",
+   "proveedor": "Jorge Cáceres",
+   "po": 0,
+   "incurrido": 240,
+   "saldo": null,
+   "fecha": "2026-11-11",
+   "estatus": "",
+   "pago": "",
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13302182661",
@@ -7493,7 +7733,7 @@ window.DIQUE_MONDAY = {
    "area": "Soldadura",
    "proveedor": "Oceanco Safety & Supply (Panamax), S.A.",
    "po": 0,
-   "incurrido": 2450,
+   "incurrido": 2500,
    "saldo": null,
    "fecha": "2026-10-28",
    "estatus": "",
@@ -7504,7 +7744,7 @@ window.DIQUE_MONDAY = {
    "trabajos": [
     "13043921754"
    ],
-   "actualizado": "2026-11-03"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13456235538",
@@ -7529,18 +7769,18 @@ window.DIQUE_MONDAY = {
    "area": "Maquina",
    "proveedor": "Radiadores Panamá, S.A.",
    "po": 0,
-   "incurrido": 1062,
+   "incurrido": 0,
    "saldo": null,
    "fecha": "2026-10-31",
    "estatus": "",
-   "pago": "Pagado",
+   "pago": "Cancelado",
    "cc": [
     "13081201432"
    ],
    "trabajos": [
     "13095604901"
    ],
-   "actualizado": "2026-11-13"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13456235283",
@@ -7548,18 +7788,18 @@ window.DIQUE_MONDAY = {
    "area": "Dique Servicios",
    "proveedor": "Promise NDT, S.A.",
    "po": 0,
-   "incurrido": 7437.5,
+   "incurrido": 0,
    "saldo": null,
    "fecha": "2026-10-31",
    "estatus": "",
-   "pago": "Pagado",
+   "pago": "Cancelado",
    "cc": [
     "13081195990"
    ],
    "trabajos": [
     "13098334682"
    ],
-   "actualizado": "2026-11-13"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13456235539",
@@ -7567,18 +7807,18 @@ window.DIQUE_MONDAY = {
    "area": "Soldadura",
    "proveedor": "Inversiones JMCG, S.A.",
    "po": 0,
-   "incurrido": 2749.9,
+   "incurrido": 0,
    "saldo": null,
    "fecha": "2026-10-31",
    "estatus": "",
-   "pago": "Pagado",
+   "pago": "Cancelado",
    "cc": [
     "13081201432"
    ],
    "trabajos": [
     "13043921754"
    ],
-   "actualizado": "2026-11-13"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13605810849",
@@ -8473,13 +8713,13 @@ window.DIQUE_MONDAY = {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 39.32
+   "avanceDias": 40.895
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 94.78
+   "avanceDias": 96.355
   }
  },
  "historial": [
@@ -19151,7 +19391,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-11",
-   "avance": 82.42,
+   "avance": 83.79,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -19344,20 +19584,70 @@ window.DIQUE_MONDAY = {
     "13315624518": 100,
     "13315624594": 100,
     "13315655864": 0,
-    "13098327907": 50,
+    "13098327907": 85,
     "13098326970": 100,
     "13098333423": 0,
     "13098338352": 0,
     "13098337112": 100,
     "13098334682": 100,
-    "13098338054": 95.2,
+    "13098338054": 98.7,
     "13278839703": 50,
-    "13346969104": 75
+    "13346969104": 90
    }
   }
  ],
- "_huella": "734dfa419782",
- "cambiosLectura": [],
+ "_huella": "ad1a15bee043",
+ "cambiosLectura": [
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Adquisición de cooler de aceite (generadores)",
+   "campo": "$ Incurrido",
+   "antes": "749.7",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Generador de emergencia — radiador y bomba de inyección",
+   "campo": "$ Incurrido",
+   "antes": "1062",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Adquisición de materiales de soldadura",
+   "campo": "$ Incurrido",
+   "antes": "7207.53",
+   "ahora": "4507.63"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Gasto de Clase",
+   "campo": "Estado",
+   "antes": "50%",
+   "ahora": "85%"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Medición de espesores y cadenas",
+   "campo": "$ Incurrido",
+   "antes": "7437.5",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "Avance (subelementos)",
+   "antes": "95.2 %",
+   "ahora": "98.7 %"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Estadia, Viaje y transporte",
+   "campo": "Estado",
+   "antes": "75%",
+   "ahora": "90%"
+  }
+ ],
  "observaciones": [
   {
    "nivel": "info",
@@ -19404,12 +19694,8 @@ window.DIQUE_MONDAY = {
    "texto": "P2. Cubierta: preliminar US$ 138,920 · en revisión US$ 0 (0) · aprobado US$ 127,420 (12) · sin enviar a revisión 0."
   },
   {
-   "nivel": "aviso",
-   "texto": "P3. Técnico · \"Astillero\" · §08 · Thruster: la columna Avance ponderado de Monday dice 0 y Peso × Avance da 0.18. El dashboard usa 0.18; en Monday falta la etiqueta \"85%\" en la fórmula."
-  },
-  {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 95.2 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 98.7 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
@@ -19445,7 +19731,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (50%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (85%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
   },
   {
    "nivel": "aviso",
@@ -19554,6 +19840,70 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "aviso",
    "texto": "Contabilidad Kelly Trader · \"NC2373 · Ferretería Industrial — Nota de crédito por devolución\": sin monto; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"KELLY DIQUE · Seaforth Maritime — Tercer abono dique seco (USD 270.000)\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"0190 · Promise NDT — Medición de espesores, factura final\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"3078 · Rafael Ríos — Materiales y pintura de botes\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1251 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11120 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"FVCR-3641 · Luis Carlos Saavedra — Retenedor hidráulico, rodamiento y sellos\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"13487 · Luis Carlos Saavedra — Cable, contactor, pulsador y terminales\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"C014287 · Luis Carlos Saavedra — Cable de instrumentación 9x16 + 20 AWG 600V Teldor\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1258 · Gerardo Bosquez — Boleto aéreo\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11142 · Sergio Allard — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11143 · Luis Carlos Saavedra — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1249 · Luis Carlos Saavedra — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1250 · Sergio Allard — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"2026/12/01 · Luis Carlos Saavedra — Reembolso: limpieza y mantenimiento de tanque fijo de foam\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1122 · Jorge Cáceres — Recarga de teléfono satelital\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
   },
   {
    "nivel": "aviso",
