@@ -16,18 +16,17 @@ window.DIQUE_REGISTRO = {
       "fuente": "Informes diarios de Ingeniería (6 al 9 dic), reporte de obra del 7 dic y registro de obra del 11 dic",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Transferencia por US$ 275.000: sigue pendiente de ingreso, a la espera de la confirmación del pago", "extra": "7 dic" },
-          { "txt": "Martes 8 de diciembre: día festivo en Colombia", "extra": "7 dic" },
-          { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre (7 dic) y luego al 12 de diciembre (11 dic). Traslado a Panamá del 12 al 15 dic, post-dique del 15 al 19 dic y On Hire estimado el 20 dic", "extra": "11 dic" }
+          { "txt": "Salida del astillero corrida un día, del 11 al 12 de diciembre (ya se había reprogramado del 8 al 11 el 7 dic). El On Hire estimado se mantiene el 20 dic", "extra": "11 dic" },
+          { "txt": "Martes 8 de diciembre: día festivo en Colombia", "extra": "7 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
-          { "txt": "Bow Thruster: acoplamiento del núcleo al engranaje vertical (7 dic); continúa la instalación en el túnel (8 y 9 dic); trabajos terminados: el cubo quedó rearmado con las palas montadas en su marca de paso y los tornillos del pie de pala asegurados y sellados (11 dic)", "extra": "terminado · 11 dic" },
+          { "txt": "Bow Thruster: acoplamiento del núcleo al engranaje vertical (7 dic); continúa la instalación en el túnel (8 y 9 dic); cubo rearmado con las palas montadas en su marca de paso y los tornillos del pie de pala asegurados y sellados (11 dic)", "extra": "terminado · 11 dic" },
           { "txt": "Hélice: inicio del montaje de las aspas (6 dic); el cubo se izó con cadenas bajo la popa y la lluvia obligó a suspender los trabajos; Ingeniería reporta las cuatro aspas instaladas al cierre del día (7 dic); prueba de movimiento de las aspas conforme, seguros instalados en los tornillos sin pérdida de aceite y cubre cabos colocado (9 dic)", "extra": "9 dic" },
           { "txt": "Timón: sello de la mecha y pala instalados (9 dic)", "extra": "9 dic" },
           { "txt": "Acople de la reductora y eje de cola: instalación de la camisa del eje terminada (6 dic); camisa en posición, a la espera de que enfríe, y continúa la introducción del acople (7 dic); acople, retenedora del acople y cajas de sellos exterior e interior instaladas, y sistema del túnel del eje de cola llenado con aceite (8 dic)", "extra": "8 dic" }
         ] },
         { "zona": "Sala de máquinas", "items": [
-          { "txt": "Tomas de mar: continúa la instalación de válvulas y tuberías del sistema de enfriamiento (6 y 7 dic); instalación de las válvulas de tomas y descargas terminada (9 dic)", "extra": "terminado · 9 dic" },
+          { "txt": "Tomas de mar: continúa la instalación de válvulas y tuberías del sistema de enfriamiento (6 y 7 dic); válvulas de tomas y descargas instaladas (9 dic)", "extra": "terminado · 9 dic" },
           { "txt": "Piso de la sala de máquinas: inicia la instalación de los ángulos del piso, con limpieza y ordenamiento del área", "extra": "8 dic" },
           { "txt": "Línea de succión de la bomba de servicios generales: tubería y válvula instaladas", "extra": "terminado · 6 dic" },
           { "txt": "Línea de succión de agua salada de los generadores: válvula y tubería instaladas", "extra": "terminado · 6 dic" }
