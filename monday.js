@@ -6832,7 +6832,7 @@ window.DIQUE_MONDAY = {
    "saldo": null,
    "fecha": "2026-12-11",
    "estatus": "",
-   "pago": "",
+   "pago": "Pagado",
    "cc": [],
    "trabajos": [],
    "actualizado": "2026-12-11"
@@ -7433,14 +7433,14 @@ window.DIQUE_MONDAY = {
    "saldo": null,
    "fecha": "2026-10-27",
    "estatus": "",
-   "pago": "",
+   "pago": "Pagado",
    "cc": [
     "13081201165"
    ],
    "trabajos": [
     "13098338054"
    ],
-   "actualizado": "2026-10-28"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13408531809",
@@ -19596,58 +19596,8 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "ad1a15bee043",
- "cambiosLectura": [
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Adquisición de cooler de aceite (generadores)",
-   "campo": "$ Incurrido",
-   "antes": "749.7",
-   "ahora": "0"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Generador de emergencia — radiador y bomba de inyección",
-   "campo": "$ Incurrido",
-   "antes": "1062",
-   "ahora": "0"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Adquisición de materiales de soldadura",
-   "campo": "$ Incurrido",
-   "antes": "7207.53",
-   "ahora": "4507.63"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Gasto de Clase",
-   "campo": "Estado",
-   "antes": "50%",
-   "ahora": "85%"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Medición de espesores y cadenas",
-   "campo": "$ Incurrido",
-   "antes": "7437.5",
-   "ahora": "0"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Astillero",
-   "campo": "Avance (subelementos)",
-   "antes": "95.2 %",
-   "ahora": "98.7 %"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
-   "campo": "Estado",
-   "antes": "75%",
-   "ahora": "90%"
-  }
- ],
+ "_huella": "520449cf113b",
+ "cambiosLectura": [],
  "observaciones": [
   {
    "nivel": "info",
