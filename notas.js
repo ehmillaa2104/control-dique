@@ -17,6 +17,16 @@ window.DIQUE_NOTAS = {
     // 27 oct: el Astillero pasó a Aprobado en Monday (US$ 766,482); se borra su nota de revisión
   },
   // Totales del resumen que Monday todavía no trae (indicación del usuario, 30 oct). Borrar cuando estén en Monday.
+  // 11 dic, 16:xx: "pagado" pasa a 788.981,84, el "Paid In Full" del reporte Ptree del 11-dic
+  //   (12.11.2026_Ptree_Real_Budget (002).xlsx). Este archivo no trae cuadro resumen, pero la columna
+  //   "Payment Status" del Job Ledger está completa: sumando las 242 líneas con fecha sale Paid In Full
+  //   788.981,84 (151 mov), Past Due 2.968,97 (dos facturas de Tornillos Barrientos), Applied -488,26
+  //   (nota de crédito de Ferretería) y 54.788,15 sin estatus, que son desembolsos directos del diario CDJ
+  //   (anticipos de caja, viáticos, hospedajes, reembolsos) más Intermar 13.145,26 y el boleto BAC 494,35.
+  //   Suman 846.250,70, el incurrido total. Ese CDJ ya salió del banco pero no pasa por cuentas por pagar,
+  //   así que lo realmente desembolsado es 843.281,73 y lo único pendiente de pago son los 2.968,97.
+  //   Se publica el Paid In Full estricto por indicación del usuario. El salto frente a los 500.450,39
+  //   anteriores es sobre todo el tercer abono al astillero (270.000) del 11 dic.
   // 20 nov, 14:3x: "pagado" pasa a 500.450,39, el "Paid In Full" del cuadro resumen del reporte Ptree del 20-nov
   //   (11.20.2026_Ptree_Real_Budget.xlsx). Ese mismo cuadro da Past Due 34.876,46, Unpaid 3.877,07,
   //   Applied -488,26 y total 538.715,66; cuadra con las 196 referencias del libro mayor. El salto frente a
@@ -30,7 +40,7 @@ window.DIQUE_NOTAS = {
   // "po" sigue siendo el del archivo del 30 oct: los reportes posteriores ya no traen la hoja de órdenes de compra.
   "montos": {
     "po": 96899,
-    "pagado": 500450.39
+    "pagado": 788981.84
   },
   // Fecha real de un imprevisto cuando se registró otro día en Monday (id del elemento en Cambios/Imprevistos → AAAA-MM-DD).
   // Borrar cuando Monday tenga una columna con la fecha del evento.
