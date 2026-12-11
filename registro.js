@@ -13,7 +13,7 @@ window.DIQUE_REGISTRO = {
       "semana": 12,
       "desde": "2026-12-06",
       "hasta": "2026-12-12",
-      "fuente": "Informe diario de Ingeniería (6 dic) y reporte de obra del 7 dic",
+      "fuente": "Informe diario de Ingeniería (6 dic), reporte de obra del 7 dic y registro de obra del 11 dic",
       "avance": [
         { "zona": "Temas importantes", "items": [
           { "txt": "Transferencia por US$ 275.000: sigue pendiente de ingreso, a la espera de la confirmación del pago", "extra": "7 dic" },
@@ -22,7 +22,8 @@ window.DIQUE_REGISTRO = {
         ] },
         { "zona": "Propulsión y gobierno", "items": [
           { "txt": "Hélice: inicio del montaje de las aspas (6 dic); el cubo se izó con cadenas bajo la popa y se montó una aspa. La lluvia obligó a suspender los trabajos (7 dic)", "extra": "7 dic" },
-          { "txt": "Acople de la reductora: instalación de la camisa del eje terminada (6 dic); la camisa está en su posición correcta. Queda esperar a que enfríe para introducir la retenedora y el acople (7 dic)", "extra": "7 dic" }
+          { "txt": "Acople de la reductora: instalación de la camisa del eje terminada (6 dic); la camisa está en su posición correcta. Queda esperar a que enfríe para introducir la retenedora y el acople (7 dic)", "extra": "7 dic" },
+          { "txt": "Bow thruster: trabajos terminados. El cubo quedó rearmado con las palas montadas en su marca de paso y los tornillos del pie de pala asegurados y sellados", "extra": "11 dic" }
         ] },
         { "zona": "Sala de máquinas", "items": [
           { "txt": "Línea de succión de la bomba de servicios generales: tubería y válvula instaladas", "extra": "terminado · 6 dic" },
@@ -31,7 +32,8 @@ window.DIQUE_REGISTRO = {
         ] }
       ],
       "medios": [
-          { "tipo": "foto", "archivo": "registro/s12/d07_helice_01_cubo-izado.jpg", "texto": "Cubo de la hélice izado con cadenas bajo la popa, con el andamio montado", "grupo": "Hélice · 7 dic" },
+          { "tipo": "video", "archivo": "registro/s12/d11_thruster_01_video-conjunto-terminado.mp4", "texto": "Cubo de la hélice del bow thruster rearmado: la pala montada con su marca de paso alineada al índice del cubo y los tornillos del pie de pala asegurados y sellados", "grupo": "Bow thruster · 11 dic" },
+        { "tipo": "foto", "archivo": "registro/s12/d07_helice_01_cubo-izado.jpg", "texto": "Cubo de la hélice izado con cadenas bajo la popa, con el andamio montado", "grupo": "Hélice · 7 dic" },
           { "tipo": "foto", "archivo": "registro/s12/d07_helice_02_aspa-montaje.jpg", "texto": "Montaje de una aspa de la hélice, suspendida junto al cubo", "grupo": "Hélice · 7 dic" },
           { "tipo": "foto", "archivo": "registro/s12/d07_helice_03_aspa-posicion.jpg", "texto": "Aspa llevada a posición contra el cubo", "grupo": "Hélice · 7 dic" },
           { "tipo": "foto", "archivo": "registro/s12/d07_acople_01_camisa-posicion.jpg", "texto": "Camisa en su posición sobre el eje, a la espera de que enfríe", "grupo": "Acople y camisa · 7 dic" },
