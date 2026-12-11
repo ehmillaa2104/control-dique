@@ -70,9 +70,10 @@ window.DIQUE_NOTAS = {
   // 4 dic: Contabilidad pasa a Parcial: envió el cierre contable al 30 nov (indicación del usuario).
   // 4 dic (después): Ingeniería pasa a Completa (indicación del usuario).
   // 7 dic: Contabilidad pasa a Pendiente, no ha actualizado (indicación del usuario).
+  // 11 dic: Contabilidad pasa a Completa: envió toda la información (indicación del usuario).
   "entrega": {
     "S5": "Completa",
-    "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Pendiente" },
-    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Pendiente" }
+    "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Completa" },
+    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Completa" }
   }
 };

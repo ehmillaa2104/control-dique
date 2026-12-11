@@ -26917,7 +26917,7 @@
       "id": "13095603720",
       "name": "Pala y mecha del timón — inspección, sellos y rodamientos",
       "created_at": "2026-09-21T16:19:01Z",
-      "updated_at": "2026-12-02T21:54:40Z",
+      "updated_at": "2026-12-11T21:57:55Z",
       "group": {
        "id": "group_mm7df5ez",
        "title": "1.16 Sistema de Timón"
@@ -26969,17 +26969,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:54:40 UTC"
+        "text": "2026-12-11 21:57:55 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "83%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-11"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -27289,7 +27289,7 @@
       "id": "13095628540",
       "name": "Eje de cola — sellos e inspección",
       "created_at": "2026-09-21T16:19:02Z",
-      "updated_at": "2026-12-02T21:54:48Z",
+      "updated_at": "2026-12-11T21:57:55Z",
       "group": {
        "id": "group_mm7d5br9",
        "title": "1.17 Sistema de Propulsión"
@@ -27341,17 +27341,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:54:48 UTC"
+        "text": "2026-12-11 21:57:55 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "83%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-11"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -27382,7 +27382,7 @@
       "id": "13256755102",
       "name": "Sello interno del acople del eje de paso variable",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-12-02T21:54:50Z",
+      "updated_at": "2026-12-11T21:57:55Z",
       "group": {
        "id": "group_mm7d5br9",
        "title": "1.17 Sistema de Propulsión"
@@ -27434,17 +27434,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:54:50 UTC"
+        "text": "2026-12-11 21:57:55 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "83%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-11"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -30873,12 +30873,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "52"
+        "text": "53"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-10-21 - 2026-12-11"
+        "text": "2026-10-21 - 2026-12-12"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -30889,7 +30889,7 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "25"
+        "display_value": "26"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
@@ -30903,7 +30903,7 @@
       "id": "13095528125",
       "name": "Salida del astillero",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-07T20:57:50Z",
+      "updated_at": "2026-12-11T21:55:02Z",
       "group": {
        "id": "group_mm7dgarz",
        "title": "Dique"
@@ -30922,7 +30922,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-11 - 2026-12-11"
+        "text": "2026-12-12 - 2026-12-12"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -30933,12 +30933,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "18"
+        "display_value": "19"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-07 20:57:50 UTC"
+        "text": "2026-12-11 21:55:02 UTC"
        }
       ],
       "subitems": []
@@ -30947,7 +30947,7 @@
       "id": "13233510296",
       "name": "Traslado a Panama",
       "created_at": "2026-10-07T21:27:00Z",
-      "updated_at": "2026-12-07T20:58:03Z",
+      "updated_at": "2026-12-11T21:55:13Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -30966,7 +30966,7 @@
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-11 - 2026-12-14"
+        "text": "2026-12-12 - 2026-12-15"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -30977,12 +30977,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "19"
+        "display_value": "20"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-07 20:58:03 UTC"
+        "text": "2026-12-11 21:55:13 UTC"
        }
       ],
       "subitems": []
@@ -30991,7 +30991,7 @@
       "id": "13095528126",
       "name": "POST-DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-07T20:58:19Z",
+      "updated_at": "2026-12-11T21:55:21Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -31005,12 +31005,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "6"
+        "text": "5"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-14 - 2026-12-19"
+        "text": "2026-12-15 - 2026-12-19"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -31026,7 +31026,7 @@
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-07 20:58:19 UTC"
+        "text": "2026-12-11 21:55:21 UTC"
        }
       ],
       "subitems": []

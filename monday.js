@@ -148,16 +148,16 @@ window.DIQUE_MONDAY = {
    "grupo": "Dique",
    "nombre": "DIQUE (Ejecución)",
    "estado": "En curso",
-   "duracion": 52,
+   "duracion": 53,
    "base": [
     "2026-10-19",
     "2026-11-16"
    ],
    "real": [
     "2026-10-21",
-    "2026-12-11"
+    "2026-12-12"
    ],
-   "diferencia": 25,
+   "diferencia": 26,
    "actualizado": "2026-12-07"
   },
   {
@@ -171,11 +171,11 @@ window.DIQUE_MONDAY = {
     "2026-11-23"
    ],
    "real": [
-    "2026-12-11",
-    "2026-12-11"
+    "2026-12-12",
+    "2026-12-12"
    ],
-   "diferencia": 18,
-   "actualizado": "2026-12-07"
+   "diferencia": 19,
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13233510296",
@@ -188,28 +188,28 @@ window.DIQUE_MONDAY = {
     "2026-11-25"
    ],
    "real": [
-    "2026-12-11",
-    "2026-12-14"
+    "2026-12-12",
+    "2026-12-15"
    ],
-   "diferencia": 19,
-   "actualizado": "2026-12-07"
+   "diferencia": 20,
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13095528126",
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
    "estado": "No Iniciado",
-   "duracion": 6,
+   "duracion": 5,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
-    "2026-12-14",
+    "2026-12-15",
     "2026-12-19"
    ],
    "diferencia": 19,
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-11"
   },
   {
    "id": "13095528127",
@@ -3612,8 +3612,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Pala y mecha del timón — inspección, sellos y rodamientos",
      "grupo": "1.16 Sistema de Timón",
      "fase": "Dique",
-     "estado": "83%",
-     "pct": 83,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -3625,11 +3625,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 5000,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-11",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-12-02",
+     "actualizado": "2026-12-11",
      "costo": "aprobado"
     },
     {
@@ -3712,8 +3712,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Eje de cola — sellos e inspección",
      "grupo": "1.17 Sistema de Propulsión",
      "fase": "Dique",
-     "estado": "83%",
-     "pct": 83,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -3725,11 +3725,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 0,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-11",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-12-02",
+     "actualizado": "2026-12-11",
      "costo": "descartado"
     },
     {
@@ -3737,8 +3737,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Sello interno del acople del eje de paso variable",
      "grupo": "1.17 Sistema de Propulsión",
      "fase": "Dique",
-     "estado": "83%",
-     "pct": 83,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -3750,11 +3750,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 2600,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-11",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-12-02",
+     "actualizado": "2026-12-11",
      "costo": "aprobado"
     },
     {
@@ -8701,7 +8701,7 @@ window.DIQUE_MONDAY = {
    "lineas": 172,
    "conDuracion": 33,
    "duracion": 33,
-   "avanceDias": 27.96
+   "avanceDias": 28.47
   },
   "cubierta": {
    "lineas": 19,
@@ -8719,7 +8719,7 @@ window.DIQUE_MONDAY = {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 96.355
+   "avanceDias": 96.86500000000001
   }
  },
  "historial": [
@@ -19391,7 +19391,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-11",
-   "avance": 83.79,
+   "avance": 84.23,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -19527,12 +19527,12 @@ window.DIQUE_MONDAY = {
     "13095613978": 0,
     "13095637378": 0,
     "13095603722": 0,
-    "13095603720": 83,
+    "13095603720": 100,
     "13043932296": 0,
     "13043932299": 0,
     "13095613430": 0,
-    "13095628540": 83,
-    "13256755102": 83,
+    "13095628540": 100,
+    "13256755102": 100,
     "13095637314": 0,
     "13095603679": 100,
     "13256760623": 100,
@@ -19596,8 +19596,114 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "520449cf113b",
- "cambiosLectura": [],
+ "_huella": "03c3e7abeaef",
+ "cambiosLectura": [
+  {
+   "tablero": "Cronograma",
+   "trabajo": "DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-10-21 a 2026-12-11",
+   "ahora": "2026-10-21 a 2026-12-12"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "25",
+   "ahora": "26"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "52",
+   "ahora": "53"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Fecha Real",
+   "antes": "2026-12-11 a 2026-12-11",
+   "ahora": "2026-12-12 a 2026-12-12"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Salida del astillero",
+   "campo": "Diferencia",
+   "antes": "18",
+   "ahora": "19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Fecha Real",
+   "antes": "2026-12-11 a 2026-12-14",
+   "ahora": "2026-12-12 a 2026-12-15"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
+   "campo": "Diferencia",
+   "antes": "19",
+   "ahora": "20"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-14 a 2026-12-19",
+   "ahora": "2026-12-15 a 2026-12-19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "6",
+   "ahora": "5"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Pala y mecha del timón — inspección, sellos y rodamientos",
+   "campo": "Estado",
+   "antes": "83%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Pala y mecha del timón — inspección, sellos y rodamientos",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-11"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Eje de cola — sellos e inspección",
+   "campo": "Estado",
+   "antes": "83%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Eje de cola — sellos e inspección",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-11"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Sello interno del acople del eje de paso variable",
+   "campo": "Estado",
+   "antes": "83%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Sello interno del acople del eje de paso variable",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-11"
+  }
+ ],
  "observaciones": [
   {
    "nivel": "info",
@@ -19617,7 +19723,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 15 en ejecución · 16 finalizado(s) · 2 por iniciar."
+   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 12 en ejecución · 19 finalizado(s) · 2 por iniciar."
   },
   {
    "nivel": "aviso",
@@ -19665,23 +19771,23 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P1. Ingeniería · \"Winche de proa estribor — motor hidráulico sin fuerza\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-15; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P1. Ingeniería · \"Imprevisto\": tiene avance (75%) en Post-dique, que según el Cronograma empieza el 2026-12-15; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P2. Cubierta · \"Materiales cubierta\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-15; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P2. Cubierta · \"Reparaciones en cubierta (aceros y soldadura)\": tiene avance (25%) en Post-dique, que según el Cronograma empieza el 2026-12-15; revisar la fase."
   },
   {
    "nivel": "aviso",
-   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (85%) en Post-dique, que según el Cronograma empieza el 2026-12-14; revisar la fase."
+   "texto": "P3. Técnico · \"Gasto de Clase\": tiene avance (85%) en Post-dique, que según el Cronograma empieza el 2026-12-15; revisar la fase."
   },
   {
    "nivel": "aviso",

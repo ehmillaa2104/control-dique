@@ -18,7 +18,7 @@ window.DIQUE_REGISTRO = {
         { "zona": "Temas importantes", "items": [
           { "txt": "Transferencia por US$ 275.000: sigue pendiente de ingreso, a la espera de la confirmación del pago", "extra": "7 dic" },
           { "txt": "Martes 8 de diciembre: día festivo en Colombia", "extra": "7 dic" },
-          { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre. Con ella se corren el traslado a Panamá (11 al 14 dic), el post-dique (14 al 19 dic) y el On Hire estimado (20 dic)", "extra": "7 dic" }
+          { "txt": "Salida del astillero reprogramada del 8 al 11 de diciembre (7 dic) y luego al 12 de diciembre (11 dic). Traslado a Panamá del 12 al 15 dic, post-dique del 15 al 19 dic y On Hire estimado el 20 dic", "extra": "11 dic" }
         ] },
         { "zona": "Propulsión y gobierno", "items": [
           { "txt": "Bow Thruster: acoplamiento del núcleo al engranaje vertical (7 dic); continúa la instalación en el túnel (8 y 9 dic); trabajos terminados: el cubo quedó rearmado con las palas montadas en su marca de paso y los tornillos del pie de pala asegurados y sellados (11 dic)", "extra": "terminado · 11 dic" },
