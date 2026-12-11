@@ -5753,7 +5753,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 43255.23,
    "po": 0,
-   "incurrido": 43255.23,
+   "incurrido": 43905.23,
    "proyectado": 43255.1,
    "lineas": [
     "13098327837",
@@ -5762,7 +5762,8 @@ window.DIQUE_MONDAY = {
    "pos": [
     "13456235538",
     "13546729529",
-    "13546729597"
+    "13546729597",
+    "13774948188"
    ]
   },
   {
@@ -5774,13 +5775,14 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 14875,
    "po": 0,
-   "incurrido": 0,
+   "incurrido": 14875,
    "proyectado": 14875,
    "lineas": [
     "13098334682"
    ],
    "pos": [
-    "13456235283"
+    "13456235283",
+    "13774938190"
    ]
   },
   {
@@ -5901,7 +5903,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 26000,
    "po": 0,
-   "incurrido": 683.5,
+   "incurrido": 6583.5,
    "proyectado": 28844.18,
    "lineas": [
     "13098338467",
@@ -5914,7 +5916,8 @@ window.DIQUE_MONDAY = {
     "13315637430"
    ],
    "pos": [
-    "13408556069"
+    "13408556069",
+    "13774938192"
    ]
   },
   {
@@ -5926,13 +5929,14 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 16732.76,
    "po": 0,
-   "incurrido": 528.9,
+   "incurrido": 13674.16,
    "proyectado": 16732.76,
    "lineas": [
     "13278839703"
    ],
    "pos": [
-    "13546729600"
+    "13546729600",
+    "13774938191"
    ]
   },
   {
@@ -5974,7 +5978,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 9000,
    "po": 0,
-   "incurrido": 25674.01,
+   "incurrido": 36070.39,
    "proyectado": 17954.35,
    "lineas": [
     "13238699549",
@@ -5993,7 +5997,15 @@ window.DIQUE_MONDAY = {
     "13546729766",
     "13546729767",
     "13546729769",
-    "13605811134"
+    "13605811134",
+    "13774944840",
+    "13774938193",
+    "13774938195",
+    "13774929808",
+    "13774944838",
+    "13774944839",
+    "13774944841",
+    "13774948189"
    ]
   },
   {
@@ -6019,14 +6031,15 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 766482,
    "po": 0,
-   "incurrido": 320000,
+   "incurrido": 590000,
    "proyectado": 650000,
    "lineas": [
     "13098338054"
    ],
    "pos": [
     "13408538282",
-    "13605810849"
+    "13605810849",
+    "13774938189"
    ]
   },
   {
@@ -6038,7 +6051,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 87950.01,
    "po": 0,
-   "incurrido": 23088.85,
+   "incurrido": 27656.35,
    "proyectado": 88488.48,
    "lineas": [
     "13043950431",
@@ -6239,7 +6252,10 @@ window.DIQUE_MONDAY = {
     "13546729764",
     "13547895538",
     "13546729601",
-    "13546729602"
+    "13546729602",
+    "13774938196",
+    "13774938197",
+    "13774929807"
    ]
   },
   {
@@ -6833,7 +6849,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-11",
    "estatus": "",
    "pago": "Pagado",
-   "cc": [],
+   "cc": [
+    "13081201165"
+   ],
    "trabajos": [
     "13098338054"
    ],
@@ -6850,7 +6868,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-30",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081195990"
+   ],
    "trabajos": [
     "13098334682"
    ],
@@ -6867,7 +6887,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-30",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177347"
+   ],
    "trabajos": [
     "13278839703"
    ],
@@ -6884,7 +6906,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-02",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081208091"
+   ],
    "trabajos": [
     "13098338467"
    ],
@@ -6901,7 +6925,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-02",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -6918,7 +6944,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-23",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -6935,7 +6963,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-23",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081201432"
+   ],
    "trabajos": [
     "13095613982"
    ],
@@ -6952,7 +6982,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-23",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081201432"
+   ],
    "trabajos": [
     "13095613982"
    ],
@@ -6969,7 +7001,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-23",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081201432"
+   ],
    "trabajos": [
     "13095613982"
    ],
@@ -6986,7 +7020,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-07",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -7003,7 +7039,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-24",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -7020,7 +7058,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-24",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -7037,7 +7077,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-02",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -7054,7 +7096,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-02",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -7071,7 +7115,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-12-07",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081201302"
+   ],
    "trabajos": [
     "13098327837"
    ],
@@ -7088,7 +7134,9 @@ window.DIQUE_MONDAY = {
    "fecha": "2026-11-11",
    "estatus": "",
    "pago": "",
-   "cc": [],
+   "cc": [
+    "13081177348"
+   ],
    "trabajos": [
     "13346969104"
    ],
@@ -19628,58 +19676,8 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "ef79f4def2c8",
- "cambiosLectura": [
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Material extra",
-   "campo": "$ Incurrido",
-   "antes": "1567.55",
-   "ahora": "6135.05"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Limpieza de tanques de carga",
-   "campo": "$ Incurrido",
-   "antes": "43255.23",
-   "ahora": "43905.23"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales cubierta",
-   "campo": "$ Incurrido",
-   "antes": "—",
-   "ahora": "5900"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Medición de espesores y cadenas",
-   "campo": "$ Incurrido",
-   "antes": "0",
-   "ahora": "14875"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Astillero",
-   "campo": "$ Incurrido",
-   "antes": "320000",
-   "ahora": "590000"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Agenciamiento",
-   "campo": "$ Incurrido",
-   "antes": "—",
-   "ahora": "13145.26"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
-   "campo": "$ Incurrido",
-   "antes": "7454.35",
-   "ahora": "17850.73"
-  }
- ],
+ "_huella": "44c5a38f052a",
+ "cambiosLectura": [],
  "observaciones": [
   {
    "nivel": "info",
@@ -19875,67 +19873,67 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"KELLY DIQUE · Seaforth Maritime — Tercer abono dique seco (USD 270.000)\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"KELLY DIQUE · Seaforth Maritime — Tercer abono dique seco (USD 270.000)\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"0190 · Promise NDT — Medición de espesores, factura final\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"0190 · Promise NDT — Medición de espesores, factura final\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"3078 · Rafael Ríos — Materiales y pintura de botes\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"3078 · Rafael Ríos — Materiales y pintura de botes\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1251 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1251 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/11120 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11120 · Luis Carlos Saavedra — Gastos de hospedaje\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"FVCR-3641 · Luis Carlos Saavedra — Retenedor hidráulico, rodamiento y sellos\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"FVCR-3641 · Luis Carlos Saavedra — Retenedor hidráulico, rodamiento y sellos\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"13487 · Luis Carlos Saavedra — Cable, contactor, pulsador y terminales\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"13487 · Luis Carlos Saavedra — Cable, contactor, pulsador y terminales\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"C014287 · Luis Carlos Saavedra — Cable de instrumentación 9x16 + 20 AWG 600V Teldor\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"C014287 · Luis Carlos Saavedra — Cable de instrumentación 9x16 + 20 AWG 600V Teldor\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1258 · Gerardo Bosquez — Boleto aéreo\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1258 · Gerardo Bosquez — Boleto aéreo\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/11142 · Sergio Allard — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11142 · Sergio Allard — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/11143 · Luis Carlos Saavedra — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/11143 · Luis Carlos Saavedra — Viáticos de alimentación del 20 al 30 de noviembre\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1249 · Luis Carlos Saavedra — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1249 · Luis Carlos Saavedra — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1250 · Sergio Allard — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1250 · Sergio Allard — Viáticos de alimentación del 1 al 10 de noviembre\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"2026/12/01 · Luis Carlos Saavedra — Reembolso: limpieza y mantenimiento de tanque fijo de foam\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"2026/12/01 · Luis Carlos Saavedra — Reembolso: limpieza y mantenimiento de tanque fijo de foam\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1122 · Jorge Cáceres — Recarga de teléfono satelital\": sin monto, centro de costo; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1122 · Jorge Cáceres — Recarga de teléfono satelital\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
