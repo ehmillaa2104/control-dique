@@ -71,9 +71,10 @@ window.DIQUE_NOTAS = {
   // 4 dic (después): Ingeniería pasa a Completa (indicación del usuario).
   // 7 dic: Contabilidad pasa a Pendiente, no ha actualizado (indicación del usuario).
   // 11 dic: Contabilidad pasa a Completa: envió toda la información (indicación del usuario).
+  // 15 dic: Contabilidad pasa a Pendiente, en rojo (indicación del usuario).
   "entrega": {
     "S5": "Completa",
-    "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Completa" },
-    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Completa" }
+    "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Pendiente" },
+    "S8": { "Ingeniería": "Completa", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Pendiente" }
   }
 };
