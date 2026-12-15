@@ -181,7 +181,7 @@ window.DIQUE_MONDAY = {
    "id": "13233510296",
    "grupo": "Post Dique",
    "nombre": "Traslado a Panama",
-   "estado": "En curso",
+   "estado": "Listo",
    "duracion": 4,
    "base": [
     "2026-11-23",
@@ -192,41 +192,69 @@ window.DIQUE_MONDAY = {
     "2026-12-15"
    ],
    "diferencia": 20,
-   "actualizado": "2026-12-13"
+   "actualizado": "2026-12-15"
   },
   {
    "id": "13095528126",
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
-   "estado": "No Iniciado",
-   "duracion": 5,
+   "estado": "En curso",
+   "duracion": 2,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
     "2026-12-15",
-    "2026-12-19"
+    "2026-12-16"
    ],
-   "diferencia": 19,
-   "actualizado": "2026-12-11"
+   "diferencia": 16,
+   "actualizado": "2026-12-15"
+  },
+  {
+   "id": "13799394437",
+   "grupo": "Post Dique",
+   "nombre": "Carga en Colón",
+   "estado": "No Iniciado",
+   "duracion": 1,
+   "base": null,
+   "real": [
+    "2026-12-18",
+    "2026-12-18"
+   ],
+   "diferencia": null,
+   "actualizado": "2026-12-15"
+  },
+  {
+   "id": "13799392930",
+   "grupo": "Post Dique",
+   "nombre": "Tránsito del Canal",
+   "estado": "No Iniciado",
+   "duracion": 3,
+   "base": null,
+   "real": [
+    "2026-12-19",
+    "2026-12-21"
+   ],
+   "diferencia": null,
+   "actualizado": "2026-12-15"
   },
   {
    "id": "13095528127",
    "grupo": "Post Dique",
    "nombre": "On Hire (Estimado)",
    "estado": "No Iniciado",
-   "duracion": 0,
+   "duracion": 1,
    "base": [
     "2026-12-01",
     "2026-12-01"
    ],
    "real": [
-    "2026-12-20",
-    "2026-12-20"
+    "2026-12-21",
+    "2026-12-21"
    ],
-   "diferencia": 19,
-   "actualizado": "2026-12-07"
+   "diferencia": 20,
+   "actualizado": "2026-12-15"
   },
   {
    "id": "13095528128",
@@ -20294,122 +20322,88 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "53a4ce97bd22",
+ "_huella": "a0257cae9855",
  "cambiosLectura": [
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Válvula de succión de bomba de lastre de babor",
+   "tablero": "Cronograma",
+   "trabajo": "Traslado a Panama",
    "campo": "Estado",
-   "antes": "75%",
-   "ahora": "100%"
+   "antes": "En curso",
+   "ahora": "Listo"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Válvula de succión de bomba de lastre de babor",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de carga #5 de babor — fuga interna",
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
    "campo": "Estado",
-   "antes": "96%",
-   "ahora": "100%"
+   "antes": "No Iniciado",
+   "ahora": "En curso"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de carga #5 de babor — fuga interna",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-15 a 2026-12-19",
+   "ahora": "2026-12-15 a 2026-12-16"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Control local de propulsión + Cargador de batería #2",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "100%"
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "19",
+   "ahora": "16"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Control local de propulsión + Cargador de batería #2",
-   "campo": "Fecha Fin",
-   "antes": "2026-12-02",
-   "ahora": "2026-12-14"
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "5",
+   "ahora": "2"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Auto pilot (motor y compresor)",
-   "campo": "Estado",
-   "antes": "83%",
-   "ahora": "100%"
+   "tablero": "Cronograma",
+   "trabajo": "Carga en Colón",
+   "campo": "nuevo",
+   "antes": "",
+   "ahora": ""
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Auto pilot (motor y compresor)",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "nuevo",
+   "antes": "",
+   "ahora": ""
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Indicador De Angulo de Timón",
-   "campo": "Estado",
-   "antes": "96%",
-   "ahora": "100%"
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-20 a 2026-12-20",
+   "ahora": "2026-12-21 a 2026-12-21"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Indicador De Angulo de Timón",
-   "campo": "Fecha Fin",
-   "antes": "2026-12-02",
-   "ahora": "2026-12-14"
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Diferencia",
+   "antes": "19",
+   "ahora": "20"
   },
   {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Grúa de medianía — limit switch, controles y mangueras",
-   "campo": "Estado",
-   "antes": "93%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Grúa de medianía — limit switch, controles y mangueras",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Reparación de fuga en el tanque de sewage",
-   "campo": "Estado",
-   "antes": "50%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Reparación de fuga en el tanque de sewage",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Imprevisto",
-   "campo": "Estado",
-   "antes": "75%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Imprevisto",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-14"
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Duración",
+   "antes": "0",
+   "ahora": "1"
   }
  ],
  "observaciones": [
+  {
+   "nivel": "aviso",
+   "texto": "Cronograma · \"Carga en Colón\": sin Línea Base; no se puede medir el atraso."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Cronograma · \"Tránsito del Canal\": sin Línea Base; no se puede medir el atraso."
+  },
   {
    "nivel": "info",
    "texto": "Cronograma · \"Revisión de información\": sin Fecha Real; no se dibuja."
