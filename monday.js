@@ -147,7 +147,7 @@ window.DIQUE_MONDAY = {
    "id": "13095528124",
    "grupo": "Dique",
    "nombre": "DIQUE (Ejecución)",
-   "estado": "En curso",
+   "estado": "Listo",
    "duracion": 53,
    "base": [
     "2026-10-19",
@@ -158,7 +158,7 @@ window.DIQUE_MONDAY = {
     "2026-12-12"
    ],
    "diferencia": 26,
-   "actualizado": "2026-12-11"
+   "actualizado": "2026-12-15"
   },
   {
    "id": "13095528125",
@@ -199,30 +199,16 @@ window.DIQUE_MONDAY = {
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
    "estado": "En curso",
-   "duracion": 2,
+   "duracion": 5,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-19"
    ],
-   "diferencia": 16,
-   "actualizado": "2026-12-15"
-  },
-  {
-   "id": "13799394437",
-   "grupo": "Post Dique",
-   "nombre": "Carga en Colón",
-   "estado": "No Iniciado",
-   "duracion": 1,
-   "base": null,
-   "real": [
-    "2026-12-18",
-    "2026-12-18"
-   ],
-   "diferencia": null,
+   "diferencia": 19,
    "actualizado": "2026-12-15"
   },
   {
@@ -5229,7 +5215,7 @@ window.DIQUE_MONDAY = {
      "nombre": "Astillero",
      "grupo": "Técnico",
      "fase": "Dique",
-     "estado": "0%",
+     "estado": "100%",
      "pct": 100.0,
      "cancelado": false,
      "duracion": 35,
@@ -5242,13 +5228,13 @@ window.DIQUE_MONDAY = {
      "proyectado": 666853,
      "po": null,
      "incurrido": 590000,
-     "fin": null,
+     "fin": "2026-12-15",
      "cc": [
       "13081201165"
      ],
      "actualizado": "2026-12-15",
      "costo": "aprobado",
-     "pctEstado": 0,
+     "pctEstado": 100,
      "avanceDe": "subelementos",
      "subelementos": [
       {
@@ -20322,77 +20308,52 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "73e66b217bdb",
+ "_huella": "9163cd4fa192",
  "cambiosLectura": [
   {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Limpieza de tanques de carga",
-   "campo": "$ Proyectado",
-   "antes": "28573",
-   "ahora": "29223.13"
+   "tablero": "Cronograma",
+   "trabajo": "DIQUE (Ejecución)",
+   "campo": "Estado",
+   "antes": "En curso",
+   "ahora": "Listo"
   },
   {
-   "tablero": "P3. Técnico",
-   "trabajo": "Compra de pintura",
-   "campo": "$ Proyectado",
-   "antes": "42481",
-   "ahora": "42481.5"
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-15 a 2026-12-16",
+   "ahora": "2026-12-15 a 2026-12-19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "16",
+   "ahora": "19"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "2",
+   "ahora": "5"
   },
   {
    "tablero": "P3. Técnico",
    "trabajo": "Astillero",
-   "campo": "$ Proyectado",
-   "antes": "650000",
-   "ahora": "666853"
+   "campo": "Estado",
+   "antes": "0%",
+   "ahora": "100%"
   },
   {
    "tablero": "P3. Técnico",
    "trabajo": "Astillero",
-   "campo": "Avance (subelementos)",
-   "antes": "98.7 %",
-   "ahora": "100.0 %"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Agenciamiento",
-   "campo": "Estado",
-   "antes": "50%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Agenciamiento",
    "campo": "Fecha Fin",
    "antes": "—",
    "ahora": "2026-12-15"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
-   "campo": "Estado",
-   "antes": "90%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-15"
-  },
-  {
-   "tablero": "P3. Técnico",
-   "trabajo": "Estadia, Viaje y transporte",
-   "campo": "$ Proyectado",
-   "antes": "7454.35",
-   "ahora": "25570.39"
   }
  ],
  "observaciones": [
-  {
-   "nivel": "aviso",
-   "texto": "Cronograma · \"Carga en Colón\": sin Línea Base; no se puede medir el atraso."
-  },
   {
    "nivel": "aviso",
    "texto": "Cronograma · \"Tránsito del Canal\": sin Línea Base; no se puede medir el atraso."
@@ -20443,7 +20404,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 100.0 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 100.0 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 100%."
   },
   {
    "nivel": "aviso",

@@ -1362,7 +1362,7 @@
       "id": "13098338054",
       "name": "Astillero",
       "created_at": "2026-09-21T19:58:48Z",
-      "updated_at": "2026-12-15T20:58:21Z",
+      "updated_at": "2026-12-15T21:37:36Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -1414,12 +1414,12 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-15 20:58:21 UTC"
+        "text": "2026-12-15 21:37:36 UTC"
        },
        {
         "id": "color_mm7vv5nh",
         "type": "status",
-        "text": "0%"
+        "text": "100%"
        },
        {
         "id": "numeric_mm7v7xt9",
@@ -1434,7 +1434,7 @@
        {
         "id": "date_mm7yw7ca",
         "type": "date",
-        "text": ""
+        "text": "2026-12-15"
        },
        {
         "id": "lookup_mm7ywkfv",
@@ -30939,7 +30939,7 @@
       "id": "13095528124",
       "name": "DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:10Z",
-      "updated_at": "2026-12-11T21:58:33Z",
+      "updated_at": "2026-12-15T21:40:07Z",
       "group": {
        "id": "group_mm7dgarz",
        "title": "Dique"
@@ -30948,7 +30948,7 @@
        {
         "id": "color_mm6v6vf2",
         "type": "status",
-        "text": "En curso"
+        "text": "Listo"
        },
        {
         "id": "numeric_mm6zgcqw",
@@ -30974,7 +30974,7 @@
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-11 21:58:33 UTC"
+        "text": "2026-12-15 21:40:07 UTC"
        }
       ],
       "subitems": []
@@ -31071,7 +31071,7 @@
       "id": "13095528126",
       "name": "POST-DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-15T20:09:28Z",
+      "updated_at": "2026-12-15T21:39:58Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -31085,12 +31085,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "2"
+        "text": "5"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-15 - 2026-12-16"
+        "text": "2026-12-15 - 2026-12-19"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -31101,56 +31101,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "16"
+        "display_value": "19"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-15 20:09:28 UTC"
-       }
-      ],
-      "subitems": []
-     },
-     {
-      "id": "13799394437",
-      "name": "Carga en Colón",
-      "created_at": "2026-12-15T20:09:42Z",
-      "updated_at": "2026-12-15T20:09:42Z",
-      "group": {
-       "id": "group_mm7d8a03",
-       "title": "Post Dique"
-      },
-      "column_values": [
-       {
-        "id": "color_mm6v6vf2",
-        "type": "status",
-        "text": "No Iniciado"
-       },
-       {
-        "id": "numeric_mm6zgcqw",
-        "type": "numbers",
-        "text": "1"
-       },
-       {
-        "id": "timerange_mm78kjs",
-        "type": "timeline",
-        "text": "2026-12-18 - 2026-12-18"
-       },
-       {
-        "id": "timerange_mm7yfj5p",
-        "type": "timeline",
-        "text": ""
-       },
-       {
-        "id": "formula_mm7ygv4s",
-        "type": "formula",
-        "text": "",
-        "display_value": "null"
-       },
-       {
-        "id": "pulse_updated_mm7gn7r8",
-        "type": "last_updated",
-        "text": "2026-12-15 20:09:42 UTC"
+        "text": "2026-12-15 21:39:58 UTC"
        }
       ],
       "subitems": []
