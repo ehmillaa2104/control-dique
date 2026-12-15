@@ -73,9 +73,9 @@
       return Object.assign({}, c, { items, descartado: sum(items.filter((t) => !t.cancelado && t.costo === "descartado"), (t) => t.preliminar) });
     }).sort(byCode);
 
-    // Cronograma: elementos con fecha real; hitos = duración 0
+    // Cronograma: elementos con fecha real; hitos = duración 0, y siempre el On Hire / Off hire (15 dic: en Monday el On Hire pasó a duración 1)
     const crono = D.cronograma.filter((r) => Array.isArray(r.real)).map((r) => Object.assign({}, r, {
-      done: /listo/i.test(r.estado || ""), kind: kindOf(r.nombre, r.grupo), hito: r.duracion === 0
+      done: /listo/i.test(r.estado || ""), kind: kindOf(r.nombre, r.grupo), hito: r.duracion === 0 || /\b(on|off) hire\b/i.test(r.nombre || "")
     }));
     const hitos = crono.filter((r) => r.hito).sort((a, b) => (a.real[0] < b.real[0] ? -1 : 1));
     const fases = crono.filter((r) => !r.hito && !/sub/.test(r.kind));
