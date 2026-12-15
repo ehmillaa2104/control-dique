@@ -897,7 +897,7 @@
       "id": "13098326970",
       "name": "Compra de pintura",
       "created_at": "2026-09-21T19:58:48Z",
-      "updated_at": "2026-10-23T21:02:46Z",
+      "updated_at": "2026-12-15T20:57:49Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -949,7 +949,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:46 UTC"
+        "text": "2026-12-15 20:57:49 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -964,7 +964,7 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": "42481"
+        "text": "42481.5"
        },
        {
         "id": "date_mm7yw7ca",
@@ -1362,7 +1362,7 @@
       "id": "13098338054",
       "name": "Astillero",
       "created_at": "2026-09-21T19:58:48Z",
-      "updated_at": "2026-12-07T21:16:26Z",
+      "updated_at": "2026-12-15T20:58:21Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -1414,7 +1414,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-07 21:16:26 UTC"
+        "text": "2026-12-15 20:58:21 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -1429,7 +1429,7 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": "650000"
+        "text": "666853"
        },
        {
         "id": "date_mm7yw7ca",
@@ -1489,7 +1489,7 @@
         "id": "13396487487",
         "name": "§02 · Servicios",
         "created_at": "2026-10-27T15:20:11Z",
-        "updated_at": "2026-12-11T21:01:51Z",
+        "updated_at": "2026-12-15T20:54:40Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -1499,7 +1499,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "90%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -1515,7 +1515,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "9.639"
+          "display_value": "10.71"
          }
         ],
         "updates": []
@@ -2139,7 +2139,7 @@
         "id": "13396519505",
         "name": "§18 · Trabajos varios",
         "created_at": "2026-10-27T15:20:34Z",
-        "updated_at": "2026-12-11T21:00:54Z",
+        "updated_at": "2026-12-15T20:54:43Z",
         "column_values": [
          {
           "id": "numeric_mm8hc0s8",
@@ -2149,7 +2149,7 @@
          {
           "id": "color_mm8h3zc7",
           "type": "status",
-          "text": "90%"
+          "text": "100%"
          },
          {
           "id": "date_mm8hj8rm",
@@ -2165,7 +2165,7 @@
           "id": "formula_mm8hh39t",
           "type": "formula",
           "text": "",
-          "display_value": "2.412"
+          "display_value": "2.68"
          }
         ],
         "updates": []
@@ -2771,7 +2771,7 @@
       "id": "13278839703",
       "name": "Agenciamiento",
       "created_at": "2026-10-13T16:49:09Z",
-      "updated_at": "2026-10-27T15:22:48Z",
+      "updated_at": "2026-12-15T20:54:58Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2823,12 +2823,12 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-10-27 15:22:48 UTC"
+        "text": "2026-12-15 20:54:58 UTC"
        },
        {
         "id": "color_mm7vv5nh",
         "type": "status",
-        "text": "50%"
+        "text": "100%"
        },
        {
         "id": "numeric_mm7v7xt9",
@@ -2843,7 +2843,7 @@
        {
         "id": "date_mm7yw7ca",
         "type": "date",
-        "text": ""
+        "text": "2026-12-15"
        },
        {
         "id": "lookup_mm7ywkfv",
@@ -2864,7 +2864,7 @@
       "id": "13346969104",
       "name": "Estadia, Viaje y transporte",
       "created_at": "2026-10-21T14:44:49Z",
-      "updated_at": "2026-12-11T21:04:41Z",
+      "updated_at": "2026-12-15T20:57:53Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2916,12 +2916,12 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-11 21:04:41 UTC"
+        "text": "2026-12-15 20:57:53 UTC"
        },
        {
         "id": "color_mm7vv5nh",
         "type": "status",
-        "text": "90%"
+        "text": "100%"
        },
        {
         "id": "numeric_mm7v7xt9",
@@ -2931,12 +2931,12 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": "7454.35"
+        "text": "25570.39"
        },
        {
         "id": "date_mm7yw7ca",
         "type": "date",
-        "text": ""
+        "text": "2026-12-15"
        },
        {
         "id": "lookup_mm7ywkfv",
@@ -3118,7 +3118,7 @@
       "id": "13098327837",
       "name": "Limpieza de tanques de carga",
       "created_at": "2026-09-21T19:58:43Z",
-      "updated_at": "2026-12-07T20:39:49Z",
+      "updated_at": "2026-12-15T20:58:00Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3170,7 +3170,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-07 20:39:49 UTC"
+        "text": "2026-12-15 20:58:00 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3185,7 +3185,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "28573"
+        "text": "29223.13"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -5021,7 +5021,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "43255.1"
+        "display_value": "43905.23"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5234,7 +5234,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "53331"
+        "display_value": "53331.5"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5818,7 +5818,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "17954.35"
+        "display_value": "36070.39"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5975,7 +5975,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "650000"
+        "display_value": "666853"
        },
        {
         "id": "board_relation_mm7a4ck0",

@@ -4607,14 +4607,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 28573.13,
      "enRevision": null,
      "aprobado": 28573.13,
-     "proyectado": 28573,
+     "proyectado": 29223.13,
      "po": null,
      "incurrido": 43905.23,
      "fin": "2026-10-21",
      "cc": [
       "13081201302"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-15",
      "costo": "aprobado"
     },
     {
@@ -5114,14 +5114,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 42481,
      "enRevision": null,
      "aprobado": 42481,
-     "proyectado": 42481,
+     "proyectado": 42481.5,
      "po": null,
      "incurrido": 42481.5,
      "fin": "2026-10-16",
      "cc": [
       "13081177349"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-15",
      "costo": "aprobado"
     },
     {
@@ -5230,7 +5230,7 @@ window.DIQUE_MONDAY = {
      "grupo": "Técnico",
      "fase": "Dique",
      "estado": "0%",
-     "pct": 98.7,
+     "pct": 100.0,
      "cancelado": false,
      "duracion": 35,
      "tipo": "Mandatorio",
@@ -5239,14 +5239,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 766482,
      "enRevision": null,
      "aprobado": 766482,
-     "proyectado": 650000,
+     "proyectado": 666853,
      "po": null,
      "incurrido": 590000,
      "fin": null,
      "cc": [
       "13081201165"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-15",
      "costo": "aprobado",
      "pctEstado": 0,
      "avanceDe": "subelementos",
@@ -5267,10 +5267,10 @@ window.DIQUE_MONDAY = {
        "id": "13396487487",
        "nombre": "§02 · Servicios",
        "peso": 10.71,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 9.639,
+       "ponderado": 10.71,
        "medicion": null,
        "monto": 83872,
        "nota": null
@@ -5495,10 +5495,10 @@ window.DIQUE_MONDAY = {
        "id": "13396519505",
        "nombre": "§18 · Trabajos varios",
        "peso": 2.68,
-       "avance": "90%",
-       "pct": 90,
+       "avance": "100%",
+       "pct": 100,
        "cancelado": false,
-       "ponderado": 2.412,
+       "ponderado": 2.68,
        "medicion": null,
        "monto": 20999,
        "nota": null
@@ -5723,8 +5723,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Agenciamiento",
      "grupo": "Técnico",
      "fase": "Dique",
-     "estado": "50%",
-     "pct": 50,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "",
@@ -5736,11 +5736,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 16732.76,
      "po": null,
      "incurrido": 13145.26,
-     "fin": null,
+     "fin": "2026-12-15",
      "cc": [
       "13081177347"
      ],
-     "actualizado": "2026-10-27",
+     "actualizado": "2026-12-15",
      "costo": "aprobado"
     },
     {
@@ -5748,8 +5748,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Estadia, Viaje y transporte",
      "grupo": "Técnico",
      "fase": "Dique",
-     "estado": "90%",
-     "pct": 90,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": null,
      "tipo": "",
@@ -5758,14 +5758,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 15000,
      "enRevision": null,
      "aprobado": null,
-     "proyectado": 7454.35,
+     "proyectado": 25570.39,
      "po": null,
      "incurrido": 17850.73,
-     "fin": null,
+     "fin": "2026-12-15",
      "cc": [
       "13081177348"
      ],
-     "actualizado": "2026-12-11",
+     "actualizado": "2026-12-15",
      "costo": "preliminar"
     }
    ]
@@ -5782,7 +5782,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 43255.23,
    "po": 0,
    "incurrido": 43905.23,
-   "proyectado": 43255.1,
+   "proyectado": 43905.23,
    "lineas": [
     "13098327837",
     "13127441793"
@@ -5839,7 +5839,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 53331,
    "po": 0,
    "incurrido": 53331.5,
-   "proyectado": 53331,
+   "proyectado": 53331.5,
    "lineas": [
     "13098326970",
     "13098337112"
@@ -6007,7 +6007,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 9000,
    "po": 0,
    "incurrido": 36070.39,
-   "proyectado": 17954.35,
+   "proyectado": 36070.39,
    "lineas": [
     "13238699549",
     "13346969104"
@@ -6060,7 +6060,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 766482,
    "po": 0,
    "incurrido": 590000,
-   "proyectado": 650000,
+   "proyectado": 666853,
    "lineas": [
     "13098338054"
    ],
@@ -8821,13 +8821,13 @@ window.DIQUE_MONDAY = {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 40.895
+   "avanceDias": 41.85
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 98.935
+   "avanceDias": 99.89
   }
  },
  "historial": [
@@ -20117,7 +20117,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-15",
-   "avance": 86.03,
+   "avance": 86.86,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -20316,83 +20316,76 @@ window.DIQUE_MONDAY = {
     "13098338352": 0,
     "13098337112": 100,
     "13098334682": 100,
-    "13098338054": 98.7,
-    "13278839703": 50,
-    "13346969104": 90
+    "13098338054": 100.0,
+    "13278839703": 100,
+    "13346969104": 100
    }
   }
  ],
- "_huella": "a0257cae9855",
+ "_huella": "73e66b217bdb",
  "cambiosLectura": [
   {
-   "tablero": "Cronograma",
-   "trabajo": "Traslado a Panama",
+   "tablero": "P2. Cubierta",
+   "trabajo": "Limpieza de tanques de carga",
+   "campo": "$ Proyectado",
+   "antes": "28573",
+   "ahora": "29223.13"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Compra de pintura",
+   "campo": "$ Proyectado",
+   "antes": "42481",
+   "ahora": "42481.5"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "$ Proyectado",
+   "antes": "650000",
+   "ahora": "666853"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "Avance (subelementos)",
+   "antes": "98.7 %",
+   "ahora": "100.0 %"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Agenciamiento",
    "campo": "Estado",
-   "antes": "En curso",
-   "ahora": "Listo"
+   "antes": "50%",
+   "ahora": "100%"
   },
   {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
+   "tablero": "P3. Técnico",
+   "trabajo": "Agenciamiento",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-15"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Estadia, Viaje y transporte",
    "campo": "Estado",
-   "antes": "No Iniciado",
-   "ahora": "En curso"
+   "antes": "90%",
+   "ahora": "100%"
   },
   {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-15 a 2026-12-19",
-   "ahora": "2026-12-15 a 2026-12-16"
+   "tablero": "P3. Técnico",
+   "trabajo": "Estadia, Viaje y transporte",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-15"
   },
   {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "19",
-   "ahora": "16"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Duración",
-   "antes": "5",
-   "ahora": "2"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Carga en Colón",
-   "campo": "nuevo",
-   "antes": "",
-   "ahora": ""
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Tránsito del Canal",
-   "campo": "nuevo",
-   "antes": "",
-   "ahora": ""
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-20 a 2026-12-20",
-   "ahora": "2026-12-21 a 2026-12-21"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Diferencia",
-   "antes": "19",
-   "ahora": "20"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Duración",
-   "antes": "0",
-   "ahora": "1"
+   "tablero": "P3. Técnico",
+   "trabajo": "Estadia, Viaje y transporte",
+   "campo": "$ Proyectado",
+   "antes": "7454.35",
+   "ahora": "25570.39"
   }
  ],
  "observaciones": [
@@ -20450,7 +20443,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico · \"Astillero\": avance 98.7 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
+   "texto": "P3. Técnico · \"Astillero\": avance 100.0 % calculado de 35 subelementos (Σ Avance ponderado / Σ Peso); su Estado en Monday dice 0%."
   },
   {
    "nivel": "aviso",
@@ -20458,7 +20451,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico: 7 trabajo(s) planificado(s) · 3 en ejecución · 3 finalizado(s) · 1 por iniciar."
+   "texto": "P3. Técnico: 7 trabajo(s) planificado(s) · 1 en ejecución · 5 finalizado(s) · 1 por iniciar."
   },
   {
    "nivel": "aviso",
