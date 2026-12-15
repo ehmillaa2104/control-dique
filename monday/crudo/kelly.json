@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-13",
+ "extraido": "2026-12-15",
  "boards": [
   {
    "id": "18435454602",
@@ -18720,7 +18720,7 @@
       "id": "13256755192",
       "name": "Válvula de succión de bomba de lastre de babor",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-20T19:23:16Z",
+      "updated_at": "2026-12-14T13:42:50Z",
       "group": {
        "id": "group_mm7d4ygd",
        "title": "1.3 Bombas"
@@ -18772,17 +18772,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:23:16 UTC"
+        "text": "2026-12-14 13:42:50 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -18813,7 +18813,7 @@
       "id": "13256755203",
       "name": "Bomba de carga #5 de babor — fuga interna",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-11-27T20:02:12Z",
+      "updated_at": "2026-12-14T13:42:54Z",
       "group": {
        "id": "group_mm7d4ygd",
        "title": "1.3 Bombas"
@@ -18865,17 +18865,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-27 20:02:12 UTC"
+        "text": "2026-12-14 13:42:54 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "96%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -23370,7 +23370,7 @@
       "id": "13277158049",
       "name": "Control local de propulsión + Cargador de batería #2",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-12-02T21:50:06Z",
+      "updated_at": "2026-12-14T13:43:05Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -23422,17 +23422,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:50:06 UTC"
+        "text": "2026-12-14 13:43:05 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "25%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": "2026-12-02"
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -23556,7 +23556,7 @@
       "id": "13277169481",
       "name": "Auto pilot (motor y compresor)",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-12-02T21:52:21Z",
+      "updated_at": "2026-12-14T13:43:07Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -23608,17 +23608,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:52:21 UTC"
+        "text": "2026-12-14 13:43:07 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "83%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -23742,7 +23742,7 @@
       "id": "13277157364",
       "name": "Indicador De Angulo de Timón",
       "created_at": "2026-10-13T14:45:35Z",
-      "updated_at": "2026-12-02T21:52:58Z",
+      "updated_at": "2026-12-14T13:43:11Z",
       "group": {
        "id": "group_mm7dkn1n",
        "title": "1.12 Sistema Eléctrico General"
@@ -23794,17 +23794,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:52:58 UTC"
+        "text": "2026-12-14 13:43:11 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "96%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": "2026-12-02"
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -25509,7 +25509,7 @@
       "id": "13256760245",
       "name": "Grúa de medianía — limit switch, controles y mangueras",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-12-02T21:53:17Z",
+      "updated_at": "2026-12-14T13:43:14Z",
       "group": {
        "id": "group_mm7d4a01",
        "title": "1.13 Grúas"
@@ -25561,17 +25561,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:53:17 UTC"
+        "text": "2026-12-14 13:43:14 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "93%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -29880,7 +29880,7 @@
       "id": "13256755193",
       "name": "Reparación de fuga en el tanque de sewage",
       "created_at": "2026-10-10T20:08:12Z",
-      "updated_at": "2026-12-02T21:56:43Z",
+      "updated_at": "2026-12-14T13:43:33Z",
       "group": {
        "id": "group_mm832tvw",
        "title": "1.22 Sistema de Sentinas, Lodos y Aguas Residuales"
@@ -29932,17 +29932,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-12-02 21:56:43 UTC"
+        "text": "2026-12-14 13:43:33 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "50%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
@@ -29973,7 +29973,7 @@
       "id": "13277158044",
       "name": "Imprevisto",
       "created_at": "2026-10-13T14:45:34Z",
-      "updated_at": "2026-11-20T19:22:58Z",
+      "updated_at": "2026-12-14T13:44:43Z",
       "group": {
        "id": "group_mm7dh63q",
        "title": "Generales (fuera de jerarquía Máquina)"
@@ -30025,17 +30025,17 @@
        {
         "id": "pulse_updated_mm7g2q1g",
         "type": "last_updated",
-        "text": "2026-11-20 19:22:58 UTC"
+        "text": "2026-12-14 13:44:43 UTC"
        },
        {
         "id": "color_mm7yb2cs",
         "type": "status",
-        "text": "75%"
+        "text": "100%"
        },
        {
         "id": "date_mm7yv15j",
         "type": "date",
-        "text": ""
+        "text": "2026-12-14"
        },
        {
         "id": "numeric_mm7yw5hx",
