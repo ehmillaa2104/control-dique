@@ -16,7 +16,7 @@ window.DIQUE_REGISTRO = {
       "fuente": "Balance final del astillero (11 dic), mensajes del superintendente (15 dic) y cronograma de Monday",
       "avance": [
         { "zona": "Temas importantes", "items": [
-          { "txt": "Balance final del astillero: la cuenta cierra en US$ 666.853 contra los US$ 766.482 cotizados, US$ 99.629 por debajo de lo previsto. Queda un saldo pendiente de pago de US$ 76.988", "extra": "15 dic" },
+          { "txt": "Balance final del astillero: la cuenta cierra en US$ 666.853 contra los US$ 766.482 cotizados, US$ 99.629 por debajo de lo previsto", "extra": "15 dic" },
           { "txt": "El On Hire estimado pasa del 20 al 21 de diciembre. El charter arranca cuando el buque está en Panamá, no cuando toma la carga, de modo que los días de carga y tránsito corren por cuenta del armador", "extra": "15 dic" },
           { "txt": "Cierra la fase de dique: 53 días de ejecución contra los 29 de la línea base. Del exceso, cinco días corresponden a la varada corrida por dique ocupado y el resto a los trabajos extraordinarios de línea de ejes y bow thruster", "extra": "12 dic" }
         ] },
