@@ -23,7 +23,6 @@ window.DIQUE_REGISTRO = {
         { "zona": "Post-dique y traslado", "items": [
           { "txt": "Post-dique en ejecución del 15 al 19 de diciembre, con los trabajos concentrados el 15 y el 16", "extra": "en curso \u00b7 15 dic" },
           { "txt": "Traslado de Cartagena a Colón terminado: cuatro días, del 12 al 15 de diciembre", "extra": "terminado \u00b7 15 dic" },
-          { "txt": "Carga prevista en Colón el viernes 18 y tránsito del Canal del 19 al 21 de diciembre", "extra": "previsto" },
           { "txt": "Salida del astillero cumplida", "extra": "terminado \u00b7 12 dic" }
         ] }
       ],
