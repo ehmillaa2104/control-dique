@@ -5,7 +5,7 @@
 window.DIQUE_MONDAY = {
  "proyecto": "Kelly Trader",
  "fuente": "Monday · GESTIÓN DE DIQUES / KELLY TRADER",
- "extraido": "2026-12-16",
+ "extraido": "2026-12-17",
  "cronograma": [
   {
    "id": "13095528116",
@@ -199,48 +199,51 @@ window.DIQUE_MONDAY = {
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
    "estado": "En curso",
-   "duracion": 5,
+   "duracion": 3,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
     "2026-12-15",
-    "2026-12-19"
+    "2026-12-17"
    ],
-   "diferencia": 19,
-   "actualizado": "2026-12-15"
+   "diferencia": 17,
+   "actualizado": "2026-12-17"
   },
   {
    "id": "13799392930",
    "grupo": "Post Dique",
    "nombre": "Tránsito del Canal",
    "estado": "No Iniciado",
-   "duracion": 3,
-   "base": null,
-   "real": [
-    "2026-12-19",
-    "2026-12-21"
+   "duracion": 2,
+   "base": [
+    "2026-11-30",
+    "2026-12-01"
    ],
-   "diferencia": null,
-   "actualizado": "2026-12-15"
+   "real": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "diferencia": 21,
+   "actualizado": "2026-12-17"
   },
   {
    "id": "13095528127",
    "grupo": "Post Dique",
    "nombre": "On Hire (Estimado)",
    "estado": "No Iniciado",
-   "duracion": 1,
+   "duracion": 0,
    "base": [
     "2026-12-01",
     "2026-12-01"
    ],
    "real": [
-    "2026-12-21",
-    "2026-12-21"
+    "2026-12-22",
+    "2026-12-22"
    ],
-   "diferencia": 20,
-   "actualizado": "2026-12-15"
+   "diferencia": 21,
+   "actualizado": "2026-12-17"
   },
   {
    "id": "13095528128",
@@ -4883,8 +4886,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Foam – Agente Espumógeno",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "75%",
-     "pct": 75,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 2,
      "tipo": "Mandatorio",
@@ -4896,11 +4899,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 14000,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-17",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-12-01",
+     "actualizado": "2026-12-17",
      "costo": "aprobado"
     },
     {
@@ -5065,8 +5068,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Gasto de Clase",
      "grupo": "Técnico",
      "fase": "Post-dique",
-     "estado": "85%",
-     "pct": 85,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Mandatorio",
@@ -5078,11 +5081,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 6000,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-17",
      "cc": [
       "13081200177"
      ],
-     "actualizado": "2026-12-11",
+     "actualizado": "2026-12-17",
      "costo": "aprobado"
     },
     {
@@ -5140,8 +5143,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bono dique",
      "grupo": "Técnico",
      "fase": "Post-dique",
-     "estado": "0%",
-     "pct": 0,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "",
@@ -5150,14 +5153,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 10000,
      "enRevision": null,
      "aprobado": 10000,
-     "proyectado": 10000,
+     "proyectado": 12500,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-17",
      "cc": [
       "13081207823"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-17",
      "costo": "aprobado"
     },
     {
@@ -6349,7 +6352,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 10000,
    "po": 0,
    "incurrido": 0,
-   "proyectado": 10000,
+   "proyectado": 12500,
    "lineas": [
     "13098338352"
    ],
@@ -8801,19 +8804,19 @@ window.DIQUE_MONDAY = {
    "lineas": 19,
    "conDuracion": 15,
    "duracion": 39,
-   "avanceDias": 27.5
+   "avanceDias": 28.0
   },
   "tecnico": {
    "lineas": 9,
    "conDuracion": 7,
    "duracion": 43,
-   "avanceDias": 41.85
+   "avanceDias": 43.0
   },
   "total": {
    "lineas": 200,
    "conDuracion": 55,
    "duracion": 115,
-   "avanceDias": 99.89
+   "avanceDias": 101.53999999999999
   }
  },
  "historial": [
@@ -20512,15 +20515,337 @@ window.DIQUE_MONDAY = {
     "13278839703": 100,
     "13346969104": 100
    }
+  },
+  {
+   "fecha": "2026-12-17",
+   "avance": 88.3,
+   "pct": {
+    "13256760608": 100,
+    "13256760158": 100,
+    "13043921163": 0,
+    "13043943307": 0,
+    "13095643040": 0,
+    "13095617046": 0,
+    "13095599940": 0,
+    "13095599941": 0,
+    "13095594034": 0,
+    "13095599992": 0,
+    "13095616880": 0,
+    "13095570221": 0,
+    "13095594157": 0,
+    "13095604569": 0,
+    "13095643042": 0,
+    "13095593116": 0,
+    "13095643083": 0,
+    "13095604666": 0,
+    "13095604667": 0,
+    "13095605104": 0,
+    "13095599993": 0,
+    "13043922222": 100,
+    "13043922221": 0,
+    "13043922220": 0,
+    "13043936425": 0,
+    "13043922218": 0,
+    "13043922219": 0,
+    "13043936426": 0,
+    "13043924490": 0,
+    "13043950469": 0,
+    "13043924377": 0,
+    "13043924378": 0,
+    "13043924379": 0,
+    "13043924375": 0,
+    "13043945523": 0,
+    "13043950430": 0,
+    "13043945522": 0,
+    "13043950431": 0,
+    "13095604901": 0,
+    "13095604668": 0,
+    "13095617389": 0,
+    "13095570185": 0,
+    "13428126280": 100,
+    "13428159726": 100,
+    "13256760157": 100,
+    "13256755192": 100,
+    "13256755203": 100,
+    "13256744926": 100,
+    "13256760609": 93,
+    "13256744868": 93,
+    "13043950472": 0,
+    "13043945735": 0,
+    "13043950470": 0,
+    "13043945736": 0,
+    "13043932303": 0,
+    "13043932345": 0,
+    "13043924491": 0,
+    "13043950471": 0,
+    "13043950468": 0,
+    "13043924492": 0,
+    "13043924547": 0,
+    "13043924548": 0,
+    "13043932301": 0,
+    "13043943301": 0,
+    "13043943303": 0,
+    "13043943305": 0,
+    "13043932352": 0,
+    "13095643646": 0,
+    "13095605151": 0,
+    "13095616903": 0,
+    "13095643870": 0,
+    "13095616905": 0,
+    "13095599004": 0,
+    "13095600128": 0,
+    "13095643647": 0,
+    "13095642636": 0,
+    "13095599565": 0,
+    "13095643648": 0,
+    "13095569998": 100,
+    "13043941391": 0,
+    "13095616904": 0,
+    "13373451881": 100,
+    "13373417444": 93,
+    "13043924545": 0,
+    "13043924546": 0,
+    "13095643872": 0,
+    "13095605154": 0,
+    "13095643873": 0,
+    "13095570205": 0,
+    "13043941390": 0,
+    "13043924488": 0,
+    "13095643937": 100,
+    "13095604536": 0,
+    "13095613807": 0,
+    "13277138828": 100,
+    "13277158049": 100,
+    "13277104868": 100,
+    "13277169481": 100,
+    "13277138491": 0,
+    "13277157364": 100,
+    "13043950429": 0,
+    "13043932348": 0,
+    "13043921752": 0,
+    "13043936427": 0,
+    "13043950425": 0,
+    "13043950426": 0,
+    "13043941394": 0,
+    "13043945527": 0,
+    "13043950423": 0,
+    "13043950424": 0,
+    "13043950428": 0,
+    "13043950427": 0,
+    "13043932349": 0,
+    "13043922215": 0,
+    "13043922216": 0,
+    "13043922217": 0,
+    "13095628677": 0,
+    "13095603677": 0,
+    "13256760245": 100,
+    "13095637379": 0,
+    "13095603385": 0,
+    "13256760246": 75,
+    "13043924495": 0,
+    "13043924496": 0,
+    "13043932347": 0,
+    "13043924493": 0,
+    "13043945526": 0,
+    "13043945524": 0,
+    "13095638228": 0,
+    "13095637451": 0,
+    "13043921183": 0,
+    "13095613978": 0,
+    "13095637378": 0,
+    "13095603722": 0,
+    "13095603720": 100,
+    "13043932296": 0,
+    "13043932299": 0,
+    "13095613430": 0,
+    "13095628540": 100,
+    "13256755102": 100,
+    "13095637314": 0,
+    "13095603679": 100,
+    "13256760623": 100,
+    "13256755233": 100,
+    "13256755205": 100,
+    "13256755234": 100,
+    "13043936421": 0,
+    "13043936422": 0,
+    "13043936423": 0,
+    "13043941389": 0,
+    "13043936424": 0,
+    "13043943240": 0,
+    "13043943242": 0,
+    "13043943244": 0,
+    "13043941395": 0,
+    "13043941393": 0,
+    "13095614175": 0,
+    "13095603678": 0,
+    "13095603531": 0,
+    "13095614176": 0,
+    "13095603889": 0,
+    "13043932350": 0,
+    "13043936420": 0,
+    "13256755103": 0,
+    "13256755204": 100,
+    "13256755193": 100,
+    "13277158044": 100,
+    "13043921754": 0,
+    "13095638257": 0,
+    "13095602832": 0,
+    "13095613982": 0,
+    "13428203940": 100,
+    "13098327837": 100,
+    "13098295887": 100,
+    "13127441793": 100,
+    "13098328358": 0,
+    "13098327364": 0,
+    "13127948545": 100,
+    "13238699549": 100,
+    "13098338467": 25,
+    "13098367009": 25,
+    "13098306630": 0,
+    "13098338326": 0,
+    "13098327946": 75,
+    "13212064635": 100,
+    "13212017532": 100,
+    "13212064416": 0,
+    "13315637430": 0,
+    "13315624518": 100,
+    "13315624594": 100,
+    "13315655864": 0,
+    "13098327907": 100,
+    "13098326970": 100,
+    "13098333423": 0,
+    "13098338352": 100,
+    "13098337112": 100,
+    "13098334682": 100,
+    "13098338054": 100.0,
+    "13278839703": 100,
+    "13346969104": 100
+   }
   }
  ],
- "_huella": "91fbdedebe9d",
- "cambiosLectura": [],
- "observaciones": [
+ "_huella": "3f1dd49d076b",
+ "cambiosLectura": [
   {
-   "nivel": "aviso",
-   "texto": "Cronograma · \"Tránsito del Canal\": sin Línea Base; no se puede medir el atraso."
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-15 a 2026-12-19",
+   "ahora": "2026-12-15 a 2026-12-17"
   },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "19",
+   "ahora": "17"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "5",
+   "ahora": "3"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Fecha Real",
+   "antes": "2026-12-19 a 2026-12-21",
+   "ahora": "2026-12-21 a 2026-12-22"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Línea Base",
+   "antes": "—",
+   "ahora": "2026-11-30 a 2026-12-01"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Diferencia",
+   "antes": "—",
+   "ahora": "21"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Duración",
+   "antes": "3",
+   "ahora": "2"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-21 a 2026-12-21",
+   "ahora": "2026-12-22 a 2026-12-22"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Diferencia",
+   "antes": "20",
+   "ahora": "21"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Duración",
+   "antes": "1",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Foam – Agente Espumógeno",
+   "campo": "Estado",
+   "antes": "75%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Foam – Agente Espumógeno",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-17"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Gasto de Clase",
+   "campo": "Estado",
+   "antes": "85%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Gasto de Clase",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-17"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Bono dique",
+   "campo": "Estado",
+   "antes": "0%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Bono dique",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-17"
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Bono dique",
+   "campo": "$ Proyectado",
+   "antes": "10000",
+   "ahora": "12500"
+  }
+ ],
+ "observaciones": [
   {
    "nivel": "info",
    "texto": "Cronograma · \"Revisión de información\": sin Fecha Real; no se dibuja."
@@ -20528,6 +20853,10 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "info",
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Cronograma: entre 2026-12-18 y 2026-12-20 no hay ninguna actividad cargada (hueco de 3 días)."
   },
   {
    "nivel": "info",
@@ -20555,7 +20884,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 15 trabajo(s) planificado(s) · 4 en ejecución · 8 finalizado(s) · 3 por iniciar."
+   "texto": "P2. Cubierta: 15 trabajo(s) planificado(s) · 3 en ejecución · 9 finalizado(s) · 3 por iniciar."
   },
   {
    "nivel": "aviso",
@@ -20575,7 +20904,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P3. Técnico: 7 trabajo(s) planificado(s) · 1 en ejecución · 5 finalizado(s) · 1 por iniciar."
+   "texto": "P3. Técnico: 7 trabajo(s) planificado(s) · 0 en ejecución · 7 finalizado(s) · 0 por iniciar."
   },
   {
    "nivel": "aviso",
