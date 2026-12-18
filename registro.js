@@ -17,11 +17,11 @@ window.DIQUE_REGISTRO = {
       "avance": [
         { "zona": "Temas importantes", "items": [
           { "txt": "Balance final del astillero: la cuenta cierra en US$ 666.853 contra los US$ 766.482 cotizados, US$ 99.629 por debajo de lo previsto", "extra": "15 dic" },
-          { "txt": "El On Hire estimado pasa del 20 al 21 de diciembre", "extra": "15 dic" },
+          { "txt": "El On Hire estimado pasa al 22 de diciembre, con el tránsito del Canal el 21 y 22", "extra": "17 dic" },
           { "txt": "Cierra la fase de dique: 53 días de ejecución contra los 29 de la línea base. Del exceso, cinco días corresponden a la varada corrida por dique ocupado y el resto a los trabajos extraordinarios de línea de ejes y Bow Thruster", "extra": "12 dic" }
         ] },
         { "zona": "Post-dique y traslado", "items": [
-          { "txt": "Post-dique en ejecución del 15 al 19 de diciembre, con los trabajos concentrados el 15 y el 16", "extra": "en curso \u00b7 15 dic" },
+          { "txt": "Post-dique programado del 15 al 17 de diciembre; sigue en curso", "extra": "en curso \u00b7 17 dic" },
           { "txt": "Traslado de Cartagena a Colón terminado: del 12 al 15 de diciembre", "extra": "terminado \u00b7 15 dic" },
           { "txt": "Salida del astillero cumplida", "extra": "terminado \u00b7 12 dic" }
         ] }
