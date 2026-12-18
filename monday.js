@@ -20929,30 +20929,8 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "40b4686968ce",
- "cambiosLectura": [
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-15 a 2026-12-17",
-   "ahora": "2026-12-15 a 2026-12-20"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "17",
-   "ahora": "20"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Duración",
-   "antes": "3",
-   "ahora": "6"
-  }
- ],
+ "_huella": "1f5505389a4d",
+ "cambiosLectura": [],
  "observaciones": [
   {
    "nivel": "info",
