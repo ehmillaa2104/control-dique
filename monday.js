@@ -199,17 +199,17 @@ window.DIQUE_MONDAY = {
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
    "estado": "En curso",
-   "duracion": 3,
+   "duracion": 6,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
     "2026-12-15",
-    "2026-12-17"
+    "2026-12-20"
    ],
-   "diferencia": 17,
-   "actualizado": "2026-12-17"
+   "diferencia": 20,
+   "actualizado": "2026-12-18"
   },
   {
    "id": "13799392930",
@@ -20929,8 +20929,30 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "3c05d99bbc8c",
- "cambiosLectura": [],
+ "_huella": "40b4686968ce",
+ "cambiosLectura": [
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-15 a 2026-12-17",
+   "ahora": "2026-12-15 a 2026-12-20"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Diferencia",
+   "antes": "17",
+   "ahora": "20"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Duración",
+   "antes": "3",
+   "ahora": "6"
+  }
+ ],
  "observaciones": [
   {
    "nivel": "info",
@@ -20939,10 +20961,6 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "info",
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
-  },
-  {
-   "nivel": "aviso",
-   "texto": "Cronograma: entre 2026-12-18 y 2026-12-20 no hay ninguna actividad cargada (hueco de 3 días)."
   },
   {
    "nivel": "info",
