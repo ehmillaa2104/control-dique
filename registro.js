@@ -16,6 +16,7 @@ window.DIQUE_REGISTRO = {
       "fuente": "Balance final del astillero (11 dic), mensajes del superintendente (15 dic) y cronograma de Monday",
       "avance": [
         { "zona": "Temas importantes", "items": [
+          { "txt": "Se coordinó con el equipo una reunión de cierre del dique, ya que esta semana no fue posible reunirse", "extra": "18 dic" },
           { "txt": "Balance final del astillero: la cuenta cierra en US$ 666.853 contra los US$ 766.482 cotizados, US$ 99.629 por debajo de lo previsto", "extra": "15 dic" },
           { "txt": "El On Hire estimado pasa al 22 de diciembre, con el tránsito del Canal el 21 y 22", "extra": "17 dic" },
           { "txt": "Cierra la fase de dique: 53 días de ejecución contra los 29 de la línea base. Del exceso, cinco días corresponden a la varada corrida por dique ocupado y el resto a los trabajos extraordinarios de línea de ejes y Bow Thruster", "extra": "12 dic" }
