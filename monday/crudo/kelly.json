@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-20",
+ "extraido": "2026-12-21",
  "boards": [
   {
    "id": "18435454602",
@@ -3118,7 +3118,7 @@
       "id": "13098327837",
       "name": "Limpieza de tanques de carga",
       "created_at": "2026-09-21T19:58:43Z",
-      "updated_at": "2026-12-15T20:58:00Z",
+      "updated_at": "2026-12-21T19:04:17Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3170,7 +3170,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-15 20:58:00 UTC"
+        "text": "2026-12-21 19:04:17 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3304,7 +3304,7 @@
       "id": "13127441793",
       "name": "Limpieza de Tanques de Lastre",
       "created_at": "2026-09-24T16:20:09Z",
-      "updated_at": "2026-12-07T20:35:54Z",
+      "updated_at": "2026-12-21T19:04:21Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3356,7 +3356,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-07 20:35:54 UTC"
+        "text": "2026-12-21 19:04:21 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4141,7 +4141,7 @@
       "id": "13098327946",
       "name": "Mantenimiento a acomodaciones",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-10-28T03:04:10Z",
+      "updated_at": "2026-12-21T19:04:47Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -4193,17 +4193,17 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-28 03:04:10 UTC"
+        "text": "2026-12-21 19:04:47 UTC"
        },
        {
         "id": "date_mm7ya280",
         "type": "date",
-        "text": ""
+        "text": "2026-12-21"
        },
        {
         "id": "color_mm7y4j97",
         "type": "status",
-        "text": "75%"
+        "text": "100%"
        },
        {
         "id": "numeric_mm7yw4b3",
@@ -8827,7 +8827,7 @@
       "id": "13774938191",
       "name": "NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique",
       "created_at": "2026-12-11T20:57:52Z",
-      "updated_at": "2026-12-11T22:11:03Z",
+      "updated_at": "2026-12-21T18:37:03Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -8836,7 +8836,7 @@
        {
         "id": "dropdown_mm334y96",
         "type": "dropdown",
-        "text": null
+        "text": "Cubierta"
        },
        {
         "id": "text_mm2p9mx7",
@@ -8892,7 +8892,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-11 22:11:03 UTC"
+        "text": "2026-12-21 18:37:03 UTC"
        }
       ],
       "subitems": []
@@ -8901,7 +8901,7 @@
       "id": "13774938192",
       "name": "3078 · Rafael Ríos — Materiales y pintura de botes",
       "created_at": "2026-12-11T20:57:52Z",
-      "updated_at": "2026-12-11T22:11:05Z",
+      "updated_at": "2026-12-21T18:37:20Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -8910,7 +8910,7 @@
        {
         "id": "dropdown_mm334y96",
         "type": "dropdown",
-        "text": null
+        "text": "CUBIERTA"
        },
        {
         "id": "text_mm2p9mx7",
@@ -8966,7 +8966,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-11 22:11:05 UTC"
+        "text": "2026-12-21 18:37:20 UTC"
        }
       ],
       "subitems": []
@@ -9863,7 +9863,7 @@
       "id": "13302182661",
       "name": "16379 · SUBWORKS — Recolección de 85 m³ de slop",
       "created_at": "2026-10-15T16:57:04Z",
-      "updated_at": "2026-10-15T16:57:04Z",
+      "updated_at": "2026-12-21T18:34:14Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -9872,7 +9872,7 @@
        {
         "id": "dropdown_mm334y96",
         "type": "dropdown",
-        "text": null
+        "text": "CUBIERTA"
        },
        {
         "id": "text_mm2p9mx7",
@@ -9928,7 +9928,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-10-15 16:57:04 UTC"
+        "text": "2026-12-21 18:34:14 UTC"
        }
       ],
       "subitems": []
@@ -13210,6 +13210,60 @@
     "cursor": null,
     "items": [
      {
+      "id": "13847450391",
+      "name": "Elemento nuevo",
+      "created_at": "2026-12-21T18:39:24Z",
+      "updated_at": "2026-12-21T18:39:27Z",
+      "group": {
+       "id": "topics",
+       "title": "DIQUE KELLY"
+      },
+      "column_values": [
+       {
+        "id": "pulse_log_mm2ebjby",
+        "type": "creation_log",
+        "text": "2026-12-21 18:39:24 UTC"
+       },
+       {
+        "id": "board_relation_mm2ebzc8",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "dropdown_mkzbgqr7",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "numeric_mm268zat",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm2epnk4",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "color_mm2e3n8w",
+        "type": "status",
+        "text": "Solicitado"
+       },
+       {
+        "id": "date_mkzbjkxq",
+        "type": "date",
+        "text": ""
+       },
+       {
+        "id": "dropdown_mm2ns80c",
+        "type": "dropdown",
+        "text": null
+       }
+      ],
+      "subitems": []
+     },
+     {
       "id": "13362169864",
       "name": "Segunda Limpieza del tanque de carga 4S, Tanque de Slop y Alquiler de equipos adicionales.",
       "created_at": "2026-10-22T19:37:03Z",
@@ -14371,6 +14425,60 @@
         "id": "dropdown_mm2ns80c",
         "type": "dropdown",
         "text": "2.2.2 Repuestos Máquinas y Soldadura"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13847429807",
+      "name": "Reparacion de Tanques de Lastre",
+      "created_at": "2026-12-21T18:41:27Z",
+      "updated_at": "2026-12-21T18:46:00Z",
+      "group": {
+       "id": "topics",
+       "title": "DIQUE KELLY"
+      },
+      "column_values": [
+       {
+        "id": "pulse_log_mm2ebjby",
+        "type": "creation_log",
+        "text": "2026-12-21 18:41:27 UTC"
+       },
+       {
+        "id": "board_relation_mm2ebzc8",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": []
+       },
+       {
+        "id": "dropdown_mkzbgqr7",
+        "type": "dropdown",
+        "text": "Alcance, Tiempo, Costo"
+       },
+       {
+        "id": "numeric_mm268zat",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm2epnk4",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "color_mm2e3n8w",
+        "type": "status",
+        "text": "Solicitado"
+       },
+       {
+        "id": "date_mkzbjkxq",
+        "type": "date",
+        "text": ""
+       },
+       {
+        "id": "dropdown_mm2ns80c",
+        "type": "dropdown",
+        "text": null
        }
       ],
       "subitems": []
