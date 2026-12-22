@@ -133,11 +133,14 @@
     return {
       pct: dur ? sum(con, (t) => t.duracion * t.pct) / dur : 0, n: act.length, conDur: con.length, dur,
       dif: dif.length, durDif, pctDif: dur + durDif ? (durDif / (dur + durDif)) * 100 : 0,
+      // Reparto sobre el plan original (vigente + diferido): las tres cifras suman 100 (22 dic)
+      pctOrigHecho: dur + durDif ? (sum(con, (t) => t.duracion * t.pct) / 100) / (dur + durDif) * 100 : 0,
+      pctOrigFalta: dur + durDif ? (sum(con, (t) => t.duracion * (100 - t.pct)) / 100) / (dur + durDif) * 100 : 0,
       ejec: con.filter((t) => t.pct > 0 && t.pct < 100).length, fin: con.filter((t) => t.pct >= 100).length,
       sinDur: act.filter((t) => conFase(t) && !(t.duracion > 0) && t.costo !== "descartado").length // con fase pero sin Duración: no cuentan (no se muestra, 11 dic)
     };
   }
-  const difAvTxt = (av) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "diferido", "diferidos")} (${pct(av.pctDif, 0)} del alcance)</span>` : "");
+  const difAvTxt = (av) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "diferido", "diferidos")}, ${av.durDif} d (${pct(av.pctDif, 0)} del plan original)</span>` : "");
   const planTxt = (av) => (av.conDur ? `${plural(av.conDur, "trabajo planificado", "trabajos planificados")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizado", "finalizados")}${difAvTxt(av)}` : '<span class="t-warn">sin trabajos planificados (ninguno tiene duración)</span>');
 
   // =========================================================
@@ -395,9 +398,9 @@
   function avanceKpi(av) {
     const p = Math.max(0, Math.min(100, av.pct || 0)), r = 15.9155; // circunferencia = 100
     const reloj = `<svg class="reloj" viewBox="0 0 36 36" aria-hidden="true"><circle class="r-bg" cx="18" cy="18" r="${r}"/><circle class="r-fg" cx="18" cy="18" r="${r}" stroke-dasharray="${p.toFixed(2)} 100"/></svg>`;
-    const tipDif = av.dif ? `${rowT("Diferidos", av.dif)}<div class="tnote">Los diferidos no se ejecutan en este dique: quedan fuera del avance y se miden aparte, ${pct(av.pctDif, 0)} del alcance planificado.</div>` : "";
+    const tipDif = av.dif ? `${rowT("Diferidos", `${av.dif} · ${av.durDif} d`)}<div class="tnote">El ${pct(av.pct, 0)} es el avance sobre el alcance vigente (${av.dur} d), que es lo que sí se ejecuta en este dique. Sobre el plan original (${av.dur + av.durDif} d) el reparto es ${Math.round(av.pctOrigHecho)} % ejecutado + ${Math.round(av.pctDif)} % diferido + ${100 - Math.round(av.pctOrigHecho) - Math.round(av.pctDif)} % por ejecutar, que suman 100 %.</div>` : "";
     return `<div class="card kpi k-avance" ${tipAttr(`${rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
-      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizados de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${pct(av.pctDif, 0)} diferido</span>` : ""}` : '<span class="t-warn">sin trabajos planificados</span>'}</div></div></div>`;
+      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizados de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${av.durDif} d diferidos (${pct(av.pctDif, 0)} del plan)</span>` : ""}` : '<span class="t-warn">sin trabajos planificados</span>'}</div></div></div>`;
   }
 
   // Centros de costo, desplegables por grupo y por centro (con sus trabajos de P1, P2 y P3)
