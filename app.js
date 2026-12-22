@@ -132,15 +132,20 @@
     const dur = sum(con, (t) => t.duracion), durDif = sum(dif, (t) => t.duracion);
     return {
       pct: dur ? sum(con, (t) => t.duracion * t.pct) / dur : 0, n: act.length, conDur: con.length, dur,
-      // El diferido se mide en ACTIVIDADES del plan original (conDur las incluye); pesoDif es lo que pesan en el avance (por duración)
-      dif: dif.length, pctDif: con.length ? (dif.length / con.length) * 100 : 0, pesoDif: dur ? (durDif / dur) * 100 : 0,
+      // El % diferido pondera por duración, igual que el avance: así avance + diferido + lo que falta suman 100 en el reloj y las barras
+      dif: dif.length, pesoDif: dur ? (durDif / dur) * 100 : 0,
       ejec: vig.filter((t) => t.pct > 0 && t.pct < 100).length, fin: vig.filter((t) => t.pct >= 100).length,
       sinDur: act.filter((t) => conFase(t) && !(t.duracion > 0) && t.costo !== "descartado").length // con fase pero sin Duración: no cuentan (no se muestra, 11 dic)
     };
   }
-  // "del plan de cubierta" en la tarjeta de cada área, "del plan global" en el KPI (pedido del usuario, 22 dic)
-  const difAvTxt = (av, ambito) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan ${ambito})</span>` : "");
-  const planTxt = (av, ambito = "global") => (av.conDur ? `${plural(av.conDur, "actividad planificada", "actividades planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}${difAvTxt(av, ambito)}` : '<span class="t-warn">sin actividades planificadas (ninguna tiene duración)</span>');
+  // Trabajos del dique cerrados (22 dic, pedido del usuario: "ya no puede haber nada en ejecución"): los textos no dicen "en ejecución".
+  //   Lo que en Monday siga con avance parcial sale en "Avance de la semana" como "Por cerrar". Para otro dique, poner false.
+  const TRABAJOS_CERRADOS = true;
+  const ejecTxt = (av) => (TRABAJOS_CERRADOS ? "" : `${av.ejec} en ejecución · `);
+  const difAvTxt = (av) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "diferida", "diferidas")}</span>` : "");
+  // % diferido, en azul, al lado o debajo del % de avance
+  const difPct = (av, txt = "diferido") => (av.dif ? `<em class="t-dif">${pct(av.pesoDif, 0)} ${txt}</em>` : "");
+  const planTxt = (av) => (av.conDur ? `${plural(av.conDur, "actividad planificada", "actividades planificadas")} · ${ejecTxt(av)}${plural(av.fin, "finalizada", "finalizadas")}${difAvTxt(av)}` : '<span class="t-warn">sin actividades planificadas (ninguna tiene duración)</span>');
 
   // =========================================================
   // Cronograma: filas por grupo de Monday, barras en Fecha Real, Línea Base debajo, atraso en rojo
@@ -312,7 +317,8 @@
   const card = (title, body, o = {}) => `<section class="card ${o.cls || ""}"><div class="card-h"><span>${title}</span>${o.right ? `<small>${o.right}</small>` : ""}</div>${body}</section>`;
   const kpi = (ic, lbl, val, sub, o = {}) => `<div class="card kpi ${o.alert ? "alert" : o.warn ? "warn" : ""} ${o.cls || ""}" ${o.tip ? tipAttr(o.tip) : ""}>${icon(ic)}<div style="min-width:0"><div class="lbl">${lbl}</div><div class="val">${val}</div><div class="sub">${sub}</div></div></div>`;
   const empty = (txt) => `<div class="empty">${txt}</div>`;
-  const bar = (p) => `<span class="pbar"><i style="width:${Math.max(0, Math.min(100, p))}%"></i></span>`;
+  // d = % diferido: segundo tramo de la barra, en azul
+  const bar = (p, d = 0) => { const a = Math.max(0, Math.min(100, p)); return `<span class="pbar"><i style="width:${a}%"></i>${d ? `<i class="dif" style="width:${Math.min(100 - a, d)}%"></i>` : ""}</span>`; };
   const mcell = (v) => (v ? moneyK(v) : '<span class="muted">—</span>');
 
   function costKpis(C, av, extra = {}) {
@@ -396,10 +402,10 @@
   // Avance físico como un reloj: anillo que se llena con el %
   function avanceKpi(av) {
     const p = Math.max(0, Math.min(100, av.pct || 0)), r = 15.9155; // circunferencia = 100
-    const reloj = `<svg class="reloj" viewBox="0 0 36 36" aria-hidden="true"><circle class="r-bg" cx="18" cy="18" r="${r}"/><circle class="r-fg" cx="18" cy="18" r="${r}" stroke-dasharray="${p.toFixed(2)} 100"/></svg>`;
+    const reloj = `<svg class="reloj" viewBox="0 0 36 36" aria-hidden="true"><circle class="r-bg" cx="18" cy="18" r="${r}"/><circle class="r-fg" cx="18" cy="18" r="${r}" stroke-dasharray="${p.toFixed(2)} 100"/>${av.dif ? `<circle class="r-dif" cx="18" cy="18" r="${r}" stroke-dasharray="${Math.min(100 - p, av.pesoDif).toFixed(2)} 100" stroke-dashoffset="${(-p).toFixed(2)}"/>` : ""}</svg>`;
     const tipDif = av.dif ? `${rowT("Diferidas", av.dif)}<div class="tnote">El avance es sobre las ${av.conDur} actividades del plan original. Las diferidas no se ejecutan en este dique y cuentan como no ejecutadas: pesan ${pct(av.pesoDif, 0)} del avance.</div>` : "";
-    return `<div class="card kpi k-avance" ${tipAttr(`${rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin - av.dif)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
-      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizadas de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "diferida", "diferidas")} · ${pct(av.pctDif, 0)} del plan</span>` : ""}` : '<span class="t-warn">sin actividades planificadas</span>'}</div></div></div>`;
+    return `<div class="card kpi k-avance${av.dif ? " con-dif" : ""}" ${tipAttr(`${TRABAJOS_CERRADOS ? (av.ejec ? rowT("Por cerrar en Monday", av.ejec) : "") : rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin - av.dif)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
+      <div class="reloj-w">${reloj}<b><span>${pct(av.pct, 0)}${difPct(av)}</span></b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `${TRABAJOS_CERRADOS ? "" : `<span>${av.ejec} en ejecución</span>`}<span>${av.fin} finalizadas de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "diferida", "diferidas")}</span>` : ""}` : '<span class="t-warn">sin actividades planificadas</span>'}</div></div></div>`;
   }
 
   // Centros de costo, desplegables por grupo y por centro (con sus trabajos de P1, P2 y P3)
@@ -508,7 +514,7 @@
     const col = (titulo, sub, cuerpo, vacio) => `<div class="sem-col"><div class="sem-h"><b>${titulo}</b><small>${sub}</small></div><ul>${cuerpo || `<li class="sem-vacio">${vacio}</li>`}</ul></div>`;
     const cambios = card("Avance de la semana", `<div class="sem sem-2">
       ${col("Lo hecho", ref ? `desde el ${fmtShort(ref.fecha)} · ${plural(hechoN, "trabajo avanzó", "trabajos avanzaron")}` : "sin lecturas anteriores", hecho, "Ningún trabajo avanzó en estos días.")}
-      ${col("En curso", plural(curso.length, "trabajo", "trabajos") + " entre 25 y 75 %", lista(curso.map((t) => linea(t, `${t.pct} %`))), "Nada en ejecución.")}
+      ${col(TRABAJOS_CERRADOS ? "Por cerrar" : "En curso", plural(curso.length, "trabajo", "trabajos") + (TRABAJOS_CERRADOS ? " con avance parcial en Monday" : " entre 25 y 75 %"), lista(curso.map((t) => linea(t, `${t.pct} %`))), TRABAJOS_CERRADOS ? "Nada por cerrar." : "Nada en ejecución.")}
     </div>`, { right: avTxt });
     const atencion = card("Puntos de atención", `<div class="sem sem-1">${col("", "hitos y fases", proximo, "Sin puntos pendientes.")}</div>`);
     return `<div class="row-b row-sem">${cambios}${atencion}</div>`;
@@ -568,7 +574,7 @@
       const sinCC = a.act.filter((t) => !t.cc.length).length;
       return `<a class="card area" href="#${a.id}">
         <div class="area-h">${icon(AREA_ICON[a.id] || "grid")}<b>${esc(a.nombre)}</b><small>${esc(a.tablero)}</small></div>
-        <div class="area-av"><span class="big">${pct(av.pct, 0)}</span>${bar(av.pct)}<small>avance · ${planTxt(av, "de " + a.nombre.toLocaleLowerCase("es"))}</small></div>
+        <div class="area-av"><span class="big">${pct(av.pct, 0)}${difPct(av)}</span>${bar(av.pct, av.pesoDif)}<small>avance · ${planTxt(av)}</small></div>
         <div class="area-c"><div><small>Aprobado</small><b class="t-apr">${moneyK(C.aprobado)}</b></div><div><small>Proyectado</small><b>${moneyK(C.proyectado)}</b></div><div><small>PO</small><b>${moneyK(C.po)}</b></div><div><small>Incurrido</small><b>${moneyK(C.incurrido)}</b></div></div>
         ${sinCC ? `<div class="area-f"><span class="chip alert">${sinCC} sin centro de costo</span></div>` : ""}
       </a>`;
@@ -616,15 +622,15 @@
   // Avance y montos por fase (Pre-dique, Dique, Post-dique) con las fechas de la fase en el Cronograma
   function fasesCard(M, grande) {
     const all = M.areas.flatMap((a) => a.trabajos);
-    const barra = (v, cls = "") => `<div class="mini-av ${cls}"><span class="pbar"><i style="width:${Math.max(0, Math.min(100, v))}%"></i></span><b>${pct(v, 0)}</b></div>`;
-    const datos = (av) => `${plural(av.conDur, "planificada", "planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}${av.dif ? ` · <span class="t-dif">${plural(av.dif, "diferida", "diferidas")}</span>` : ""}`;
+    const barra = (av, cls = "") => `<div class="mini-av ${cls}">${bar(av.pct, av.pesoDif)}<b>${pct(av.pct, 0)}${difPct(av, "dif.")}</b></div>`;
+    const datos = (av) => `${plural(av.conDur, "planificada", "planificadas")} · ${ejecTxt(av)}${plural(av.fin, "finalizada", "finalizadas")}${difAvTxt(av)}`;
     // Trabajos de la fase por área: primero los que están en ejecución, luego los finalizados y al final los por iniciar
     const orden = (t) => (t.pct > 0 && t.pct < 100 ? 0 : t.pct >= 100 ? 1 : 2);
     const lista = (ts) => M.areas.map((a) => {
       const xs = ts.filter((t) => t.area === a.id).sort((x, y) => orden(x) - orden(y) || (y.duracion || 0) - (x.duracion || 0));
       if (!xs.length) return "";
       const av = avance(xs);
-      return `<div class="fs-area"><div class="fs-ah">${icon(AREA_ICON[a.id] || "grid", "ic sm")}<b>${esc(a.nombre)}</b><small>${datos(av)}</small>${barra(av.pct, "sm")}</div>
+      return `<div class="fs-area"><div class="fs-ah">${icon(AREA_ICON[a.id] || "grid", "ic sm")}<b>${esc(a.nombre)}</b><small>${datos(av)}</small>${barra(av, "sm")}</div>
         <div class="scroll"><table class="tbl fs-tbl"><thead><tr><th>Trabajo</th><th>Estado</th><th class="n">Duración</th><th class="n t-apr">Aprobado</th><th>Costo</th><th>Fin</th></tr></thead><tbody>${xs.map((t) =>
           `<tr class="${t.cancelado ? "cancel" : ""}"><td><b>${esc(t.nombre)}</b><small>${esc(t.grupo)}</small>${notaTxt(t)}</td><td class="nw">${t.cancelado ? '<span class="chip">Cancelado</span>' : `${bar(t.pct)} ${t.pct}%`}</td>
             <td class="n">${t.duracion > 0 ? t.duracion + " d" : '<span class="muted">—</span>'}</td><td class="n">${m3(t.aprobado, "apr")}</td><td>${chipEtapa(t)}</td><td class="nw">${t.fin ? fmtShort(t.fin) : '<span class="muted">—</span>'}</td></tr>`).join("")}</tbody></table></div></div>`;
@@ -638,11 +644,11 @@
       return `<details class="fs k-${f.id} ${actual ? "cur" : ""}"><summary class="fs-row" ${tipAttr(tipM)}>
           <span class="fs-nm"><b><i class="dot k-${f.id}"></i>${f.nombre}${actual ? '<em class="chip">etapa actual</em>' : ""}</b><small>${fechas}</small></span>
           <span class="fs-dt">${datos(av)}</span>
-          ${barra(av.pct)}</summary>
+          ${barra(av)}</summary>
         <div class="fs-body">${lista(ts) || empty("Sin trabajos en esta fase.")}</div></details>`;
     };
     const tav = avance(all.filter(conFase)), TC = costos(all.filter((t) => !t.cancelado && conFase(t)));
-    const total = `<div class="fs-row fs-tot"><span class="fs-nm"><b>Total planificado</b></span><span class="fs-dt">${datos(tav)}</span>${barra(tav.pct)}</div>`;
+    const total = `<div class="fs-row fs-tot"><span class="fs-nm"><b>Total planificado</b></span><span class="fs-dt">${datos(tav)}</span>${barra(tav)}</div>`;
     return card("Avance por fase", `<div class="fs-list ${grande ? "grande" : ""}">${FASES.map(fila).join("")}${total}</div>`,
       Object.assign({ right: "clic en una fase para ver sus trabajos" }, grande ? { cls: "wide" } : {}));
   }

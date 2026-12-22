@@ -814,3 +814,16 @@ details.reg-sem + details.reg-sem { margin-top: 14px; }
 .imp-v small { display: block; font-size: 11px; color: var(--ink-3); }
 .imp-sel > summary { background: var(--surface-2); }
 @media (max-width: 600px) { .imp-d { grid-template-columns: 1fr; gap: 2px; padding-left: 14px; } .imp-k { margin-top: 6px; } }
+
+/* % diferido (22 dic): segundo tramo en azul en el reloj y en las barras, y su cifra debajo del % de avance */
+.pbar:has(> .dif) { display: inline-flex; }
+.area-av .pbar:has(> .dif), .mini-av .pbar:has(> .dif) { display: flex; }
+.pbar:has(> .dif) i { flex: none; border-radius: 0; }
+.pbar i.dif, .fs .mini-av .pbar i.dif { background: var(--dif-t); }
+.reloj .r-dif { stroke: var(--dif-t); }
+.k-avance.con-dif .reloj .r-fg { stroke-linecap: butt; }
+.reloj-w b > span { display: block; text-align: center; line-height: 1.1; }
+.reloj-w em, .area-av .big em, .mini-av b em { display: block; font-style: normal; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.reloj-w em { font-size: 11.5px; } .area-av .big em { font-size: 12px; } .fs-row .mini-av b em, .mini-av b em { font-size: 11px; }
+.area-av .big { line-height: 1.1; }
+@media (max-width: 860px) { .kpis.k7 > .k-avance.con-dif .reloj-w, .kpis.k7 > .k-avance.con-dif .reloj { width: 100px; height: 100px; } .kpis.k7 > .k-avance .reloj-w em { font-size: 10.5px; } }
