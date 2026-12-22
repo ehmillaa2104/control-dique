@@ -16,10 +16,12 @@ window.DIQUE_REGISTRO = {
       "fuente": "Schedule de tr\u00e1nsito del Canal (23 dic), cronograma y centros de costo de Monday (22 dic)",
       "avance": [
         { "zona": "Trabajos diferidos", "items": [
+          { "txt": "Panel contra incendio: no se ejecuta en este dique", "extra": "diferido \u00b7 22 dic" },
+          { "txt": "L\u00ednea de overflow hacia el sludge tank: no se ejecuta en este dique", "extra": "diferido \u00b7 22 dic" },
           { "txt": "Pintura de la cubierta: US$ 15.000. No se ejecuta en este dique, se pospone a un mantenimiento posterior", "extra": "diferido \u00b7 22 dic" },
           { "txt": "Speed Log Doppler: US$ 6.000. El equipo sigue inoperativo y su reemplazo completo se pospone", "extra": "diferido \u00b7 22 dic" },
           { "txt": "Comp\u00e1s magn\u00e9tico, esfera Kelvin: se difiere junto con los anteriores. Nunca lleg\u00f3 a tener cifra cargada, de modo que no estaba sumando en el proyectado", "extra": "diferido \u00b7 22 dic" },
-          { "txt": "Entre los tres salen US$ 21.000 del costo final esperado del proyecto. Quedan pendientes, no cancelados", "extra": "22 dic" }
+          { "txt": "Los tres trabajos de Cubierta suman US$ 21.000 que salen del costo final esperado del proyecto. Quedan pendientes, no cancelados", "extra": "22 dic" }
         ] },
         { "zona": "Temas importantes", "items": [
           { "txt": "Termina el post-dique. El superintendente confirma que los trabajos se acabaron y que el buque ya est\u00e1 cargado", "extra": "22 dic" },

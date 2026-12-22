@@ -1479,8 +1479,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bomba de sentina del bow thruster — reemplazo por eléctrica",
      "grupo": "1.3 Bombas",
      "fase": "Dique",
-     "estado": "93%",
-     "pct": 93,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -1492,11 +1492,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 2500,
      "po": null,
      "incurrido": null,
-     "fin": null,
+     "fin": "2026-12-23",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -1504,8 +1504,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Bomba de sentina de sala de máquinas — reemplazo por mayor caudal",
      "grupo": "1.3 Bombas",
      "fase": "Dique",
-     "estado": "93%",
-     "pct": 93,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -1517,11 +1517,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 3200,
      "po": null,
      "incurrido": 157.13,
-     "fin": null,
+     "fin": "2026-12-23",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-11-11",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -2729,7 +2729,7 @@ window.DIQUE_MONDAY = {
      "nombre": "Panel contra incendio",
      "grupo": "1.12 Sistema Eléctrico General",
      "fase": "Post-dique",
-     "estado": "0%",
+     "estado": "Diferido",
      "pct": 0,
      "cancelado": false,
      "duracion": 1,
@@ -2746,7 +2746,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-11-27",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -3304,8 +3304,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Winche de proa estribor — motor hidráulico sin fuerza",
      "grupo": "1.14 Winches",
      "fase": "Post-dique",
-     "estado": "75%",
-     "pct": 75,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -3317,11 +3317,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 6250,
      "po": null,
      "incurrido": null,
-     "fin": "2026-12-02",
+     "fin": "2026-12-23",
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-12-02",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -4354,7 +4354,7 @@ window.DIQUE_MONDAY = {
      "nombre": "Línea de overflow hacia el sludge tank",
      "grupo": "1.22 Sistema de Sentinas, Lodos y Aguas Residuales",
      "fase": "Post-dique",
-     "estado": "0%",
+     "estado": "Diferido",
      "pct": 0,
      "cancelado": false,
      "duracion": 1,
@@ -4371,7 +4371,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081201432"
      ],
-     "actualizado": "2026-12-02",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -8899,7 +8899,7 @@ window.DIQUE_MONDAY = {
    "lineas": 172,
    "conDuracion": 33,
    "duracion": 33,
-   "avanceDias": 30.54
+   "avanceDias": 30.93
   },
   "cubierta": {
    "lineas": 20,
@@ -8917,7 +8917,7 @@ window.DIQUE_MONDAY = {
    "lineas": 201,
    "conDuracion": 56,
    "duracion": 117,
-   "avanceDias": 106.03999999999999
+   "avanceDias": 106.43
   }
  },
  "historial": [
@@ -21649,7 +21649,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-22",
-   "avance": 90.63,
+   "avance": 90.97,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -21699,8 +21699,8 @@ window.DIQUE_MONDAY = {
     "13256755192": 100,
     "13256755203": 100,
     "13256744926": 100,
-    "13256760609": 93,
-    "13256744868": 93,
+    "13256760609": 100,
+    "13256744868": 100,
     "13043950472": 0,
     "13043945735": 0,
     "13043950470": 0,
@@ -21772,7 +21772,7 @@ window.DIQUE_MONDAY = {
     "13256760245": 100,
     "13095637379": 0,
     "13095603385": 0,
-    "13256760246": 75,
+    "13256760246": 100,
     "13043924495": 0,
     "13043924496": 0,
     "13043932347": 0,
@@ -21855,14 +21855,63 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "eea9f657a3ac",
+ "_huella": "31aa16cf326e",
  "cambiosLectura": [
   {
-   "tablero": "P3. Técnico",
-   "trabajo": "Astillero",
-   "campo": "$ Incurrido",
-   "antes": "590000",
-   "ahora": "666988"
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Bomba de sentina del bow thruster — reemplazo por eléctrica",
+   "campo": "Estado",
+   "antes": "93%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Bomba de sentina del bow thruster — reemplazo por eléctrica",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-23"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Bomba de sentina de sala de máquinas — reemplazo por mayor caudal",
+   "campo": "Estado",
+   "antes": "93%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Bomba de sentina de sala de máquinas — reemplazo por mayor caudal",
+   "campo": "Fecha Fin",
+   "antes": "—",
+   "ahora": "2026-12-23"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Panel contra incendio",
+   "campo": "Estado",
+   "antes": "0%",
+   "ahora": "Diferido"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Winche de proa estribor — motor hidráulico sin fuerza",
+   "campo": "Estado",
+   "antes": "75%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Winche de proa estribor — motor hidráulico sin fuerza",
+   "campo": "Fecha Fin",
+   "antes": "2026-12-02",
+   "ahora": "2026-12-23"
+  },
+  {
+   "tablero": "P1. Ingeniería",
+   "trabajo": "Línea de overflow hacia el sludge tank",
+   "campo": "Estado",
+   "antes": "0%",
+   "ahora": "Diferido"
   }
  ],
  "observaciones": [
@@ -21888,7 +21937,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 4 en ejecución · 27 finalizado(s) · 2 por iniciar."
+   "texto": "P1. Ingeniería: 33 trabajo(s) planificado(s) · 1 en ejecución · 30 finalizado(s) · 2 por iniciar."
   },
   {
    "nivel": "aviso",

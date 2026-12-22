@@ -122,7 +122,7 @@
   // Trabajos diferidos: se marcan en Monday con el prefijo "DIFERIDO" en el nombre o la fase "Diferido". No se ejecutan en este
   //   dique, se posponen. SÍ cuentan en el avance, como no ejecutados: el % es sobre el alcance original completo.
   //   Aparte se informa qué porcentaje de las actividades del plan se difirió (pedido del usuario, 22 dic).
-  const esDiferido = (t) => /^\s*DIFERIDO\b/i.test(t.nombre || "") || /diferid/i.test(t.fase || "");
+  const esDiferido = (t) => /^\s*DIFERIDO\b/i.test(t.nombre || "") || /diferid/i.test(t.fase || "") || /diferid/i.test(t.estado || "");
   // Avance físico = Σ (Estado % × Duración) / Σ Duración (como la columna "Avance" de Monday)
   //   Un trabajo con Duración es un trabajo planificado para ejecutarse: de esos se cuenta cuántos están en ejecución y finalizados
   function avance(trabajos) {
@@ -499,7 +499,7 @@
       return `<li class="${venc ? "venc" : ""}" ${itemTip(r)}>${icon(venc ? "clock" : "calendar", "ic sm")}<span class="sem-nm">${esc(r.nombre.split("*")[0].trim())}</span><b class="${venc ? "t-alert" : ""}">${venc ? "vencido " : ""}${fmtShort(r.real[0])}</b></li>`;
     };
     const faseAct = M.cur && FASES.find((f) => f.id === M.cur.kind);
-    const porIniciar = faseAct ? ts.filter((t) => faseId(t) === faseAct.id && t.pct === 0).length : 0;
+    const porIniciar = faseAct ? ts.filter((t) => faseId(t) === faseAct.id && t.pct === 0 && !esDiferido(t)).length : 0;
     // Paros previstos que todavía no ocurrieron (festivos, mal tiempo anunciado): no cuentan como día
     // perdido hasta que pasen, pero hay que verlos venir. Van primero porque tienen fecha cierta.
     const paros = diasImprevistos(M).previstos.map((c) =>

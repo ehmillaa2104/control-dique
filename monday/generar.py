@@ -227,7 +227,7 @@ def area(key, tab):
     for it, v in items:
         est = v["estado"] or ""
         pct = pct_de(est)
-        if pct is None and est != "Cancelado":
+        if pct is None and est not in ("Cancelado", "Diferido"):  # "Diferido" (P1, 22 dic) cuenta como no ejecutado
             obs.append(("aviso", f'{b["name"]} · "{texto(it["name"])}": Estado "{est}" no es un porcentaje; cuenta como 0 %.'))
         trabajos.append({
             "id": it["id"], "nombre": texto(it["name"]), "grupo": it["group"]["title"], "fase": v["fase"] or "",
