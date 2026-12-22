@@ -76,6 +76,6 @@ window.DIQUE_NOTAS = {
   "entrega": {
     "S5": "Completa",
     "S7": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Pendiente", "Técnico": "Completa", "Contabilidad": "Pendiente" },
-    "S8": { "Ingeniería": "Completa", "Cubierta": "Pendiente", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Pendiente" }
+    "S8": { "Ingeniería": "Parcial", "Cubierta": "Completa", "Seguridad": "Completa", "Técnico": "Completa", "Contabilidad": "Pendiente" }
   }
 };
