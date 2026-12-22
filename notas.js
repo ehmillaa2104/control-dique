@@ -40,7 +40,7 @@ window.DIQUE_NOTAS = {
   // "po" sigue siendo el del archivo del 30 oct: los reportes posteriores ya no traen la hoja de órdenes de compra.
   "montos": {
     "po": 96899,
-    "pagado": 788981.84
+    "pagado": 865969.84  // 788.981,84 (Contabilidad, 11 dic) + 76.988 del saldo final del astillero, ya pagado y aún sin registro contable (indicación del usuario, 22 dic). Al llegar la actualización contable, poner su total: no volver a sumar el saldo
   },
   // Fecha real de un imprevisto cuando se registró otro día en Monday (id del elemento en Cambios/Imprevistos → AAAA-MM-DD).
   // Borrar cuando Monday tenga una columna con la fecha del evento.
