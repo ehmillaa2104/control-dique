@@ -3960,7 +3960,7 @@
       "id": "13098306630",
       "name": "DIFERIDO · Pintura de la cubierta",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-12-22T22:18:17Z",
+      "updated_at": "2026-12-22T22:36:35Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -3969,7 +3969,7 @@
        {
         "id": "color_mm6wsp0z",
         "type": "status",
-        "text": "Post-dique"
+        "text": "Diferido"
        },
        {
         "id": "dropdown_mm70s99n",
@@ -4012,7 +4012,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-22 22:18:17 UTC"
+        "text": "2026-12-22 22:36:35 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4032,7 +4032,7 @@
        {
         "id": "numeric_mm7y9sbv",
         "type": "numbers",
-        "text": ""
+        "text": "5"
        },
        {
         "id": "lookup_mm7ybkjg",
@@ -4518,7 +4518,7 @@
       "id": "13212064416",
       "name": "DIFERIDO · Speed Log – Doppler",
       "created_at": "2026-10-05T20:44:47Z",
-      "updated_at": "2026-12-22T22:18:18Z",
+      "updated_at": "2026-12-22T22:36:35Z",
       "group": {
        "id": "group_mm7d9fb0",
        "title": "Seguridad"
@@ -4527,7 +4527,7 @@
        {
         "id": "color_mm6wsp0z",
         "type": "status",
-        "text": "Post-dique"
+        "text": "Diferido"
        },
        {
         "id": "dropdown_mm70s99n",
@@ -4570,7 +4570,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-22 22:18:18 UTC"
+        "text": "2026-12-22 22:36:35 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4590,7 +4590,7 @@
        {
         "id": "numeric_mm7y9sbv",
         "type": "numbers",
-        "text": ""
+        "text": "1"
        },
        {
         "id": "lookup_mm7ybkjg",
@@ -4611,7 +4611,7 @@
       "id": "13315637430",
       "name": "DIFERIDO · Compás Magnético – Esfera Kelvin",
       "created_at": "2026-10-16T21:23:14Z",
-      "updated_at": "2026-12-22T22:18:18Z",
+      "updated_at": "2026-12-22T22:36:36Z",
       "group": {
        "id": "group_mm7d9fb0",
        "title": "Seguridad"
@@ -4620,7 +4620,7 @@
        {
         "id": "color_mm6wsp0z",
         "type": "status",
-        "text": "Post-dique"
+        "text": "Diferido"
        },
        {
         "id": "dropdown_mm70s99n",
@@ -4663,7 +4663,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-22 22:18:18 UTC"
+        "text": "2026-12-22 22:36:36 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4683,7 +4683,7 @@
        {
         "id": "numeric_mm7y9sbv",
         "type": "numbers",
-        "text": ""
+        "text": "2"
        },
        {
         "id": "lookup_mm7ybkjg",

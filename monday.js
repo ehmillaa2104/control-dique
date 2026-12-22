@@ -4810,11 +4810,11 @@ window.DIQUE_MONDAY = {
      "id": "13098306630",
      "nombre": "DIFERIDO · Pintura de la cubierta",
      "grupo": "Cubierta",
-     "fase": "Post-dique",
+     "fase": "Diferido",
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": null,
+     "duracion": 5,
      "tipo": "Mejora",
      "aprobacion": "Aprobado Dirección",
      "proveedor": "",
@@ -4960,11 +4960,11 @@ window.DIQUE_MONDAY = {
      "id": "13212064416",
      "nombre": "DIFERIDO · Speed Log – Doppler",
      "grupo": "Seguridad",
-     "fase": "Post-dique",
+     "fase": "Diferido",
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": null,
+     "duracion": 1,
      "tipo": "Mandatorio",
      "aprobacion": "Aprobado Dirección",
      "proveedor": "",
@@ -4985,11 +4985,11 @@ window.DIQUE_MONDAY = {
      "id": "13315637430",
      "nombre": "DIFERIDO · Compás Magnético – Esfera Kelvin",
      "grupo": "Seguridad",
-     "fase": "Post-dique",
+     "fase": "Diferido",
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": null,
+     "duracion": 2,
      "tipo": "Mandatorio",
      "aprobacion": "Descartado",
      "proveedor": "",
@@ -8883,8 +8883,8 @@ window.DIQUE_MONDAY = {
   },
   "cubierta": {
    "lineas": 20,
-   "conDuracion": 13,
-   "duracion": 33,
+   "conDuracion": 16,
+   "duracion": 41,
    "avanceDias": 32.5
   },
   "tecnico": {
@@ -8895,8 +8895,8 @@ window.DIQUE_MONDAY = {
   },
   "total": {
    "lineas": 201,
-   "conDuracion": 53,
-   "duracion": 109,
+   "conDuracion": 56,
+   "duracion": 117,
    "avanceDias": 106.03999999999999
   }
  },
@@ -21629,7 +21629,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-22",
-   "avance": 97.28,
+   "avance": 90.63,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -21835,63 +21835,49 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "7193ed25ee3f",
+ "_huella": "88bbdec10ee2",
  "cambiosLectura": [
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-15 a 2026-12-20",
-   "ahora": "2026-12-15 a 2026-12-22"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Diferencia",
-   "antes": "20",
-   "ahora": "22"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Duración",
-   "antes": "6",
-   "ahora": "8"
-  },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Pintura de la cubierta",
    "campo": "Duración",
-   "antes": "5",
-   "ahora": "—"
+   "antes": "—",
+   "ahora": "5"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Pintura de la cubierta",
+   "campo": "Fase",
+   "antes": "Post-dique",
+   "ahora": "Diferido"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Speed Log – Doppler",
    "campo": "Duración",
-   "antes": "1",
-   "ahora": "—"
+   "antes": "—",
+   "ahora": "1"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Speed Log – Doppler",
+   "campo": "Fase",
+   "antes": "Post-dique",
+   "ahora": "Diferido"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
    "campo": "Duración",
-   "antes": "2",
-   "ahora": "—"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales seguridad",
-   "campo": "Estado",
-   "antes": "0%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales seguridad",
-   "campo": "Fecha Fin",
    "antes": "—",
-   "ahora": "2026-12-22"
+   "ahora": "2"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
+   "campo": "Fase",
+   "antes": "Post-dique",
+   "ahora": "Diferido"
   }
  ],
  "observaciones": [
@@ -21933,11 +21919,11 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 13 trabajo(s) planificado(s) · 1 en ejecución · 12 finalizado(s) · 0 por iniciar."
+   "texto": "P2. Cubierta: 16 trabajo(s) planificado(s) · 1 en ejecución · 12 finalizado(s) · 3 por iniciar."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta: 3 trabajo(s) con fase pero sin Duración; no cuentan en el avance: DIFERIDO · Pintura de la cubierta, DIFERIDO · Speed Log – Doppler, Materiales seguridad."
+   "texto": "P2. Cubierta: 1 trabajo(s) con fase pero sin Duración; no cuentan en el avance: Materiales seguridad."
   },
   {
    "nivel": "info",
