@@ -11,6 +11,7 @@
   --head: #0a0a0a; --head-ink: #ffffff; --track: #e8e8e8;
   --alert: #c62828; --alert-t: #b3261e; --alert-soft: #fdecea;
   --warn-t: #9a5b00; --warn-soft: #fff4dc; --ok-t: #1b6e37; --ok-soft: #e6f4ea;
+  --dif-t: #3f5fb0;
   --shadow: 0 1px 2px rgba(0,0,0,.05), 0 2px 8px rgba(0,0,0,.04);
 }
 @media (prefers-color-scheme: dark) {
@@ -21,6 +22,7 @@
     --head: #1d1d1d; --track: #2a2a2a;
     --alert: #ef5350; --alert-t: #ff7a74; --alert-soft: #3a1513;
     --warn-t: #fbbf24; --warn-soft: #33270b; --ok-t: #4ade80; --ok-soft: #10301b;
+    --dif-t: #8fb4ff;
     --shadow: none;
   }
 }
@@ -31,6 +33,7 @@
   --head: #1d1d1d; --track: #2a2a2a;
   --alert: #ef5350; --alert-t: #ff7a74; --alert-soft: #3a1513;
   --warn-t: #fbbf24; --warn-soft: #33270b; --ok-t: #4ade80; --ok-soft: #10301b;
+  --dif-t: #8fb4ff;
   --shadow: none;
 }
 
@@ -43,6 +46,7 @@ a { color: inherit; }
 .ic.sm { width: 15px; height: 15px; stroke-width: 2; }
 .t-alert { color: var(--alert-t); }
 .t-warn { color: var(--warn-t); }
+.t-dif { color: var(--dif-t); }
 .muted { color: var(--ink-3); }
 .sm { font-size: 12px; }
 .b { font-weight: 700; }
