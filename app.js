@@ -139,8 +139,9 @@
       sinDur: act.filter((t) => conFase(t) && !(t.duracion > 0) && t.costo !== "descartado").length // con fase pero sin Duración: no cuentan (no se muestra, 11 dic)
     };
   }
-  const difAvTxt = (av) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan)</span>` : "");
-  const planTxt = (av) => (av.conDur ? `${plural(av.conDur, "trabajo planificado", "trabajos planificados")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizado", "finalizados")}${difAvTxt(av)}` : '<span class="t-warn">sin trabajos planificados (ninguno tiene duración)</span>');
+  // "del plan de cubierta" en la tarjeta de cada área, "del plan global" en el KPI (pedido del usuario, 22 dic)
+  const difAvTxt = (av, ambito) => (av.dif ? ` · <span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan ${ambito})</span>` : "");
+  const planTxt = (av, ambito = "global") => (av.conDur ? `${plural(av.conDur, "actividad planificada", "actividades planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}${difAvTxt(av, ambito)}` : '<span class="t-warn">sin actividades planificadas (ninguna tiene duración)</span>');
 
   // =========================================================
   // Cronograma: filas por grupo de Monday, barras en Fecha Real, Línea Base debajo, atraso en rojo
@@ -399,7 +400,7 @@
     const reloj = `<svg class="reloj" viewBox="0 0 36 36" aria-hidden="true"><circle class="r-bg" cx="18" cy="18" r="${r}"/><circle class="r-fg" cx="18" cy="18" r="${r}" stroke-dasharray="${p.toFixed(2)} 100"/></svg>`;
     const tipDif = av.dif ? `${rowT("Diferidas", plural(av.dif, "actividad", "actividades"))}<div class="tnote">El plan original tenía ${av.conDur + av.dif} actividades; ${av.dif} se difirieron y no se ejecutan en este dique, así que quedan fuera del avance. El ${pct(av.pct, 0)} es el avance de las ${av.conDur} vigentes.</div>` : "";
     return `<div class="card kpi k-avance" ${tipAttr(`${rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
-      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizados de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan)</span>` : ""}` : '<span class="t-warn">sin trabajos planificados</span>'}</div></div></div>`;
+      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizadas de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan global)</span>` : ""}` : '<span class="t-warn">sin actividades planificadas</span>'}</div></div></div>`;
   }
 
   // Centros de costo, desplegables por grupo y por centro (con sus trabajos de P1, P2 y P3)
@@ -568,7 +569,7 @@
       const sinCC = a.act.filter((t) => !t.cc.length).length;
       return `<a class="card area" href="#${a.id}">
         <div class="area-h">${icon(AREA_ICON[a.id] || "grid")}<b>${esc(a.nombre)}</b><small>${esc(a.tablero)}</small></div>
-        <div class="area-av"><span class="big">${pct(av.pct, 0)}</span>${bar(av.pct)}<small>avance · ${planTxt(av)}</small></div>
+        <div class="area-av"><span class="big">${pct(av.pct, 0)}</span>${bar(av.pct)}<small>avance · ${planTxt(av, "de " + a.nombre.toLocaleLowerCase("es"))}</small></div>
         <div class="area-c"><div><small>Aprobado</small><b class="t-apr">${moneyK(C.aprobado)}</b></div><div><small>Proyectado</small><b>${moneyK(C.proyectado)}</b></div><div><small>PO</small><b>${moneyK(C.po)}</b></div><div><small>Incurrido</small><b>${moneyK(C.incurrido)}</b></div></div>
         ${sinCC ? `<div class="area-f"><span class="chip alert">${sinCC} sin centro de costo</span></div>` : ""}
       </a>`;
@@ -616,7 +617,7 @@
   function fasesCard(M, grande) {
     const all = M.areas.flatMap((a) => a.trabajos);
     const barra = (v, cls = "") => `<div class="mini-av ${cls}"><span class="pbar"><i style="width:${Math.max(0, Math.min(100, v))}%"></i></span><b>${pct(v, 0)}</b></div>`;
-    const datos = (av) => `${plural(av.conDur, "planificado", "planificados")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizado", "finalizados")}`;
+    const datos = (av) => `${plural(av.conDur, "planificada", "planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}`;
     // Trabajos de la fase por área: primero los que están en ejecución, luego los finalizados y al final los por iniciar
     const orden = (t) => (t.pct > 0 && t.pct < 100 ? 0 : t.pct >= 100 ? 1 : 2);
     const lista = (ts) => M.areas.map((a) => {
