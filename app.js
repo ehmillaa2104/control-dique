@@ -119,23 +119,22 @@
   const notaDe = (t) => (((window.DIQUE_NOTAS || {}).revision || {})[t.nombre] || "");
   const notaTxt = (t) => (notaDe(t) ? `<small class="nota-rev">${esc(notaDe(t))}</small>` : "");
   const chipEtapa = (t) => { const e = etapaDe(t); return e ? `<span class="chip et-${e}">${ETAPA[e]}</span>` : '<span class="muted">—</span>'; };
-  // Trabajos diferidos: se marcan en Monday con el prefijo "DIFERIDO" en el nombre. No se ejecutan en este
-  //   dique, se posponen. No cuentan en el avance (hundirían el %) pero sí se informan aparte: cuánto del
-  //   alcance planificado quedó fuera, ponderado por duración igual que el avance (pedido del usuario, 22 dic).
-  const esDiferido = (t) => /^\s*DIFERIDO\b/i.test(t.nombre || "");
+  // Trabajos diferidos: se marcan en Monday con el prefijo "DIFERIDO" en el nombre o la fase "Diferido". No se ejecutan en este
+  //   dique, se posponen. SÍ cuentan en el avance, como no ejecutados: el % es sobre el alcance original completo.
+  //   Aparte se informa qué porcentaje de las actividades del plan se difirió (pedido del usuario, 22 dic).
+  const esDiferido = (t) => /^\s*DIFERIDO\b/i.test(t.nombre || "") || /diferid/i.test(t.fase || "");
   // Avance físico = Σ (Estado % × Duración) / Σ Duración (como la columna "Avance" de Monday)
   //   Un trabajo con Duración es un trabajo planificado para ejecutarse: de esos se cuenta cuántos están en ejecución y finalizados
   function avance(trabajos) {
     const act = trabajos.filter((t) => !t.cancelado);
     const dif = act.filter((t) => esDiferido(t) && t.duracion > 0);
-    const con = act.filter((t) => t.duracion > 0 && !esDiferido(t));
+    const con = act.filter((t) => t.duracion > 0), vig = con.filter((t) => !esDiferido(t));
     const dur = sum(con, (t) => t.duracion), durDif = sum(dif, (t) => t.duracion);
     return {
       pct: dur ? sum(con, (t) => t.duracion * t.pct) / dur : 0, n: act.length, conDur: con.length, dur,
-      // El diferido se mide en ACTIVIDADES, no en dias (pedido del usuario, 22 dic): cuantas de las
-      //   del plan original no se ejecutan en este dique. conDur + dif = actividades del plan.
-      dif: dif.length, durDif, pctDif: con.length + dif.length ? (dif.length / (con.length + dif.length)) * 100 : 0,
-      ejec: con.filter((t) => t.pct > 0 && t.pct < 100).length, fin: con.filter((t) => t.pct >= 100).length,
+      // El diferido se mide en ACTIVIDADES del plan original (conDur las incluye); pesoDif es lo que pesan en el avance (por duración)
+      dif: dif.length, pctDif: con.length ? (dif.length / con.length) * 100 : 0, pesoDif: dur ? (durDif / dur) * 100 : 0,
+      ejec: vig.filter((t) => t.pct > 0 && t.pct < 100).length, fin: vig.filter((t) => t.pct >= 100).length,
       sinDur: act.filter((t) => conFase(t) && !(t.duracion > 0) && t.costo !== "descartado").length // con fase pero sin Duración: no cuentan (no se muestra, 11 dic)
     };
   }
@@ -398,9 +397,9 @@
   function avanceKpi(av) {
     const p = Math.max(0, Math.min(100, av.pct || 0)), r = 15.9155; // circunferencia = 100
     const reloj = `<svg class="reloj" viewBox="0 0 36 36" aria-hidden="true"><circle class="r-bg" cx="18" cy="18" r="${r}"/><circle class="r-fg" cx="18" cy="18" r="${r}" stroke-dasharray="${p.toFixed(2)} 100"/></svg>`;
-    const tipDif = av.dif ? `${rowT("Diferidas", plural(av.dif, "actividad", "actividades"))}<div class="tnote">El plan original tenía ${av.conDur + av.dif} actividades; ${av.dif} se difirieron y no se ejecutan en este dique, así que quedan fuera del avance. El ${pct(av.pct, 0)} es el avance de las ${av.conDur} vigentes.</div>` : "";
-    return `<div class="card kpi k-avance" ${tipAttr(`${rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
-      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizadas de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "actividad diferida", "actividades diferidas")} (${pct(av.pctDif, 0)} del plan global)</span>` : ""}` : '<span class="t-warn">sin actividades planificadas</span>'}</div></div></div>`;
+    const tipDif = av.dif ? `${rowT("Diferidas", av.dif)}<div class="tnote">El avance es sobre las ${av.conDur} actividades del plan original. Las diferidas no se ejecutan en este dique y cuentan como no ejecutadas: pesan ${pct(av.pesoDif, 0)} del avance.</div>` : "";
+    return `<div class="card kpi k-avance" ${tipAttr(`${rowT("En ejecución", av.ejec)}${rowT("Finalizados", av.fin)}${rowT("Por iniciar", av.conDur - av.ejec - av.fin - av.dif)}${tipDif}<div class="tnote">Ponderado por duración</div>`)}>
+      <div class="reloj-w">${reloj}<b>${pct(av.pct, 0)}</b></div><div style="min-width:0"><div class="lbl">Avance físico</div><div class="sub">${av.conDur ? `<span>${av.ejec} en ejecución</span><span>${av.fin} finalizadas de ${av.conDur}</span>${av.dif ? `<span class="t-dif">${plural(av.dif, "diferida", "diferidas")} · ${pct(av.pctDif, 0)} del plan</span>` : ""}` : '<span class="t-warn">sin actividades planificadas</span>'}</div></div></div>`;
   }
 
   // Centros de costo, desplegables por grupo y por centro (con sus trabajos de P1, P2 y P3)
@@ -605,7 +604,8 @@
   const conFase = (t) => !!t.fase && !/no aplica/i.test(t.fase);
   // Fases de ejecución: la columna "Fase" de P1, P2 y P3; las fechas salen del tablero Cronograma
   const FASES = [{ id: "pre", nombre: "Pre-dique" }, { id: "dique", nombre: "Dique" }, { id: "post", nombre: "Post-dique" }];
-  const faseId = (t) => (!conFase(t) ? null : /pre/i.test(t.fase) ? "pre" : /pos/i.test(t.fase) ? "post" : /dique/i.test(t.fase) ? "dique" : null);
+  //   Los diferidos eran de Post-dique: se quedan ahí para que las fases sumen el total del plan
+  const faseId = (t) => (!conFase(t) ? null : /pre/i.test(t.fase) ? "pre" : /pos|diferid/i.test(t.fase) ? "post" : /dique/i.test(t.fase) ? "dique" : null);
   const enFase = (f) => (t) => f === "todas" ? conFase(t) : faseId(t) === f;
   let FASE = "todas";
   try { FASE = localStorage.getItem("dique-fase") || "todas"; } catch (e) {}
@@ -617,7 +617,7 @@
   function fasesCard(M, grande) {
     const all = M.areas.flatMap((a) => a.trabajos);
     const barra = (v, cls = "") => `<div class="mini-av ${cls}"><span class="pbar"><i style="width:${Math.max(0, Math.min(100, v))}%"></i></span><b>${pct(v, 0)}</b></div>`;
-    const datos = (av) => `${plural(av.conDur, "planificada", "planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}`;
+    const datos = (av) => `${plural(av.conDur, "planificada", "planificadas")} · ${av.ejec} en ejecución · ${plural(av.fin, "finalizada", "finalizadas")}${av.dif ? ` · <span class="t-dif">${plural(av.dif, "diferida", "diferidas")}</span>` : ""}`;
     // Trabajos de la fase por área: primero los que están en ejecución, luego los finalizados y al final los por iniciar
     const orden = (t) => (t.pct > 0 && t.pct < 100 ? 0 : t.pct >= 100 ? 1 : 2);
     const lista = (ts) => M.areas.map((a) => {
