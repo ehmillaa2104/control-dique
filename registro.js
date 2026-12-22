@@ -22,6 +22,7 @@ window.DIQUE_REGISTRO = {
           { "txt": "Entre los tres salen US$ 21.000 del costo final esperado del proyecto. Quedan pendientes, no cancelados", "extra": "22 dic" }
         ] },
         { "zona": "Temas importantes", "items": [
+          { "txt": "Termina el post-dique. El superintendente confirma que los trabajos se acabaron y que el buque ya est\u00e1 cargado", "extra": "22 dic" },
           { "txt": "Tr\u00e1nsito del Canal programado para el 23 de diciembre: arribo a Gat\u00fan a las 16:47 y zarpe de Miraflores a las 23:57. Es un tr\u00e1nsito nocturno de unas siete horas", "extra": "23 dic \u00b7 programado" },
           { "txt": "El On Hire estimado pasa al 24 de diciembre. El charter arranca con el buque del lado Pac\u00edfico, y la salida de Miraflores cae tres minutos antes de la medianoche del 23", "extra": "22 dic" },
           { "txt": "Cuenta del astillero: siguen pendientes de pago US$ 76.988 del balance final, con el buque entregado desde el 12 de diciembre", "extra": "22 dic" },
