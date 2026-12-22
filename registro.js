@@ -26,7 +26,6 @@ window.DIQUE_REGISTRO = {
           { "txt": "Tr\u00e1nsito del Canal programado para el 23 de diciembre: arribo a Gat\u00fan a las 16:47 y zarpe de Miraflores a las 23:57. Es un tr\u00e1nsito nocturno de unas siete horas", "extra": "23 dic \u00b7 programado" },
           { "txt": "El On Hire estimado pasa al 24 de diciembre. El charter arranca con el buque del lado Pac\u00edfico, y la salida de Miraflores cae tres minutos antes de la medianoche del 23", "extra": "22 dic" },
           { "txt": "Cuenta del astillero liquidada: el saldo final del balance qued\u00f3 pagado en su totalidad y la cuenta con el astillero est\u00e1 en cero", "extra": "22 dic" },
-          { "txt": "El pago ya est\u00e1 sumado en el Pagado. Falta la actualizaci\u00f3n contable para que se refleje en el incurrido: al cargarla, el del astillero sube de US$ 590.000 a unos US$ 667.000 y el proyecto queda sin deuda con el astillero", "extra": "pendiente de cargar" },
           { "txt": "El andamio del bote salvavidas qued\u00f3 cargado con la cifra del balance del astillero, US$ 2.415", "extra": "22 dic" }
         ] }
       ],

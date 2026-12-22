@@ -5255,7 +5255,7 @@ window.DIQUE_MONDAY = {
      "aprobado": 766482,
      "proyectado": 666853,
      "po": null,
-     "incurrido": 590000,
+     "incurrido": 666988,
      "fin": "2026-12-15",
      "cc": [
       "13081201165"
@@ -6074,7 +6074,7 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 766482,
    "po": 0,
-   "incurrido": 590000,
+   "incurrido": 666988,
    "proyectado": 666853,
    "lineas": [
     "13098338054"
@@ -6082,7 +6082,8 @@ window.DIQUE_MONDAY = {
    "pos": [
     "13408538282",
     "13605810849",
-    "13774938189"
+    "13774938189",
+    "13858771855"
    ]
   },
   {
@@ -8043,6 +8044,25 @@ window.DIQUE_MONDAY = {
    ],
    "trabajos": [
     "13278839703"
+   ],
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "13858771855",
+   "nombre": "KELLY DIQUE · Seaforth Maritime — Saldo final dique seco (USD 76.988)",
+   "area": "",
+   "proveedor": "Seaforth Maritime",
+   "po": 0,
+   "incurrido": 76988,
+   "saldo": null,
+   "fecha": null,
+   "estatus": "",
+   "pago": "Pagado",
+   "cc": [
+    "13081201165"
+   ],
+   "trabajos": [
+    "13098338054"
    ],
    "actualizado": "2026-12-22"
   }
@@ -21835,49 +21855,14 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "88bbdec10ee2",
+ "_huella": "eea9f657a3ac",
  "cambiosLectura": [
   {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Pintura de la cubierta",
-   "campo": "Duración",
-   "antes": "—",
-   "ahora": "5"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Pintura de la cubierta",
-   "campo": "Fase",
-   "antes": "Post-dique",
-   "ahora": "Diferido"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Speed Log – Doppler",
-   "campo": "Duración",
-   "antes": "—",
-   "ahora": "1"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Speed Log – Doppler",
-   "campo": "Fase",
-   "antes": "Post-dique",
-   "ahora": "Diferido"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
-   "campo": "Duración",
-   "antes": "—",
-   "ahora": "2"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
-   "campo": "Fase",
-   "antes": "Post-dique",
-   "ahora": "Diferido"
+   "tablero": "P3. Técnico",
+   "trabajo": "Astillero",
+   "campo": "$ Incurrido",
+   "antes": "590000",
+   "ahora": "666988"
   }
  ],
  "observaciones": [
@@ -22300,6 +22285,10 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "aviso",
    "texto": "Contabilidad Kelly Trader · \"INT-3711 · Intermar Shipping · Saldo factura final agenciamiento Cartagena\": sin monto; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"KELLY DIQUE · Seaforth Maritime — Saldo final dique seco (USD 76.988)\": sin monto; no suma en los totales."
   },
   {
    "nivel": "info",

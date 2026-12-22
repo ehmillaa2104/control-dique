@@ -1446,7 +1446,7 @@
         "id": "lookup_mm7ym614",
         "type": "mirror",
         "text": null,
-        "display_value": "120000, 200000, 270000"
+        "display_value": "120000, 200000, 76988, 270000"
        }
       ],
       "subitems": [
@@ -6068,7 +6068,7 @@
         "id": "formula_mm7yyr9q",
         "type": "formula",
         "text": "",
-        "display_value": "590000"
+        "display_value": "666988"
        },
        {
         "id": "formula_mm7ydqr4",
@@ -6091,7 +6091,8 @@
         "linked_item_ids": [
          "13408538282",
          "13605810849",
-         "13774938189"
+         "13774938189",
+         "13858771855"
         ]
        }
       ],
@@ -13290,6 +13291,80 @@
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
         "text": "2026-12-22 21:26:46 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13858771855",
+      "name": "KELLY DIQUE · Seaforth Maritime — Saldo final dique seco (USD 76.988)",
+      "created_at": "2026-12-22T23:31:45Z",
+      "updated_at": "2026-12-22T23:31:45Z",
+      "group": {
+       "id": "group_mm34f03q",
+       "title": "PO Enlazadas"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Seaforth Maritime"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": [
+         "13081201165"
+        ]
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": [
+         "13098338054"
+        ]
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "76988"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": ""
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": "Pagado"
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-22 23:31:45 UTC"
        }
       ],
       "subitems": []
