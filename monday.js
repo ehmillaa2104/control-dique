@@ -5747,9 +5747,9 @@ window.DIQUE_MONDAY = {
      "preliminar": 16732.76,
      "enRevision": null,
      "aprobado": 16732.76,
-     "proyectado": 16732.76,
+     "proyectado": 18273.82,
      "po": null,
-     "incurrido": null,
+     "incurrido": 5168.56,
      "fin": "2026-12-15",
      "cc": [
       "13081177347"
@@ -5971,14 +5971,15 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 16732.76,
    "po": 0,
-   "incurrido": 13674.16,
-   "proyectado": 16732.76,
+   "incurrido": 18842.72,
+   "proyectado": 18273.82,
    "lineas": [
     "13278839703"
    ],
    "pos": [
     "13546729600",
-    "13774938191"
+    "13774938191",
+    "13857718922"
    ]
   },
   {
@@ -8025,6 +8026,25 @@ window.DIQUE_MONDAY = {
     "13346969104"
    ],
    "actualizado": "2026-11-20"
+  },
+  {
+   "id": "13857718922",
+   "nombre": "INT-3711 · Intermar Shipping · Saldo factura final agenciamiento Cartagena",
+   "area": "Tecnico",
+   "proveedor": "Intermar Shipping SAS",
+   "po": 0,
+   "incurrido": 5168.56,
+   "saldo": null,
+   "fecha": "2026-12-21",
+   "estatus": "",
+   "pago": "Pendiente de Pago",
+   "cc": [
+    "13081177347"
+   ],
+   "trabajos": [
+    "13278839703"
+   ],
+   "actualizado": "2026-12-22"
   }
  ],
  "cambios": [
@@ -21815,63 +21835,21 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "c5689a1f4949",
+ "_huella": "2b61f065544c",
  "cambiosLectura": [
   {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Entrada y salida de Muelle",
-   "campo": "$ Incurrido",
-   "antes": "—",
-   "ahora": "13914.16"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Entrada y Salida de muelle/Carga de Materiales",
-   "campo": "$ Incurrido",
-   "antes": "14105.06",
-   "ahora": "67525.29"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales cubierta",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales cubierta",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-22"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Materiales cubierta",
-   "campo": "$ Incurrido",
-   "antes": "5900",
-   "ahora": "683.5"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Reparaciones en cubierta (aceros y soldadura)",
-   "campo": "Estado",
-   "antes": "25%",
-   "ahora": "50%"
-  },
-  {
-   "tablero": "P2. Cubierta",
-   "trabajo": "Reparacion de Tanques de Lastre",
-   "campo": "nuevo",
-   "antes": "",
-   "ahora": ""
+   "tablero": "P3. Técnico",
+   "trabajo": "Agenciamiento",
+   "campo": "$ Proyectado",
+   "antes": "16732.76",
+   "ahora": "18273.82"
   },
   {
    "tablero": "P3. Técnico",
    "trabajo": "Agenciamiento",
    "campo": "$ Incurrido",
-   "antes": "13145.26",
-   "ahora": "—"
+   "antes": "—",
+   "ahora": "5168.56"
   }
  ],
  "observaciones": [
@@ -22290,6 +22268,10 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "aviso",
    "texto": "Contabilidad Kelly Trader · \"BAC T/CR 2026 · BAC International — Boleto aéreo a Cartagena\": sin monto; no suma en los totales."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Contabilidad Kelly Trader · \"INT-3711 · Intermar Shipping · Saldo factura final agenciamiento Cartagena\": sin monto; no suma en los totales."
   },
   {
    "nivel": "info",

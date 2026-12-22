@@ -2771,7 +2771,7 @@
       "id": "13278839703",
       "name": "Agenciamiento",
       "created_at": "2026-10-13T16:49:09Z",
-      "updated_at": "2026-12-22T13:42:39Z",
+      "updated_at": "2026-12-22T21:29:29Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2823,7 +2823,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-22 13:42:39 UTC"
+        "text": "2026-12-22 21:29:29 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -2838,7 +2838,7 @@
        {
         "id": "numeric_mm7y6h6f",
         "type": "numbers",
-        "text": "16732.76"
+        "text": "18273.82"
        },
        {
         "id": "date_mm7yw7ca",
@@ -2855,7 +2855,7 @@
         "id": "lookup_mm7ym614",
         "type": "mirror",
         "text": null,
-        "display_value": ""
+        "display_value": "5168.56"
        }
       ],
       "subitems": []
@@ -5705,13 +5705,13 @@
         "id": "formula_mm7yyr9q",
         "type": "formula",
         "text": "",
-        "display_value": "13674.16"
+        "display_value": "18842.72"
        },
        {
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "16732.76"
+        "display_value": "18273.82"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5727,7 +5727,8 @@
         "text": null,
         "linked_item_ids": [
          "13546729600",
-         "13774938191"
+         "13774938191",
+         "13857718922"
         ]
        }
       ],
@@ -13215,6 +13216,80 @@
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
         "text": "2026-11-20 19:46:26 UTC"
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13857718922",
+      "name": "INT-3711 · Intermar Shipping · Saldo factura final agenciamiento Cartagena",
+      "created_at": "2026-12-22T21:26:15Z",
+      "updated_at": "2026-12-22T21:26:46Z",
+      "group": {
+       "id": "group_mm34f03q",
+       "title": "PO Enlazadas"
+      },
+      "column_values": [
+       {
+        "id": "dropdown_mm334y96",
+        "type": "dropdown",
+        "text": "Tecnico"
+       },
+       {
+        "id": "text_mm2p9mx7",
+        "type": "text",
+        "text": "Intermar Shipping SAS"
+       },
+       {
+        "id": "board_relation_mm7yq0et",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": [
+         "13081177347"
+        ]
+       },
+       {
+        "id": "board_relation_mm7y2fcq",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": [
+         "13278839703"
+        ]
+       },
+       {
+        "id": "numeric_mm2pfpzs",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm322fqy",
+        "type": "numbers",
+        "text": "5168.56"
+       },
+       {
+        "id": "numeric_mm39rhnj",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "date_mm2ptpmb",
+        "type": "date",
+        "text": "2026-12-21"
+       },
+       {
+        "id": "dropdown_mm328rrg",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm32ajy1",
+        "type": "status",
+        "text": "Pendiente de Pago"
+       },
+       {
+        "id": "pulse_updated_mm3j8vr0",
+        "type": "last_updated",
+        "text": "2026-12-22 21:26:46 UTC"
        }
       ],
       "subitems": []
