@@ -3958,9 +3958,9 @@
      },
      {
       "id": "13098306630",
-      "name": "Pintura de la cubierta",
+      "name": "DIFERIDO · Pintura de la cubierta",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-11-17T14:47:03Z",
+      "updated_at": "2026-12-22T21:59:40Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -4012,7 +4012,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-11-17 14:47:03 UTC"
+        "text": "2026-12-22 21:59:40 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4027,7 +4027,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "15000"
+        "text": "0"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -4516,9 +4516,9 @@
      },
      {
       "id": "13212064416",
-      "name": "Speed Log – Doppler",
+      "name": "DIFERIDO · Speed Log – Doppler",
       "created_at": "2026-10-05T20:44:47Z",
-      "updated_at": "2026-11-20T15:35:28Z",
+      "updated_at": "2026-12-22T21:59:40Z",
       "group": {
        "id": "group_mm7d9fb0",
        "title": "Seguridad"
@@ -4570,7 +4570,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-11-20 15:35:28 UTC"
+        "text": "2026-12-22 21:59:40 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4585,7 +4585,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": "6000"
+        "text": "0"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -4609,9 +4609,9 @@
      },
      {
       "id": "13315637430",
-      "name": "Compás Magnético – Esfera Kelvin",
+      "name": "DIFERIDO · Compás Magnético – Esfera Kelvin",
       "created_at": "2026-10-16T21:23:14Z",
-      "updated_at": "2026-11-20T15:35:37Z",
+      "updated_at": "2026-12-22T21:59:41Z",
       "group": {
        "id": "group_mm7d9fb0",
        "title": "Seguridad"
@@ -4663,7 +4663,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-11-20 15:35:37 UTC"
+        "text": "2026-12-22 21:59:41 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -4678,7 +4678,7 @@
        {
         "id": "numeric_mm7yw4b3",
         "type": "numbers",
-        "text": ""
+        "text": "0"
        },
        {
         "id": "numeric_mm7y9sbv",
@@ -5633,7 +5633,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "34118.21"
+        "display_value": "28118.21"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -6621,7 +6621,7 @@
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "15000"
+        "display_value": "0"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -31362,7 +31362,7 @@
       "id": "13095528126",
       "name": "POST-DIQUE  (Ejecución)",
       "created_at": "2026-09-21T16:11:12Z",
-      "updated_at": "2026-12-18T22:09:13Z",
+      "updated_at": "2026-12-22T22:01:22Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -31371,7 +31371,7 @@
        {
         "id": "color_mm6v6vf2",
         "type": "status",
-        "text": "En curso"
+        "text": "Listo"
        },
        {
         "id": "numeric_mm6zgcqw",
@@ -31397,7 +31397,7 @@
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-18 22:09:13 UTC"
+        "text": "2026-12-22 22:01:22 UTC"
        }
       ],
       "subitems": []
@@ -31406,7 +31406,7 @@
       "id": "13799392930",
       "name": "Tránsito del Canal",
       "created_at": "2026-12-15T20:09:36Z",
-      "updated_at": "2026-12-17T15:08:44Z",
+      "updated_at": "2026-12-22T21:58:25Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -31420,12 +31420,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "2"
+        "text": "1"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-21 - 2026-12-22"
+        "text": "2026-12-23 - 2026-12-23"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -31436,12 +31436,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "21"
+        "display_value": "22"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-17 15:08:44 UTC"
+        "text": "2026-12-22 21:58:25 UTC"
        }
       ],
       "subitems": []
@@ -31450,7 +31450,7 @@
       "id": "13095528127",
       "name": "On Hire (Estimado)",
       "created_at": "2026-09-21T16:11:13Z",
-      "updated_at": "2026-12-17T14:45:51Z",
+      "updated_at": "2026-12-22T21:58:39Z",
       "group": {
        "id": "group_mm7d8a03",
        "title": "Post Dique"
@@ -31464,12 +31464,12 @@
        {
         "id": "numeric_mm6zgcqw",
         "type": "numbers",
-        "text": "0"
+        "text": "1"
        },
        {
         "id": "timerange_mm78kjs",
         "type": "timeline",
-        "text": "2026-12-22 - 2026-12-22"
+        "text": "2026-12-24 - 2026-12-24"
        },
        {
         "id": "timerange_mm7yfj5p",
@@ -31480,12 +31480,12 @@
         "id": "formula_mm7ygv4s",
         "type": "formula",
         "text": "",
-        "display_value": "21"
+        "display_value": "23"
        },
        {
         "id": "pulse_updated_mm7gn7r8",
         "type": "last_updated",
-        "text": "2026-12-17 14:45:51 UTC"
+        "text": "2026-12-22 21:58:39 UTC"
        }
       ],
       "subitems": []
