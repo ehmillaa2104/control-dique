@@ -198,7 +198,7 @@ window.DIQUE_MONDAY = {
    "id": "13095528126",
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
-   "estado": "En curso",
+   "estado": "Listo",
    "duracion": 6,
    "base": [
     "2026-11-25",
@@ -209,41 +209,41 @@ window.DIQUE_MONDAY = {
     "2026-12-20"
    ],
    "diferencia": 20,
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13799392930",
    "grupo": "Post Dique",
    "nombre": "Tránsito del Canal",
    "estado": "No Iniciado",
-   "duracion": 2,
+   "duracion": 1,
    "base": [
     "2026-11-30",
     "2026-12-01"
    ],
    "real": [
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-23",
+    "2026-12-23"
    ],
-   "diferencia": 21,
-   "actualizado": "2026-12-17"
+   "diferencia": 22,
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13095528127",
    "grupo": "Post Dique",
    "nombre": "On Hire (Estimado)",
    "estado": "No Iniciado",
-   "duracion": 0,
+   "duracion": 1,
    "base": [
     "2026-12-01",
     "2026-12-01"
    ],
    "real": [
-    "2026-12-22",
-    "2026-12-22"
+    "2026-12-24",
+    "2026-12-24"
    ],
-   "diferencia": 21,
-   "actualizado": "2026-12-17"
+   "diferencia": 23,
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13095528128",
@@ -4808,7 +4808,7 @@ window.DIQUE_MONDAY = {
     },
     {
      "id": "13098306630",
-     "nombre": "Pintura de la cubierta",
+     "nombre": "DIFERIDO · Pintura de la cubierta",
      "grupo": "Cubierta",
      "fase": "Post-dique",
      "estado": "0%",
@@ -4821,14 +4821,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 15000,
      "enRevision": null,
      "aprobado": 15000,
-     "proyectado": 15000,
+     "proyectado": 0,
      "po": null,
      "incurrido": null,
      "fin": null,
      "cc": [
       "13081177133"
      ],
-     "actualizado": "2026-11-17",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -4958,7 +4958,7 @@ window.DIQUE_MONDAY = {
     },
     {
      "id": "13212064416",
-     "nombre": "Speed Log – Doppler",
+     "nombre": "DIFERIDO · Speed Log – Doppler",
      "grupo": "Seguridad",
      "fase": "Post-dique",
      "estado": "0%",
@@ -4971,19 +4971,19 @@ window.DIQUE_MONDAY = {
      "preliminar": 6000,
      "enRevision": null,
      "aprobado": 6000,
-     "proyectado": 6000,
+     "proyectado": 0,
      "po": null,
      "incurrido": null,
      "fin": null,
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
      "id": "13315637430",
-     "nombre": "Compás Magnético – Esfera Kelvin",
+     "nombre": "DIFERIDO · Compás Magnético – Esfera Kelvin",
      "grupo": "Seguridad",
      "fase": "Post-dique",
      "estado": "0%",
@@ -4996,14 +4996,14 @@ window.DIQUE_MONDAY = {
      "preliminar": 2500,
      "enRevision": null,
      "aprobado": null,
-     "proyectado": null,
+     "proyectado": 0,
      "po": null,
      "incurrido": null,
      "fin": null,
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-11-20",
+     "actualizado": "2026-12-22",
      "costo": "descartado"
     },
     {
@@ -5946,7 +5946,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 26000,
    "po": 0,
    "incurrido": 683.5,
-   "proyectado": 34118.21,
+   "proyectado": 28118.21,
    "lineas": [
     "13098338467",
     "13212064635",
@@ -6362,7 +6362,7 @@ window.DIQUE_MONDAY = {
    "aprobado": 15000,
    "po": 0,
    "incurrido": 0,
-   "proyectado": 15000,
+   "proyectado": 0,
    "lineas": [
     "13098306630"
    ],
@@ -21835,21 +21835,77 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "2b61f065544c",
+ "_huella": "ce98fe13597d",
  "cambiosLectura": [
   {
-   "tablero": "P3. Técnico",
-   "trabajo": "Agenciamiento",
-   "campo": "$ Proyectado",
-   "antes": "16732.76",
-   "ahora": "18273.82"
+   "tablero": "Cronograma",
+   "trabajo": "POST-DIQUE (Ejecución)",
+   "campo": "Estado",
+   "antes": "En curso",
+   "ahora": "Listo"
   },
   {
-   "tablero": "P3. Técnico",
-   "trabajo": "Agenciamiento",
-   "campo": "$ Incurrido",
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Fecha Real",
+   "antes": "2026-12-21 a 2026-12-22",
+   "ahora": "2026-12-23 a 2026-12-23"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Diferencia",
+   "antes": "21",
+   "ahora": "22"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "Tránsito del Canal",
+   "campo": "Duración",
+   "antes": "2",
+   "ahora": "1"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Fecha Real",
+   "antes": "2026-12-22 a 2026-12-22",
+   "ahora": "2026-12-24 a 2026-12-24"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Diferencia",
+   "antes": "21",
+   "ahora": "23"
+  },
+  {
+   "tablero": "Cronograma",
+   "trabajo": "On Hire (Estimado)",
+   "campo": "Duración",
+   "antes": "0",
+   "ahora": "1"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Pintura de la cubierta",
+   "campo": "$ Proyectado",
+   "antes": "15000",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Speed Log – Doppler",
+   "campo": "$ Proyectado",
+   "antes": "6000",
+   "ahora": "0"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
+   "campo": "$ Proyectado",
    "antes": "—",
-   "ahora": "5168.56"
+   "ahora": "0"
   }
  ],
  "observaciones": [
@@ -21864,6 +21920,10 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "info",
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
+  },
+  {
+   "nivel": "aviso",
+   "texto": "Cronograma: entre 2026-12-21 y 2026-12-22 no hay ninguna actividad cargada (hueco de 2 días)."
   },
   {
    "nivel": "info",
@@ -21887,7 +21947,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 3 trabajo(s) descartado(s), en el preliminar por US$ 11,500 (se pidieron, no se aprobaron): Compás Magnético – Esfera Kelvin, Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida., Bote Salvavidas – Alquiler andamio para Mantenimiento."
+   "texto": "P2. Cubierta: 3 trabajo(s) descartado(s), en el preliminar por US$ 11,500 (se pidieron, no se aprobaron): DIFERIDO · Compás Magnético – Esfera Kelvin, Bote Salvavidas – Reforzar el Sistema Davit mantenga seguro el Bote de caida., Bote Salvavidas – Alquiler andamio para Mantenimiento."
   },
   {
    "nivel": "info",
