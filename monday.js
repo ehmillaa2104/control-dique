@@ -8069,19 +8069,6 @@ window.DIQUE_MONDAY = {
  ],
  "cambios": [
   {
-   "id": "13847450391",
-   "nombre": "Elemento nuevo",
-   "creado": "2026-12-21",
-   "tipo": "",
-   "costo": null,
-   "dias": null,
-   "estado": "Solicitado",
-   "aprobado": null,
-   "cc": "",
-   "actividades": [],
-   "actualizado": "2026-12-21"
-  },
-  {
    "id": "13847429807",
    "nombre": "Reparacion de Tanques de Lastre",
    "creado": "2026-12-21",
@@ -21855,65 +21842,8 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "31aa16cf326e",
- "cambiosLectura": [
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de sentina del bow thruster — reemplazo por eléctrica",
-   "campo": "Estado",
-   "antes": "93%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de sentina del bow thruster — reemplazo por eléctrica",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-23"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de sentina de sala de máquinas — reemplazo por mayor caudal",
-   "campo": "Estado",
-   "antes": "93%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Bomba de sentina de sala de máquinas — reemplazo por mayor caudal",
-   "campo": "Fecha Fin",
-   "antes": "—",
-   "ahora": "2026-12-23"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Panel contra incendio",
-   "campo": "Estado",
-   "antes": "0%",
-   "ahora": "Diferido"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Winche de proa estribor — motor hidráulico sin fuerza",
-   "campo": "Estado",
-   "antes": "75%",
-   "ahora": "100%"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Winche de proa estribor — motor hidráulico sin fuerza",
-   "campo": "Fecha Fin",
-   "antes": "2026-12-02",
-   "ahora": "2026-12-23"
-  },
-  {
-   "tablero": "P1. Ingeniería",
-   "trabajo": "Línea de overflow hacia el sludge tank",
-   "campo": "Estado",
-   "antes": "0%",
-   "ahora": "Diferido"
-  }
- ],
+ "_huella": "c61c877f67a0",
+ "cambiosLectura": [],
  "observaciones": [
   {
    "nivel": "aviso",
