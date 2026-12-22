@@ -158,7 +158,7 @@ window.DIQUE_MONDAY = {
     "2026-12-12"
    ],
    "diferencia": 26,
-   "actualizado": "2026-12-15"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13095528125",
@@ -199,16 +199,16 @@ window.DIQUE_MONDAY = {
    "grupo": "Post Dique",
    "nombre": "POST-DIQUE (Ejecución)",
    "estado": "Listo",
-   "duracion": 6,
+   "duracion": 8,
    "base": [
     "2026-11-25",
     "2026-11-30"
    ],
    "real": [
     "2026-12-15",
-    "2026-12-20"
+    "2026-12-22"
    ],
-   "diferencia": 20,
+   "diferencia": 22,
    "actualizado": "2026-12-22"
   },
   {
@@ -4814,7 +4814,7 @@ window.DIQUE_MONDAY = {
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": 5,
+     "duracion": null,
      "tipo": "Mejora",
      "aprobacion": "Aprobado Dirección",
      "proveedor": "",
@@ -4964,7 +4964,7 @@ window.DIQUE_MONDAY = {
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": 1,
+     "duracion": null,
      "tipo": "Mandatorio",
      "aprobacion": "Aprobado Dirección",
      "proveedor": "",
@@ -4989,7 +4989,7 @@ window.DIQUE_MONDAY = {
      "estado": "0%",
      "pct": 0,
      "cancelado": false,
-     "duracion": 2,
+     "duracion": null,
      "tipo": "Mandatorio",
      "aprobacion": "Descartado",
      "proveedor": "",
@@ -5061,8 +5061,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Materiales seguridad",
      "grupo": "Seguridad",
      "fase": "Dique",
-     "estado": "0%",
-     "pct": 0,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": null,
      "tipo": "",
@@ -5074,11 +5074,11 @@ window.DIQUE_MONDAY = {
      "proyectado": 79.18,
      "po": null,
      "incurrido": 79.18,
-     "fin": null,
+     "fin": "2026-12-22",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-22",
      "costo": ""
     }
    ]
@@ -5260,7 +5260,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081201165"
      ],
-     "actualizado": "2026-12-15",
+     "actualizado": "2026-12-22",
      "costo": "aprobado",
      "pctEstado": 100,
      "avanceDe": "subelementos",
@@ -8883,8 +8883,8 @@ window.DIQUE_MONDAY = {
   },
   "cubierta": {
    "lineas": 20,
-   "conDuracion": 16,
-   "duracion": 41,
+   "conDuracion": 13,
+   "duracion": 33,
    "avanceDias": 32.5
   },
   "tecnico": {
@@ -8895,8 +8895,8 @@ window.DIQUE_MONDAY = {
   },
   "total": {
    "lineas": 201,
-   "conDuracion": 56,
-   "duracion": 117,
+   "conDuracion": 53,
+   "duracion": 109,
    "avanceDias": 106.03999999999999
   }
  },
@@ -21629,7 +21629,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "fecha": "2026-12-22",
-   "avance": 90.63,
+   "avance": 97.28,
    "pct": {
     "13256760608": 100,
     "13256760158": 100,
@@ -21822,7 +21822,7 @@ window.DIQUE_MONDAY = {
     "13315637430": 0,
     "13315624518": 100,
     "13315624594": 100,
-    "13315655864": 0,
+    "13315655864": 100,
     "13098327907": 100,
     "13098326970": 100,
     "13098333423": 0,
@@ -21835,77 +21835,63 @@ window.DIQUE_MONDAY = {
    }
   }
  ],
- "_huella": "ce98fe13597d",
+ "_huella": "7193ed25ee3f",
  "cambiosLectura": [
   {
    "tablero": "Cronograma",
    "trabajo": "POST-DIQUE (Ejecución)",
-   "campo": "Estado",
-   "antes": "En curso",
-   "ahora": "Listo"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "Tránsito del Canal",
    "campo": "Fecha Real",
-   "antes": "2026-12-21 a 2026-12-22",
-   "ahora": "2026-12-23 a 2026-12-23"
+   "antes": "2026-12-15 a 2026-12-20",
+   "ahora": "2026-12-15 a 2026-12-22"
   },
   {
    "tablero": "Cronograma",
-   "trabajo": "Tránsito del Canal",
+   "trabajo": "POST-DIQUE (Ejecución)",
    "campo": "Diferencia",
-   "antes": "21",
+   "antes": "20",
    "ahora": "22"
   },
   {
    "tablero": "Cronograma",
-   "trabajo": "Tránsito del Canal",
+   "trabajo": "POST-DIQUE (Ejecución)",
    "campo": "Duración",
-   "antes": "2",
-   "ahora": "1"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Fecha Real",
-   "antes": "2026-12-22 a 2026-12-22",
-   "ahora": "2026-12-24 a 2026-12-24"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Diferencia",
-   "antes": "21",
-   "ahora": "23"
-  },
-  {
-   "tablero": "Cronograma",
-   "trabajo": "On Hire (Estimado)",
-   "campo": "Duración",
-   "antes": "0",
-   "ahora": "1"
+   "antes": "6",
+   "ahora": "8"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Pintura de la cubierta",
-   "campo": "$ Proyectado",
-   "antes": "15000",
-   "ahora": "0"
+   "campo": "Duración",
+   "antes": "5",
+   "ahora": "—"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Speed Log – Doppler",
-   "campo": "$ Proyectado",
-   "antes": "6000",
-   "ahora": "0"
+   "campo": "Duración",
+   "antes": "1",
+   "ahora": "—"
   },
   {
    "tablero": "P2. Cubierta",
    "trabajo": "DIFERIDO · Compás Magnético – Esfera Kelvin",
-   "campo": "$ Proyectado",
+   "campo": "Duración",
+   "antes": "2",
+   "ahora": "—"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Materiales seguridad",
+   "campo": "Estado",
+   "antes": "0%",
+   "ahora": "100%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Materiales seguridad",
+   "campo": "Fecha Fin",
    "antes": "—",
-   "ahora": "0"
+   "ahora": "2026-12-22"
   }
  ],
  "observaciones": [
@@ -21920,10 +21906,6 @@ window.DIQUE_MONDAY = {
   {
    "nivel": "info",
    "texto": "Cronograma · \"Presentación de Informe Final\": sin Fecha Real; no se dibuja."
-  },
-  {
-   "nivel": "aviso",
-   "texto": "Cronograma: entre 2026-12-21 y 2026-12-22 no hay ninguna actividad cargada (hueco de 2 días)."
   },
   {
    "nivel": "info",
@@ -21951,11 +21933,11 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 16 trabajo(s) planificado(s) · 1 en ejecución · 12 finalizado(s) · 3 por iniciar."
+   "texto": "P2. Cubierta: 13 trabajo(s) planificado(s) · 1 en ejecución · 12 finalizado(s) · 0 por iniciar."
   },
   {
    "nivel": "aviso",
-   "texto": "P2. Cubierta: 1 trabajo(s) con fase pero sin Duración; no cuentan en el avance: Materiales seguridad."
+   "texto": "P2. Cubierta: 3 trabajo(s) con fase pero sin Duración; no cuentan en el avance: DIFERIDO · Pintura de la cubierta, DIFERIDO · Speed Log – Doppler, Materiales seguridad."
   },
   {
    "nivel": "info",
