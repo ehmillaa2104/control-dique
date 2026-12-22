@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-21",
+ "extraido": "2026-12-22",
  "boards": [
   {
    "id": "18435454602",
@@ -2771,7 +2771,7 @@
       "id": "13278839703",
       "name": "Agenciamiento",
       "created_at": "2026-10-13T16:49:09Z",
-      "updated_at": "2026-12-15T20:54:58Z",
+      "updated_at": "2026-12-22T13:42:39Z",
       "group": {
        "id": "group_mm7dsvgg",
        "title": "Técnico"
@@ -2823,7 +2823,7 @@
        {
         "id": "pulse_updated_mm7ge32a",
         "type": "last_updated",
-        "text": "2026-12-15 20:54:58 UTC"
+        "text": "2026-12-22 13:42:39 UTC"
        },
        {
         "id": "color_mm7vv5nh",
@@ -2855,7 +2855,7 @@
         "id": "lookup_mm7ym614",
         "type": "mirror",
         "text": null,
-        "display_value": "13145.26"
+        "display_value": ""
        }
       ],
       "subitems": []
@@ -3109,6 +3109,11 @@
      "id": "file_mm8j9p2t",
      "title": "Archivo",
      "type": "file"
+    },
+    {
+     "id": "timerange_mma91w74",
+     "title": "Cronograma",
+     "type": "timeline"
     }
    ],
    "items_page": {
@@ -3196,7 +3201,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "35914.18, 7341.05, 650"
+        "display_value": "0, 35914.18, 7341.05, 650"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3475,7 +3480,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": ""
+        "display_value": "240, 528.90, 13145.26"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3583,7 +3588,7 @@
       "id": "13127948545",
       "name": "Entrada y Salida de muelle/Carga de Materiales",
       "created_at": "2026-09-24T17:01:58Z",
-      "updated_at": "2026-12-07T21:11:23Z",
+      "updated_at": "2026-12-22T13:40:22Z",
       "group": {
        "id": "group_mm7d9efe",
        "title": "Operaciones"
@@ -3635,7 +3640,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-07 21:11:23 UTC"
+        "text": "2026-12-22 13:40:22 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3661,7 +3666,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "1110, 1990, 9602.56, 650, 425, 327.5"
+        "display_value": "1110, 1990, 9602.56, 650, 425, 327.5, 35914.18, 7341.05, 3317.00, 6848.00"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3769,7 +3774,7 @@
       "id": "13098338467",
       "name": "Materiales cubierta",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-12-07T20:22:18Z",
+      "updated_at": "2026-12-22T13:27:55Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -3821,17 +3826,17 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-12-07 20:22:18 UTC"
+        "text": "2026-12-22 13:27:55 UTC"
        },
        {
         "id": "date_mm7ya280",
         "type": "date",
-        "text": ""
+        "text": "2026-12-22"
        },
        {
         "id": "color_mm7y4j97",
         "type": "status",
-        "text": "25%"
+        "text": "100%"
        },
        {
         "id": "numeric_mm7yw4b3",
@@ -3847,7 +3852,7 @@
         "id": "lookup_mm7ybkjg",
         "type": "mirror",
         "text": null,
-        "display_value": "5900"
+        "display_value": "683.5"
        },
        {
         "id": "lookup_mm7y2awx",
@@ -3862,7 +3867,7 @@
       "id": "13098367009",
       "name": "Reparaciones en cubierta (aceros y soldadura)",
       "created_at": "2026-09-21T19:58:41Z",
-      "updated_at": "2026-10-23T21:02:54Z",
+      "updated_at": "2026-12-22T13:44:51Z",
       "group": {
        "id": "group_mm7de9k1",
        "title": "Cubierta"
@@ -3914,7 +3919,7 @@
        {
         "id": "pulse_updated_mm7ga065",
         "type": "last_updated",
-        "text": "2026-10-23 21:02:54 UTC"
+        "text": "2026-12-22 13:44:51 UTC"
        },
        {
         "id": "date_mm7ya280",
@@ -3924,7 +3929,7 @@
        {
         "id": "color_mm7y4j97",
         "type": "status",
-        "text": "25%"
+        "text": "50%"
        },
        {
         "id": "numeric_mm7yw4b3",
@@ -4121,6 +4126,99 @@
         "id": "numeric_mm7y9sbv",
         "type": "numbers",
         "text": ""
+       },
+       {
+        "id": "lookup_mm7ybkjg",
+        "type": "mirror",
+        "text": null,
+        "display_value": ""
+       },
+       {
+        "id": "lookup_mm7y2awx",
+        "type": "mirror",
+        "text": null,
+        "display_value": ""
+       }
+      ],
+      "subitems": []
+     },
+     {
+      "id": "13852975674",
+      "name": "Reparacion de Tanques de Lastre",
+      "created_at": "2026-12-22T13:17:58Z",
+      "updated_at": "2026-12-22T13:45:47Z",
+      "group": {
+       "id": "group_mm7de9k1",
+       "title": "Cubierta"
+      },
+      "column_values": [
+       {
+        "id": "color_mm6wsp0z",
+        "type": "status",
+        "text": "Post-dique"
+       },
+       {
+        "id": "dropdown_mm70s99n",
+        "type": "dropdown",
+        "text": null
+       },
+       {
+        "id": "color_mm781mjk",
+        "type": "status",
+        "text": "Correctivo"
+       },
+       {
+        "id": "numeric_mm6vjdrd",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "numeric_mm78kpas",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "color_mm6v621m",
+        "type": "status",
+        "text": "Pendiente"
+       },
+       {
+        "id": "numeric_mm78s0hd",
+        "type": "numbers",
+        "text": ""
+       },
+       {
+        "id": "board_relation_mm7am925",
+        "type": "board_relation",
+        "text": null,
+        "linked_item_ids": [
+         "13081208091"
+        ]
+       },
+       {
+        "id": "pulse_updated_mm7ga065",
+        "type": "last_updated",
+        "text": "2026-12-22 13:45:47 UTC"
+       },
+       {
+        "id": "date_mm7ya280",
+        "type": "date",
+        "text": "2026-12-22"
+       },
+       {
+        "id": "color_mm7y4j97",
+        "type": "status",
+        "text": "100%"
+       },
+       {
+        "id": "numeric_mm7yw4b3",
+        "type": "numbers",
+        "text": "5274.03"
+       },
+       {
+        "id": "numeric_mm7y9sbv",
+        "type": "numbers",
+        "text": "2"
        },
        {
         "id": "lookup_mm7ybkjg",
@@ -5490,7 +5588,7 @@
       "id": "13081208091",
       "name": "1.5 · Mat Cubierta/Seguridad",
       "created_at": "2026-09-18T16:38:44Z",
-      "updated_at": "2026-11-03T18:19:03Z",
+      "updated_at": "2026-12-22T13:44:16Z",
       "group": {
        "id": "topics",
        "title": "1"
@@ -5529,13 +5627,13 @@
         "id": "formula_mm7yyr9q",
         "type": "formula",
         "text": "",
-        "display_value": "6583.5"
+        "display_value": "683.5"
        },
        {
         "id": "formula_mm7ydqr4",
         "type": "formula",
         "text": "",
-        "display_value": "28844.18"
+        "display_value": "34118.21"
        },
        {
         "id": "board_relation_mm7a4ck0",
@@ -5549,7 +5647,8 @@
          "13315624594",
          "13315655864",
          "13315624518",
-         "13315637430"
+         "13315637430",
+         "13852975674"
         ]
        },
        {
@@ -5557,8 +5656,7 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13408556069",
-         "13774938192"
+         "13408556069"
         ]
        }
       ],
@@ -5773,7 +5871,7 @@
       "id": "13081177348",
       "name": "2.1.4 · Estadía/viáticos",
       "created_at": "2026-09-18T16:38:44Z",
-      "updated_at": "2026-10-19T13:59:22Z",
+      "updated_at": "2026-12-22T13:37:16Z",
       "group": {
        "id": "group_mm7as2wg",
        "title": "2.1"
@@ -5841,7 +5939,6 @@
          "13408514151",
          "13408536607",
          "13408515314",
-         "13346547714",
          "13408567193",
          "13546729766",
          "13546729767",
@@ -5854,7 +5951,8 @@
          "13774944838",
          "13774944839",
          "13774944841",
-         "13774948189"
+         "13774948189",
+         "13346547714"
         ]
        }
       ],
@@ -6847,7 +6945,7 @@
       "id": "13346547714",
       "name": "ACH26/1053 · Jorge Cáceres — Recarga de teléfono satelital",
       "created_at": "2026-10-21T14:22:34Z",
-      "updated_at": "2026-11-03T18:19:02Z",
+      "updated_at": "2026-12-22T13:37:55Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -6856,7 +6954,7 @@
        {
         "id": "dropdown_mm334y96",
         "type": "dropdown",
-        "text": null
+        "text": "Cubierta"
        },
        {
         "id": "text_mm2p9mx7",
@@ -6875,7 +6973,9 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13098328358"
+        ]
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -6910,7 +7010,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-03 18:19:02 UTC"
+        "text": "2026-12-22 13:37:55 UTC"
        }
       ],
       "subitems": []
@@ -7283,7 +7383,7 @@
       "id": "13408556069",
       "name": "58135 · Ferretería Industrial — Platinas, lámina lisa, ángulo y tubos redondos",
       "created_at": "2026-10-28T16:55:00Z",
-      "updated_at": "2026-11-03T18:19:03Z",
+      "updated_at": "2026-12-22T13:38:41Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7311,7 +7411,9 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13098338467"
+        ]
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -7346,7 +7448,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-03 18:19:03 UTC"
+        "text": "2026-12-22 13:38:41 UTC"
        }
       ],
       "subitems": []
@@ -7725,7 +7827,7 @@
       "id": "13546729529",
       "name": "0110 · Green Harbor — Limpieza de tanques de carga y slop",
       "created_at": "2026-11-13T18:47:05Z",
-      "updated_at": "2026-12-07T20:35:55Z",
+      "updated_at": "2026-12-22T13:39:23Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7754,7 +7856,8 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327837"
+         "13098327837",
+         "13127948545"
         ]
        },
        {
@@ -7790,7 +7893,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-07 20:35:55 UTC"
+        "text": "2026-12-22 13:39:23 UTC"
        }
       ],
       "subitems": []
@@ -7799,7 +7902,7 @@
       "id": "13546729597",
       "name": "0111 · Green Harbor — Limpieza de tanques, saldo",
       "created_at": "2026-11-13T18:47:06Z",
-      "updated_at": "2026-12-07T20:35:55Z",
+      "updated_at": "2026-12-22T13:39:23Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7828,7 +7931,8 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327837"
+         "13098327837",
+         "13127948545"
         ]
        },
        {
@@ -7864,7 +7968,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-07 20:35:55 UTC"
+        "text": "2026-12-22 13:39:23 UTC"
        }
       ],
       "subitems": []
@@ -7873,7 +7977,7 @@
       "id": "13546729598",
       "name": "0088 · Green Harbor — Impermeabilización de acomodaciones",
       "created_at": "2026-11-13T18:47:06Z",
-      "updated_at": "2026-11-23T13:50:43Z",
+      "updated_at": "2026-12-22T13:39:23Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7902,7 +8006,8 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327946"
+         "13098327946",
+         "13127948545"
         ]
        },
        {
@@ -7938,7 +8043,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-23 13:50:43 UTC"
+        "text": "2026-12-22 13:39:23 UTC"
        }
       ],
       "subitems": []
@@ -7947,7 +8052,7 @@
       "id": "13546729599",
       "name": "0089 · Green Harbor — Renovación en acomodaciones",
       "created_at": "2026-11-13T18:47:07Z",
-      "updated_at": "2026-11-23T13:50:52Z",
+      "updated_at": "2026-12-22T13:39:23Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -7976,7 +8081,8 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13098327946"
+         "13098327946",
+         "13127948545"
         ]
        },
        {
@@ -8012,7 +8118,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-23 13:50:52 UTC"
+        "text": "2026-12-22 13:39:23 UTC"
        }
       ],
       "subitems": []
@@ -8021,7 +8127,7 @@
       "id": "13546729600",
       "name": "11546 · Altamar Panamá — Servicios migratorios",
       "created_at": "2026-11-13T18:47:07Z",
-      "updated_at": "2026-11-23T13:48:49Z",
+      "updated_at": "2026-12-22T13:42:21Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -8049,7 +8155,9 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13098328358"
+        ]
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -8084,7 +8192,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-11-23 13:48:49 UTC"
+        "text": "2026-12-22 13:42:21 UTC"
        }
       ],
       "subitems": []
@@ -8827,7 +8935,7 @@
       "id": "13774938191",
       "name": "NO TRASLADAR · Intermar Shipping — Agenciamiento marítimo del dique",
       "created_at": "2026-12-11T20:57:52Z",
-      "updated_at": "2026-12-21T18:37:03Z",
+      "updated_at": "2026-12-22T13:42:45Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -8856,7 +8964,7 @@
         "type": "board_relation",
         "text": null,
         "linked_item_ids": [
-         "13278839703"
+         "13098328358"
         ]
        },
        {
@@ -8892,7 +9000,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-21 18:37:03 UTC"
+        "text": "2026-12-22 13:42:45 UTC"
        }
       ],
       "subitems": []
@@ -8901,7 +9009,7 @@
       "id": "13774938192",
       "name": "3078 · Rafael Ríos — Materiales y pintura de botes",
       "created_at": "2026-12-11T20:57:52Z",
-      "updated_at": "2026-12-21T18:37:20Z",
+      "updated_at": "2026-12-22T13:44:15Z",
       "group": {
        "id": "group_mm32rmd2",
        "title": "PO por enlazar"
@@ -8915,23 +9023,19 @@
        {
         "id": "text_mm2p9mx7",
         "type": "text",
-        "text": "Rafael Ríos"
+        "text": ""
        },
        {
         "id": "board_relation_mm7yq0et",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": [
-         "13081208091"
-        ]
+        "linked_item_ids": []
        },
        {
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": [
-         "13098338467"
-        ]
+        "linked_item_ids": []
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -8966,7 +9070,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-21 18:37:20 UTC"
+        "text": "2026-12-22 13:44:15 UTC"
        }
       ],
       "subitems": []
@@ -12527,7 +12631,7 @@
       "id": "13456235538",
       "name": "ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)",
       "created_at": "2026-11-03T18:18:30Z",
-      "updated_at": "2026-12-07T20:32:51Z",
+      "updated_at": "2026-12-22T13:36:06Z",
       "group": {
        "id": "group_mm34f03q",
        "title": "PO Enlazadas"
@@ -12555,7 +12659,9 @@
         "id": "board_relation_mm7y2fcq",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13098327837"
+        ]
        },
        {
         "id": "numeric_mm2pfpzs",
@@ -12590,7 +12696,7 @@
        {
         "id": "pulse_updated_mm3j8vr0",
         "type": "last_updated",
-        "text": "2026-12-07 20:32:51 UTC"
+        "text": "2026-12-22 13:36:06 UTC"
        }
       ],
       "subitems": []
@@ -14433,7 +14539,7 @@
       "id": "13847429807",
       "name": "Reparacion de Tanques de Lastre",
       "created_at": "2026-12-21T18:41:27Z",
-      "updated_at": "2026-12-21T18:46:00Z",
+      "updated_at": "2026-12-22T13:31:42Z",
       "group": {
        "id": "topics",
        "title": "DIQUE KELLY"
@@ -14448,22 +14554,24 @@
         "id": "board_relation_mm2ebzc8",
         "type": "board_relation",
         "text": null,
-        "linked_item_ids": []
+        "linked_item_ids": [
+         "13852975674"
+        ]
        },
        {
         "id": "dropdown_mkzbgqr7",
         "type": "dropdown",
-        "text": "Alcance, Tiempo, Costo"
+        "text": "Alcance, Costo"
        },
        {
         "id": "numeric_mm268zat",
         "type": "numbers",
-        "text": ""
+        "text": "5274.03"
        },
        {
         "id": "numeric_mm2epnk4",
         "type": "numbers",
-        "text": ""
+        "text": "2"
        },
        {
         "id": "color_mm2e3n8w",
@@ -14478,7 +14586,7 @@
        {
         "id": "dropdown_mm2ns80c",
         "type": "dropdown",
-        "text": null
+        "text": "1.5 Materiales Cubierta / Seguridad"
        }
       ],
       "subitems": []

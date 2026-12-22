@@ -5,7 +5,7 @@
 window.DIQUE_MONDAY = {
  "proyecto": "Kelly Trader",
  "fuente": "Monday · GESTIÓN DE DIQUES / KELLY TRADER",
- "extraido": "2026-12-21",
+ "extraido": "2026-12-22",
  "cronograma": [
   {
    "id": "13095528116",
@@ -4673,7 +4673,7 @@ window.DIQUE_MONDAY = {
      "aprobado": null,
      "proyectado": null,
      "po": null,
-     "incurrido": null,
+     "incurrido": 13914.16,
      "fin": null,
      "cc": [
       "13081195886"
@@ -4723,12 +4723,12 @@ window.DIQUE_MONDAY = {
      "aprobado": 10500,
      "proyectado": 14105.06,
      "po": null,
-     "incurrido": 14105.06,
+     "incurrido": 67525.29,
      "fin": "2026-10-21",
      "cc": [
       "13081201194"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -4761,8 +4761,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Materiales cubierta",
      "grupo": "Cubierta",
      "fase": "Post-dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "100%",
+     "pct": 100,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -4773,12 +4773,12 @@ window.DIQUE_MONDAY = {
      "aprobado": 3500,
      "proyectado": 3500,
      "po": null,
-     "incurrido": 5900,
-     "fin": null,
+     "incurrido": 683.5,
+     "fin": "2026-12-22",
      "cc": [
       "13081208091"
      ],
-     "actualizado": "2026-12-07",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -4786,8 +4786,8 @@ window.DIQUE_MONDAY = {
      "nombre": "Reparaciones en cubierta (aceros y soldadura)",
      "grupo": "Cubierta",
      "fase": "Post-dique",
-     "estado": "25%",
-     "pct": 25,
+     "estado": "50%",
+     "pct": 50,
      "cancelado": false,
      "duracion": 1,
      "tipo": "Correctivo",
@@ -4803,7 +4803,7 @@ window.DIQUE_MONDAY = {
      "cc": [
       "13081177301"
      ],
-     "actualizado": "2026-10-23",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -4854,6 +4854,31 @@ window.DIQUE_MONDAY = {
       "13081177301"
      ],
      "actualizado": "2026-10-23",
+     "costo": ""
+    },
+    {
+     "id": "13852975674",
+     "nombre": "Reparacion de Tanques de Lastre",
+     "grupo": "Cubierta",
+     "fase": "Post-dique",
+     "estado": "100%",
+     "pct": 100,
+     "cancelado": false,
+     "duracion": 2,
+     "tipo": "Correctivo",
+     "aprobacion": "Pendiente",
+     "proveedor": "",
+     "preliminar": null,
+     "enRevision": null,
+     "aprobado": null,
+     "proyectado": 5274.03,
+     "po": null,
+     "incurrido": null,
+     "fin": "2026-12-22",
+     "cc": [
+      "13081208091"
+     ],
+     "actualizado": "2026-12-22",
      "costo": ""
     },
     {
@@ -5724,12 +5749,12 @@ window.DIQUE_MONDAY = {
      "aprobado": 16732.76,
      "proyectado": 16732.76,
      "po": null,
-     "incurrido": 13145.26,
+     "incurrido": null,
      "fin": "2026-12-15",
      "cc": [
       "13081177347"
      ],
-     "actualizado": "2026-12-15",
+     "actualizado": "2026-12-22",
      "costo": "aprobado"
     },
     {
@@ -5920,8 +5945,8 @@ window.DIQUE_MONDAY = {
    "enRevision": 0,
    "aprobado": 26000,
    "po": 0,
-   "incurrido": 6583.5,
-   "proyectado": 28844.18,
+   "incurrido": 683.5,
+   "proyectado": 34118.21,
    "lineas": [
     "13098338467",
     "13212064635",
@@ -5930,11 +5955,11 @@ window.DIQUE_MONDAY = {
     "13315624594",
     "13315655864",
     "13315624518",
-    "13315637430"
+    "13315637430",
+    "13852975674"
    ],
    "pos": [
-    "13408556069",
-    "13774938192"
+    "13408556069"
    ]
   },
   {
@@ -6009,7 +6034,6 @@ window.DIQUE_MONDAY = {
     "13408514151",
     "13408536607",
     "13408515314",
-    "13346547714",
     "13408567193",
     "13546729766",
     "13546729767",
@@ -6022,7 +6046,8 @@ window.DIQUE_MONDAY = {
     "13774944838",
     "13774944839",
     "13774944841",
-    "13774948189"
+    "13774948189",
+    "13346547714"
    ]
   },
   {
@@ -6401,7 +6426,7 @@ window.DIQUE_MONDAY = {
   {
    "id": "13346547714",
    "nombre": "ACH26/1053 · Jorge Cáceres — Recarga de teléfono satelital",
-   "area": "",
+   "area": "Cubierta",
    "proveedor": "Jorge Cáceres",
    "po": 0,
    "incurrido": 240,
@@ -6412,8 +6437,10 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081177348"
    ],
-   "trabajos": [],
-   "actualizado": "2026-11-03"
+   "trabajos": [
+    "13098328358"
+   ],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13346657638",
@@ -6518,8 +6545,10 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081208091"
    ],
-   "trabajos": [],
-   "actualizado": "2026-11-03"
+   "trabajos": [
+    "13098338467"
+   ],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13456250941",
@@ -6631,9 +6660,10 @@ window.DIQUE_MONDAY = {
     "13081201302"
    ],
    "trabajos": [
-    "13098327837"
+    "13098327837",
+    "13127948545"
    ],
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13546729597",
@@ -6650,9 +6680,10 @@ window.DIQUE_MONDAY = {
     "13081201302"
    ],
    "trabajos": [
-    "13098327837"
+    "13098327837",
+    "13127948545"
    ],
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13546729598",
@@ -6669,9 +6700,10 @@ window.DIQUE_MONDAY = {
     "13081200176"
    ],
    "trabajos": [
-    "13098327946"
+    "13098327946",
+    "13127948545"
    ],
-   "actualizado": "2026-11-23"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13546729599",
@@ -6688,9 +6720,10 @@ window.DIQUE_MONDAY = {
     "13081200176"
    ],
    "trabajos": [
-    "13098327946"
+    "13098327946",
+    "13127948545"
    ],
-   "actualizado": "2026-11-23"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13546729600",
@@ -6706,8 +6739,10 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081177347"
    ],
-   "trabajos": [],
-   "actualizado": "2026-11-23"
+   "trabajos": [
+    "13098328358"
+   ],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13546729601",
@@ -6908,28 +6943,24 @@ window.DIQUE_MONDAY = {
     "13081177347"
    ],
    "trabajos": [
-    "13278839703"
+    "13098328358"
    ],
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13774938192",
    "nombre": "3078 · Rafael Ríos — Materiales y pintura de botes",
    "area": "CUBIERTA",
-   "proveedor": "Rafael Ríos",
+   "proveedor": "",
    "po": 0,
    "incurrido": 5900,
    "saldo": null,
    "fecha": "2026-12-02",
    "estatus": "",
    "pago": "",
-   "cc": [
-    "13081208091"
-   ],
-   "trabajos": [
-    "13098338467"
-   ],
-   "actualizado": "2026-12-21"
+   "cc": [],
+   "trabajos": [],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13774938193",
@@ -7857,8 +7888,10 @@ window.DIQUE_MONDAY = {
    "cc": [
     "13081201302"
    ],
-   "trabajos": [],
-   "actualizado": "2026-12-07"
+   "trabajos": [
+    "13098327837"
+   ],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13456286345",
@@ -8012,14 +8045,16 @@ window.DIQUE_MONDAY = {
    "id": "13847429807",
    "nombre": "Reparacion de Tanques de Lastre",
    "creado": "2026-12-21",
-   "tipo": "Alcance, Tiempo, Costo",
-   "costo": null,
-   "dias": null,
+   "tipo": "Alcance, Costo",
+   "costo": 5274.03,
+   "dias": 2,
    "estado": "Solicitado",
    "aprobado": null,
-   "cc": "",
-   "actividades": [],
-   "actualizado": "2026-12-21"
+   "cc": "1.5 Materiales Cubierta / Seguridad",
+   "actividades": [
+    "13852975674"
+   ],
+   "actualizado": "2026-12-22"
   },
   {
    "id": "13762351773",
@@ -8827,10 +8862,10 @@ window.DIQUE_MONDAY = {
    "avanceDias": 30.54
   },
   "cubierta": {
-   "lineas": 19,
-   "conDuracion": 15,
-   "duracion": 39,
-   "avanceDias": 29.5
+   "lineas": 20,
+   "conDuracion": 16,
+   "duracion": 41,
+   "avanceDias": 32.5
   },
   "tecnico": {
    "lineas": 9,
@@ -8839,10 +8874,10 @@ window.DIQUE_MONDAY = {
    "avanceDias": 43.0
   },
   "total": {
-   "lineas": 200,
-   "conDuracion": 55,
-   "duracion": 115,
-   "avanceDias": 103.03999999999999
+   "lineas": 201,
+   "conDuracion": 56,
+   "duracion": 117,
+   "avanceDias": 106.03999999999999
   }
  },
  "historial": [
@@ -21571,26 +21606,279 @@ window.DIQUE_MONDAY = {
     "13278839703": 100,
     "13346969104": 100
    }
+  },
+  {
+   "fecha": "2026-12-22",
+   "avance": 90.63,
+   "pct": {
+    "13256760608": 100,
+    "13256760158": 100,
+    "13043921163": 0,
+    "13043943307": 0,
+    "13095643040": 0,
+    "13095617046": 0,
+    "13095599940": 0,
+    "13095599941": 0,
+    "13095594034": 0,
+    "13095599992": 0,
+    "13095616880": 0,
+    "13095570221": 0,
+    "13095594157": 0,
+    "13095604569": 0,
+    "13095643042": 0,
+    "13095593116": 0,
+    "13095643083": 0,
+    "13095604666": 0,
+    "13095604667": 0,
+    "13095605104": 0,
+    "13095599993": 0,
+    "13043922222": 100,
+    "13043922221": 0,
+    "13043922220": 0,
+    "13043936425": 0,
+    "13043922218": 0,
+    "13043922219": 0,
+    "13043936426": 0,
+    "13043924490": 0,
+    "13043950469": 0,
+    "13043924377": 0,
+    "13043924378": 0,
+    "13043924379": 0,
+    "13043924375": 0,
+    "13043945523": 0,
+    "13043950430": 0,
+    "13043945522": 0,
+    "13043950431": 0,
+    "13095604901": 0,
+    "13095604668": 0,
+    "13095617389": 0,
+    "13095570185": 0,
+    "13428126280": 100,
+    "13428159726": 100,
+    "13256760157": 100,
+    "13256755192": 100,
+    "13256755203": 100,
+    "13256744926": 100,
+    "13256760609": 93,
+    "13256744868": 93,
+    "13043950472": 0,
+    "13043945735": 0,
+    "13043950470": 0,
+    "13043945736": 0,
+    "13043932303": 0,
+    "13043932345": 0,
+    "13043924491": 0,
+    "13043950471": 0,
+    "13043950468": 0,
+    "13043924492": 0,
+    "13043924547": 0,
+    "13043924548": 0,
+    "13043932301": 0,
+    "13043943301": 0,
+    "13043943303": 0,
+    "13043943305": 0,
+    "13043932352": 0,
+    "13095643646": 0,
+    "13095605151": 0,
+    "13095616903": 0,
+    "13095643870": 0,
+    "13095616905": 0,
+    "13095599004": 0,
+    "13095600128": 0,
+    "13095643647": 0,
+    "13095642636": 0,
+    "13095599565": 0,
+    "13095643648": 0,
+    "13095569998": 100,
+    "13043941391": 0,
+    "13095616904": 0,
+    "13373451881": 100,
+    "13373417444": 93,
+    "13043924545": 0,
+    "13043924546": 0,
+    "13095643872": 0,
+    "13095605154": 0,
+    "13095643873": 0,
+    "13095570205": 0,
+    "13043941390": 0,
+    "13043924488": 0,
+    "13095643937": 100,
+    "13095604536": 0,
+    "13095613807": 0,
+    "13277138828": 100,
+    "13277158049": 100,
+    "13277104868": 100,
+    "13277169481": 100,
+    "13277138491": 0,
+    "13277157364": 100,
+    "13043950429": 0,
+    "13043932348": 0,
+    "13043921752": 0,
+    "13043936427": 0,
+    "13043950425": 0,
+    "13043950426": 0,
+    "13043941394": 0,
+    "13043945527": 0,
+    "13043950423": 0,
+    "13043950424": 0,
+    "13043950428": 0,
+    "13043950427": 0,
+    "13043932349": 0,
+    "13043922215": 0,
+    "13043922216": 0,
+    "13043922217": 0,
+    "13095628677": 0,
+    "13095603677": 0,
+    "13256760245": 100,
+    "13095637379": 0,
+    "13095603385": 0,
+    "13256760246": 75,
+    "13043924495": 0,
+    "13043924496": 0,
+    "13043932347": 0,
+    "13043924493": 0,
+    "13043945526": 0,
+    "13043945524": 0,
+    "13095638228": 0,
+    "13095637451": 0,
+    "13043921183": 0,
+    "13095613978": 0,
+    "13095637378": 0,
+    "13095603722": 0,
+    "13095603720": 100,
+    "13043932296": 0,
+    "13043932299": 0,
+    "13095613430": 0,
+    "13095628540": 100,
+    "13256755102": 100,
+    "13095637314": 0,
+    "13095603679": 100,
+    "13256760623": 100,
+    "13256755233": 100,
+    "13256755205": 100,
+    "13256755234": 100,
+    "13043936421": 0,
+    "13043936422": 0,
+    "13043936423": 0,
+    "13043941389": 0,
+    "13043936424": 0,
+    "13043943240": 0,
+    "13043943242": 0,
+    "13043943244": 0,
+    "13043941395": 0,
+    "13043941393": 0,
+    "13095614175": 0,
+    "13095603678": 0,
+    "13095603531": 0,
+    "13095614176": 0,
+    "13095603889": 0,
+    "13043932350": 0,
+    "13043936420": 0,
+    "13256755103": 0,
+    "13256755204": 100,
+    "13256755193": 100,
+    "13277158044": 100,
+    "13043921754": 0,
+    "13095638257": 0,
+    "13095602832": 0,
+    "13095613982": 0,
+    "13428203940": 100,
+    "13098327837": 100,
+    "13098295887": 100,
+    "13127441793": 100,
+    "13098328358": 0,
+    "13098327364": 0,
+    "13127948545": 100,
+    "13238699549": 100,
+    "13098338467": 100,
+    "13098367009": 50,
+    "13098306630": 0,
+    "13098338326": 0,
+    "13852975674": 100,
+    "13098327946": 100,
+    "13212064635": 100,
+    "13212017532": 100,
+    "13212064416": 0,
+    "13315637430": 0,
+    "13315624518": 100,
+    "13315624594": 100,
+    "13315655864": 0,
+    "13098327907": 100,
+    "13098326970": 100,
+    "13098333423": 0,
+    "13098338352": 100,
+    "13098337112": 100,
+    "13098334682": 100,
+    "13098338054": 100.0,
+    "13278839703": 100,
+    "13346969104": 100
+   }
   }
  ],
- "_huella": "aff7692e3e5a",
+ "_huella": "c5689a1f4949",
  "cambiosLectura": [
   {
    "tablero": "P2. Cubierta",
-   "trabajo": "Mantenimiento a acomodaciones",
+   "trabajo": "Entrada y salida de Muelle",
+   "campo": "$ Incurrido",
+   "antes": "—",
+   "ahora": "13914.16"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Entrada y Salida de muelle/Carga de Materiales",
+   "campo": "$ Incurrido",
+   "antes": "14105.06",
+   "ahora": "67525.29"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Materiales cubierta",
    "campo": "Estado",
-   "antes": "75%",
+   "antes": "25%",
    "ahora": "100%"
   },
   {
    "tablero": "P2. Cubierta",
-   "trabajo": "Mantenimiento a acomodaciones",
+   "trabajo": "Materiales cubierta",
    "campo": "Fecha Fin",
    "antes": "—",
-   "ahora": "2026-12-21"
+   "ahora": "2026-12-22"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Materiales cubierta",
+   "campo": "$ Incurrido",
+   "antes": "5900",
+   "ahora": "683.5"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Reparaciones en cubierta (aceros y soldadura)",
+   "campo": "Estado",
+   "antes": "25%",
+   "ahora": "50%"
+  },
+  {
+   "tablero": "P2. Cubierta",
+   "trabajo": "Reparacion de Tanques de Lastre",
+   "campo": "nuevo",
+   "antes": "",
+   "ahora": ""
+  },
+  {
+   "tablero": "P3. Técnico",
+   "trabajo": "Agenciamiento",
+   "campo": "$ Incurrido",
+   "antes": "13145.26",
+   "ahora": "—"
   }
  ],
  "observaciones": [
+  {
+   "nivel": "aviso",
+   "texto": "P2. Cubierta: columna nueva \"Cronograma\" (timerange_mma91w74, timeline); revisar si el dashboard debe usarla."
+  },
   {
    "nivel": "info",
    "texto": "Cronograma · \"Revisión de información\": sin Fecha Real; no se dibuja."
@@ -21625,7 +21913,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "info",
-   "texto": "P2. Cubierta: 15 trabajo(s) planificado(s) · 2 en ejecución · 10 finalizado(s) · 3 por iniciar."
+   "texto": "P2. Cubierta: 16 trabajo(s) planificado(s) · 1 en ejecución · 12 finalizado(s) · 3 por iniciar."
   },
   {
    "nivel": "aviso",
@@ -21665,7 +21953,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1053 · Jorge Cáceres — Recarga de teléfono satelital\": sin monto, trabajo enlazado; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1053 · Jorge Cáceres — Recarga de teléfono satelital\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
@@ -21689,7 +21977,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"58135 · Ferretería Industrial — Platinas, lámina lisa, ángulo y tubos redondos\": sin monto, trabajo enlazado; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"58135 · Ferretería Industrial — Platinas, lámina lisa, ángulo y tubos redondos\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
@@ -21729,7 +22017,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"11546 · Altamar Panamá — Servicios migratorios\": sin monto, trabajo enlazado; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"11546 · Altamar Panamá — Servicios migratorios\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
@@ -21777,7 +22065,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"3078 · Rafael Ríos — Materiales y pintura de botes\": sin monto; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"3078 · Rafael Ríos — Materiales y pintura de botes\": sin monto, centro de costo, trabajo enlazado; no suma en los totales."
   },
   {
    "nivel": "aviso",
@@ -21973,7 +22261,7 @@ window.DIQUE_MONDAY = {
   },
   {
    "nivel": "aviso",
-   "texto": "Contabilidad Kelly Trader · \"ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)\": sin monto, trabajo enlazado; no suma en los totales."
+   "texto": "Contabilidad Kelly Trader · \"ACH26/1018 · Green Harbor — Anticipo 50 % limpieza de tanques de carga y slop (PO-KelTra-185)\": sin monto; no suma en los totales."
   },
   {
    "nivel": "aviso",
